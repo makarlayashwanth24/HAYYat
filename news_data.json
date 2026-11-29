@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/rifts-emerge-in-opec-as-bloc-fails-to-reach-deal-as-iraq-challenges-production-capacity-review-3049944-2026-11-30",
+      "headline": "Rifts emerge in OPEC+ as bloc fails to reach deal on 2027 oil output targetIraq challenged OPEC+'s capacity review, stalling agreement on production targets for 2027. The delay leaves the alliance facing Iran war disruptions and surplus forecasts without a clear annual policy."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/huf-vs-individual-assets-ownership-taxation-inheritance-explained-3049141-2026-11-28",
       "headline": "HUF vs individual assets: Ownership, taxation and inheritance explainedExperts explain how HUF and individual assets differ in ownership, taxation and inheritance. Their guidance highlights shared coparcenary rights, transfer limits and tax clubbing risks."
     },
@@ -94,11 +99,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/less-lease-more-ease-why-companies-are-turning-to-flexible-offices-3047466-2026-11-26",
       "headline": "Why flexible offices are the new flex for corporate IndiaIndia's office market is booming, but companies are rethinking how they use office space. Instead of committing to large offices for years, many are choosing flexibility. Why?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/mutual-fund-distributors-sip-book-growth-market-volatility-report-3047430-2026-11-26",
-      "headline": "62% of mutual fund distributors grew SIP books despite market volatility: ReportA study found that 62% of surveyed distributors reported an increase in their monthly SIP books over the previous year. Another 33% said their SIP books remained unchanged despite market volatility."
     }
   ],
   "entertainment": [
@@ -201,8 +201,33 @@
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delimitation-bill-2026-live-updates-parliament-special-session-india-lok-sabha-rajya-sabha-bjp-congress-rahul-gandhi-narendra-modi-3049449-2026-11-29",
-      "headline": "Live: It's all good, says Rahul Gandhi after INDIA bloc-Pawar meet in MumbaiDelimitation Bill Live Updates: Rahul Gandhi has urged DMK chief MK Stalin to join the INDIA bloc in opposing the Centre's delimitation-related Constitution amendment bills, warning that expanding the Lok Sabha to 850 seats could undermine democracy. Stalin responded by saying history would judge them as \"Kattabommans and not Ettappans\". A high-level Congress delegation, including Mallikarjun Kharge, Sonia Gandhi and Rahul Gandhi, met Stalin in Chennai and NCP (SP) chief Sharad Pawar in Mumbai to seek their support ahead of the special Parliament session. Meanwhile, Rahul Gandhi has accused the BJP of pushing India towards a dictatorship, alleging that the proposed expansion would allow the ruling party to redraw constituencies to its advantage. He has demanded that delimitation be based on the 2027 Census and conducted by an impartial, all-party commission. The BJP has dismissed his allegations, while opposition parties have vowed to jointly oppose the constitutional amendments set to be introduced in Parliament on Monday."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/mk-stalin-delimitation-bill-support-tvk-attack-periyar-legacy-3049947-2026-11-30",
+      "headline": "Periyar would have cut you down: TVK attacks Stalin for backing delimitation BillAadhav Arjuna invoked Periyar while attacking MK Stalin's support for the proposed delimitation Bill. The clash has intensified debate over Tamil Nadu's representation and the DMK's ideological position."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pm-modi-reaffirms-india-support-for-two-state-solution-on-palestine-solidarity-day-3049949-2026-11-30",
+      "headline": "PM Modi reaffirms India's support for two-state solution on Palestine Solidarity DayPrime Minister Narendra Modi reaffirmed India's support for Palestinians and a negotiated two-state solution. Reiterating New Delhi's position on the long-standing Palestine issue, he called India's approach principled and consistent, emphasising that its engagement with Palestine extended beyond diplomatic support to development assistance and cooperation with international organisations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/spain-pm-pedro-sanchez-loses-snap-election-as-right-wing-coalition-secures-majority-3049958-2026-11-30",
+      "headline": "Spanish PM Pedro Sanchez concedes defeat as right-wing bloc wins 187 seatsWith around 92 per cent of the votes counted, the Conservative People's Party (PP) emerged as the largest party with 134 seats, while Sanchez's Socialists finished second with 115 seats. Vox secured 53 seats, a significant improvement on its 2023 tally of 33."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-vs-india-live-score-2nd-test-day-4-updates-christchurch-jasprit-bumrah-3049917-2026-11-29",
+      "headline": "2nd Test Day 4 Live: Rachin hits hundred as NZ stretch lead past 300India (IND) vs New Zealand (NZ), 2nd Test Day 4 Live Score from Christchurch: NZ (240/3). Rachin Ravindra is making India work hard for a breakthrough! The left-hander brought up his sixth Test hundred and stitched together a 150-plus stand for the fourth wicket with Daryl Mitchell, as New Zealand marched past a 350-run lead in the morning session on Day 4 in Christchurch."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delimitation-commission-opposition-bjp-gerrymandering-fears-electoral-boundaries-itspc-3049062-2026-11-29",
+      "headline": "Why gerrymandering, not the Delimitation Bill, is the bigger fear for OppositionThe Centre's revised delimitation proposal would add Lok Sabha seats without altering states' share of representation. But opposition parties have raised concerns over gerrymandering, claiming the BJP will get constituencies redrawn in its favour. The BJP has dismissed these claims. Can judicial safeguards protect the exercise from political manipulation?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-vs-sindarov-game-5-world-championship-graceful-defeat-3049950-2026-11-30",
+      "headline": "Gukesh shows grace in defeat, signs autographs and stays for media dutiesChess World Championship: Gukesh cut a dejected figure after losing Game 5 to Javokhir Sindarov in Geneva on Sunday. However, the defending champion showed grace in defeat, signing autographs for fans and staying back to answer questions from the media."
     },
     {
       "sentiment": "positive",
@@ -211,33 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mk-stalin-backs-delimitation-bill-despite-india-bloc-pressure-3049805-2026-11-29",
-      "headline": "Tamil Nadu comes first: Stalin backs delimitation Bill despite INDIA bloc pressureDespite a high-powered INDIA bloc outreach, Stalin refuses to budge, arguing that defeating the delimitation Bill could leave southern states vulnerable when the Delimitation Commission is formed in January 2027."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delimitation-bill-stalin-backs-proposal-rahul-gandhi-not-aware-3049893-2026-11-29",
-      "headline": "Not aware: Rahul caught off-guard as Stalin backs delimitation Bill after meetRahul Gandhi was caught off guard when asked about MK Stalin's decision to back the Delimitation Bill, admitting he was unaware of the DMK's stand despite INDIA bloc leaders meeting the former Tamil Nadu Chief Minister to urge him to oppose it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delimitation-commission-opposition-bjp-gerrymandering-fears-electoral-boundaries-itspc-3049062-2026-11-29",
-      "headline": "Why gerrymandering, not the Delimitation Bill, is the bigger fear for OppositionThe Centre's revised delimitation proposal would add Lok Sabha seats without altering states' share of representation. But opposition parties have raised concerns over gerrymandering, claiming the BJP will get constituencies redrawn in its favour. The BJP has dismissed these claims. Can judicial safeguards protect the exercise from political manipulation?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-says-bangladeshis-would-have-suffered-kicks-from-pakistani-army-boots-without-1971-liberation-war-3049738-2026-11-29",
-      "headline": "Bangladeshis would've suffered kicks from Pak army boots without 1971 war: HasinaSheikh Hasina accused Bangladesh's Tarique Rahman administration of erasing the legacy of the 1971 Liberation War, targeting freedom fighters and denying prisoners medical care, while saying that without independence, the country would still be under Pakistani military rule."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bjp-boosts-lok-sabha-tally-as-new-assam-mp-takes-oath-om-birla-before-delimitation-devasish-sharma-nagaon-mp-lok-sabha-special-sitting-3049899-2026-11-29",
       "headline": "BJP boosts Lok Sabha tally as new Assam MP takes oath before delimitation Bill debateLok Sabha Speaker Om Birla administered the oath to newly elected Nagaon MP Devasish Sharma. The ceremony gives the BJP another member before the delimitation bill push."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-deploys-troops-to-saudi-arabia-under-mecca-pact-to-defend-against-houthis-3049871-2026-11-29",
-      "headline": "Pakistan deploys troops to Saudi Arabia under Mecca pact to defend against HouthisA send-off ceremony was held for Pakistani troops heading to Saudi Arabia, attended by Defence Minister Khawaja Muhammad Asif and Saudi Ambassador to Pakistan Rajeh Tami Albugamy. In its statement, Pakistan's military said the deployment was intended to strengthen the kingdom's ability to respond to emerging security threats."
     },
     {
       "sentiment": "negative",
@@ -245,14 +245,19 @@
       "headline": "Video: Groom's family demands Thar in dowry, bride's side gives them a toy versionA Meerut bride's family cancelled her wedding and handed the groom's father a toy car after a car was demanded as a dowry. The protest, captured on video, has prompted discussion across social media."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uddhav-thackeray-warns-stalin-sharad-pawar-bjp-delimitation-plan-3049673-2026-11-29",
-      "headline": "I got offers too: Uddhav urges Pawar to put Maharashtra first over delimitationUddhav Thackeray urged MK Stalin and Sharad Pawar to oppose the proposed delimitation exercise. He alleged the BJP's plan would weaken Maharashtra and southern states while boosting Uttar Pradesh's representation."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/elon-musk-spacex-reject-washington-post-iran-starlink-report-3049956-2026-11-30",
+      "headline": "Elon Musk says WaPo deserves fiction award over Iran-Starlink reportSpaceX denied a Washington Post report alleging Iranian forces used Starlink against US forces. Musk's sharp response renewed scrutiny of satellite internet use in conflict zones."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-naraz-fufa-jibe-bhupen-hazarika-delimitation-bills-vote-3049836-2026-11-29",
-      "headline": "PM Modi invokes Bhupen Hazarika in 'Naraz fufa' jibe ahead of delimitation testPM Modi invoked Bhupen Hazarika while taking a 'naraz fufa' swipe at the Opposition. The remarks came before Parliament considers delimitation and women's reservation Bills."
+      "url": "https://www.indiatoday.in/world/story/nvidia-ai-chip-security-jensen-huang-congressional-scrutiny-3049960-2026-11-30",
+      "headline": "Trump aide downplays Nvidia chip leak fears ahead of Huang's Congress testimonyKevin Hassett downplayed concerns over possible Nvidia AI chip security lapses as Jensen Huang prepared to face lawmakers. The scrutiny centres on export controls, alleged information leaks and whether sensitive technology reached Chinese entities."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delimitation-bill-kakoli-dastidar-tmc-whip-abhishek-banerjee-ncpi-row-3049954-2026-11-30",
+      "headline": "NCPI leader issues whip in TMC's name, asks Abhishek to back delimitation BillIn her letter to Abhishek, Kakoli asked him to remain in the Lok Sabha from 11 am on November 30 and December 1 until the voting process was completed. She also directed him to vote in favour of the motions to consider and pass the delimitation (Second) Bill, 2026."
     },
     {
       "sentiment": "positive",
@@ -261,23 +266,38 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-says-bangladeshis-would-have-suffered-kicks-from-pakistani-army-boots-without-1971-liberation-war-3049738-2026-11-29",
+      "headline": "Bangladeshis would've suffered kicks from Pak army boots without 1971 war: HasinaSheikh Hasina accused Bangladesh's Tarique Rahman administration of erasing the legacy of the 1971 Liberation War, targeting freedom fighters and denying prisoners medical care, while saying that without independence, the country would still be under Pakistani military rule."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-shooting-man-allegedly-kills-childhood-friend-over-last-beer-can-3049953-2026-11-30",
+      "headline": "Noida man, 21, shot dead by childhood friend over last beer can in society flatA 21-year-old man was allegedly shot dead by his childhood friend following a dispute over the last can of beer at their rented flat in Noida's Sector 143B on Saturday. Police arrested the accused and recovered his licensed pistol."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delimitation-bill-stalin-backs-proposal-rahul-gandhi-not-aware-3049893-2026-11-29",
+      "headline": "Not aware: Rahul caught off-guard as Stalin backs delimitation Bill after meetRahul Gandhi was caught off guard when asked about MK Stalin's decision to back the Delimitation Bill, admitting he was unaware of the DMK's stand despite INDIA bloc leaders meeting the former Tamil Nadu Chief Minister to urge him to oppose it."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sunday-special/story/luxury-brand-perfumes-replica-dupe-social-media-localmarket-uses-of-inspired-scents-itspc-3049332-2026-11-29",
       "headline": "Rs 25,000 perfume for Rs 300 on Instagram. But prefer buying it for Rs 5,000Luxury perfumes can burn a hole in your pocket, but for many, smelling good doesn't have to cost that much. Cheaper clones of luxury perfumes can be bought for as little as Rs 300-500. We tell you why the cheapest don't last and the difference between a cheaper replica, a clone, and an \"inspired\" perfume. And, which to buy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/khan-sir-education-reform-youth-empowerment-ai-skills-3049759-2026-11-29",
-      "headline": "Poor education system is pushing youth to protest in India, says Khan SirKhan Sir, the popular YouTube educator, called for reforms in India's education system and highlighted why young people are taking to the streets. He also urged the younger generation to adopt AI and focus on developing skills."
+      "url": "https://www.indiatoday.in/india/story/uttarakhand-theft-thief-removes-slippers-prays-to-deity-during-burglary-booksora-dineshpur-home-3049932-2026-11-30",
+      "headline": "Thief pauses theft to pray before deity in Uttarakhand, CCTV captures bizarre actCCTV captured two men burgling a house in Booksora while one repeatedly bowed before a deity. The video has gone viral as police investigate the theft using the footage and complaint."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/youtuber-bhuvan-bam-faces-fir-over-alleged-obscene-act-at-gujarat-university-event-3049851-2026-11-29",
-      "headline": "YouTuber Bhuvan Bam faces FIR over alleged obscene act at Gujarat university eventActor-YouTuber Bhuvan Bam has been booked over an alleged obscene remark and act at Parul University. A purported video went viral as police began investigating the complaint."
+      "url": "https://www.indiatoday.in/india/story/mk-stalin-backs-delimitation-bill-despite-india-bloc-pressure-3049805-2026-11-29",
+      "headline": "Tamil Nadu comes first: Stalin backs delimitation Bill despite INDIA bloc pressureDespite a high-powered INDIA bloc outreach, Stalin refuses to budge, arguing that defeating the delimitation Bill could leave southern states vulnerable when the Delimitation Commission is formed in January 2027."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delimitation-womens-reservation-bills-371-lok-sabha-votes-50-per-cent-seat-hike-3049715-2026-11-29",
-      "headline": "NDA will get 370+ votes, CEC won't head delimitation panel: Govt sourcesThe Lok Sabha will consider the revised three-Bill delimitation package on Monday. The government expects 371 MPs to support it, providing a narrow voting cushion."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/swapan-bhattacharjee-arrested-awami-league-lockdown-violence-bangladesh-3049945-2026-11-30",
+      "headline": "Sheikh Hasina's former minister arrested in Dhaka as Bangladesh sees fresh violenceFormer minister Swapan Bhattacharjee was arrested in Dhaka during an Awami League-backed nationwide lockdown. His detention comes amid a crackdown on the banned party and renewed political violence."
     },
     {
       "sentiment": "positive",
@@ -286,45 +306,55 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-650-27-11-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/world/story/pakistan-deploys-troops-to-saudi-arabia-under-mecca-pact-to-defend-against-houthis-3049871-2026-11-29",
+      "headline": "Pakistan deploys troops to Saudi Arabia under Mecca pact to defend against HouthisA send-off ceremony was held for Pakistani troops heading to Saudi Arabia, attended by Defence Minister Khawaja Muhammad Asif and Saudi Ambassador to Pakistan Rajeh Tami Albugamy. In its statement, Pakistan's military said the deployment was intended to strengthen the kingdom's ability to respond to emerging security threats."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amethi-loss-was-not-the-end-but-a-new-beginning-says-smriti-irani-recalls-buying-delhi-home-after-2024-loss-3049649-2026-11-29",
-      "headline": "2024 Amethi loss was not the end, but a new beginning, says Smriti IraniSmriti Irani reflected on her Amethi defeat, political journey and personal struggles at Sahitya Aaj Tak 2026. She said the setback marked a new beginning and helped fulfil her father's long-standing wish."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/no-breakthrough-with-stalin-dmk-sticks-to-its-fair-delimitation-demand-after-meet-with-rahul-sonia-gandhi-3049763-2026-11-29",
-      "headline": "Sonia, Rahul Gandhi fail to sway MK Stalin on delimitation standThe DMK has explained why it is holding firm on fair delimitation, citing concerns over Tamil Nadu's parliamentary representation, possible changes in Lok Sabha seats and the consequences of defeating the proposed bill."
+      "url": "https://www.indiatoday.in/trending-news/story/thief-in-canada-steals-smart-glasses-forgets-they-can-record-him-police-release-video-3049484-2026-11-29",
+      "headline": "Thief in Canada forgets smart glasses can record him, films own theftA thief in Canada accidentally recorded himself stealing Ray-Ban Meta smart glasses after switching them with a counterfeit pair."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-test-cricket-gautam-gambhir-era-comparison-3049508-2026-11-29",
       "headline": "Virat Kohli era in Tests feels like a lifetime ago. Are those days gone for good?India once had a fearless Test identity under Virat Kohli and Ravi Shastri, built on aggression, resilience and the pursuit of 20 wickets. Today, that conviction feels lost. Can Indian cricket ever get it back?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/manipur-bjp-khundrakpam-mandal-93-members-resign-unit-dissolved-ptag-3049809-2026-11-29",
-      "headline": "93 Manipur BJP members quit, dissolve local unit over leadership neglectNinety-three BJP members resigned as the Khundrakpam mandal moved to dissolve itself. The exodus signals widening internal discontent amid continuing ethnic tensions in Manipur."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-lok-sabha-delimitation-gerrymandering-redrawn-constituencies-election-results-3049553-2026-11-29",
-      "headline": "Why a 200-year-old American word is back in India's delimitation debateCan a party win more seats without picking up a single extra vote? A 200-year-old cartoon helps explain why that question is back in India's delimitation debate."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/ar-rahman-says-rockstar-producer-disliked-the-music-delayed-payment-by-8-months-3048981-2026-11-28",
-      "headline": "AR Rahman says Rockstar producer disliked the music, delayed payment by 8 monthsSinger-composer AR Rahman and filmmaker Imtiaz Ali revisited defining moments from their creative partnership. Speaking at a literature festival in Dehradun, they reflected on uncertainty, trust and unexpected success behind celebrated soundtracks."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/bayern-munich-manuel-neuer-to-retire-at-end-of-season-3049959-2026-11-30",
+      "headline": "Bayern Munich legend Manuel Neuer hints at retirement at end of season Manuel Neuer has hinted that his illustrious career could come to an end this season, with the Bayern Munich captain admitting he does not expect to continue playing beyond the summer."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-vs-sindarov-game-5-world-championship-graceful-defeat-3049950-2026-11-30",
+      "headline": "Gukesh shows grace in defeat, signs autographs and stays for media duties Chess World Championship: Gukesh cut a dejected figure after losing Game 5 to Javokhir Sindarov in Geneva on Sunday. However, the defending champion showed grace in defeat, signing autographs for fans and staying back to answer questions from the media."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-city-demand-pgmol-explanation-controversial-var-calls-arsenal-draw-3049957-2026-11-30",
+      "headline": "Manchester City demand answers over controversial VAR calls in 2-2 Arsenal draw Manchester City will write to PGMOL on Monday, demanding explanations for three controversial decisions in their 2-2 draw against Arsenal, including the late penalty appeal for a Viktor Gyokeres handball."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-vs-india-live-score-2nd-test-day-4-updates-christchurch-jasprit-bumrah-3049917-2026-11-29",
+      "headline": "2nd Test Day 4 Live: Rachin hits hundred as NZ stretch lead past 300 India (IND) vs New Zealand (NZ), 2nd Test Day 4 Live Score from Christchurch: NZ (240/3). Rachin Ravindra is making India work hard for a breakthrough! The left-hander brought up his sixth Test hundred and stitched together a 150-plus stand for the fourth wicket with Daryl Mitchell, as New Zealand marched past a 350-run lead in the morning session on Day 4 in Christchurch."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-loses-game-5-sindarov-world-chess-championship-geneva-3049938-2026-11-29",
+      "headline": "Gukesh loses Game 5 of World Chess Championship match to Sindarov, trails 2-3 Javokhir Sindarov defeated D Gukesh in Game 5 of the World Chess Championship to end a run of four consecutive draws and take a 3-2 lead. Gukesh's crucial Qd2 mistake proved costly as Sindarov capitalised with accurate play to secure his first victory of the match."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-beat-pakistan-thriller-final-rising-stars-asia-cup-title-3049930-2026-11-29",
+      "headline": "Pakistan crumble in thrilling final as Sri Lanka clinch Rising Stars Asia Cup title Sri Lanka defeated Pakistan by one wicket in a thrilling final on Sunday to clinch their third Rising Stars Asia Cup title. Chasing 217, the Lankans were pushed to the brink before an unbeaten last-wicket stand guided them across the finish line."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-test-omission-surprises-sourav-ganguly-new-zealand-series-3049897-2026-11-29",
-      "headline": "Mohammed Siraj's absence from New Zealand Tests is surprising: Sourav Ganguly Sourav Ganguly expressed surprise over Mohammed Siraj's absence from both Tests against New Zealand. Siraj was also overlooked as a concussion substitute in Christchurch, with India fighting to save the second Test."
+      "headline": "Ganguly surprised by Siraj's omission, backs Gill-Gambhir's selection calls Sourav Ganguly expressed surprise over Mohammed Siraj's absence from both Tests against New Zealand. Siraj was also overlooked as a concussion substitute in Christchurch, with India fighting to save the second Test."
     },
     {
       "sentiment": "positive",
@@ -349,32 +379,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-sharma-syed-modi-2026-final-loss-top-20-rankings-breakthrough-3049776-2026-11-29",
-      "headline": "Tanvi Sharma loses Syed Modi final, but set for top-20 breakthrough at 17 Tanvi Sharma lost the Syed Modi International final to Supaninda Katethong in three games on Sunday in Lucknow. The 17-year-old will break into the top 20 in the women's singles rankings this week."
+      "headline": "Tanvi Sharma loses Syed Modi final, but set for top-20 breakthrough at 17Tanvi Sharma lost the Syed Modi International final to Supaninda Katethong in three games on Sunday in Lucknow. The 17-year-old will break into the top 20 in the women's singles rankings this week."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-australia-4th-t20i-mitchell-marsh-century-england-clinch-series-3049728-2026-11-29",
-      "headline": "Mitchell Marsh's heroic century in vain as England clinch T20I series vs Australia Mitchell Marsh's blistering 119 went in vain as England defeated Australia by seven runs in the fourth T20I to take an unassailable 3-1 lead in the series. Sam Curran's unbeaten 50 helped England recover from 32 for 4 before their bowlers held their nerve."
+      "headline": "Mitchell Marsh's heroic century in vain as England clinch T20I series vs AustraliaMitchell Marsh's blistering 119 went in vain as England defeated Australia by seven runs in the fourth T20I to take an unassailable 3-1 lead in the series. Sam Curran's unbeaten 50 helped England recover from 32 for 4 before their bowlers held their nerve."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/video/dhruv-jurel-rues-missing-christchurch-test-century-parents-india-vs-new-zealand-3049667-2026-11-29",
-      "headline": "Dhruv Jurel rues missing Christchurch Test century in front of family IND vs NZ, 2nd Test Day 3: Dhruv Jurel admitted that he regretted missing out on a century in the Christchurch Test, especially with his family watching him play. He scored 88 off 170 balls before being dismissed by Kyle Jamieson."
+      "headline": "Dhruv Jurel rues missing Christchurch Test century in front of familyIND vs NZ, 2nd Test Day 3: Dhruv Jurel admitted that he regretted missing out on a century in the Christchurch Test, especially with his family watching him play. He scored 88 off 170 balls before being dismissed by Kyle Jamieson."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-second-test-jurel-jamieson-christchurch-pitch-3049650-2026-11-29",
-      "headline": "Easier batting on Days 4 and 5? Contrasting views emerge on Christchurch pitch NZ vs IND, 2nd Test: Dhruv Jurel expects the Christchurch pitch to become easier for batting, but Kyle Jamieson believes there is still enough movement and bounce for the bowlers. Rain could also influence the final day's play."
+      "headline": "Easier batting on Days 4 and 5? Contrasting views emerge on Christchurch pitchNZ vs IND, 2nd Test: Dhruv Jurel expects the Christchurch pitch to become easier for batting, but Kyle Jamieson believes there is still enough movement and bounce for the bowlers. Rain could also influence the final day's play."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kyle-jamieson-bouncers-akash-deep-concussion-india-new-zealand-christchurch-test-3049641-2026-11-29",
-      "headline": "Kyle Jamieson explains bouncer barrage at Akash Deep: Why should I care? Kyle Jamieson unleashed a barrage of bouncers at Akash Deep on Day 3 of the Christchurch Test. The incident appeared to have its roots in India's earlier use of short-pitched bowling, while New Zealand strengthened their grip on the Test with a 243-run lead at stumps."
+      "headline": "Kyle Jamieson explains bouncer barrage at Akash Deep: Why should I care?Kyle Jamieson unleashed a barrage of bouncers at Akash Deep on Day 3 of the Christchurch Test. The incident appeared to have its roots in India's earlier use of short-pitched bowling, while New Zealand strengthened their grip on the Test with a 243-run lead at stumps."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jasprit-bumrah-pace-dip-sunil-gavaskar-new-normal-new-zealand-tests-3049570-2026-11-29",
-      "headline": "Is Jasprit Bumrah slowing down? Gavaskar hints at new normal for India's pace ace NZ vs IND: Jasprit Bumrah's pace has dipped during India's New Zealand tour, prompting questions about his workload and fitness. Sunil Gavaskar believes 135 kph could become the new normal for the Indian pace spearhead."
+      "headline": "Is Jasprit Bumrah slowing down? Gavaskar hints at new normal for India's pace aceNZ vs IND: Jasprit Bumrah's pace has dipped during India's New Zealand tour, prompting questions about his workload and fitness. Sunil Gavaskar believes 135 kph could become the new normal for the Indian pace spearhead."
     },
     {
       "sentiment": "positive",
@@ -440,36 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-sindarov-draw-game-4-world-chess-championship-geneva-3049382-2026-11-28",
       "headline": "Gukesh and Sindarov play 4th straight draw in World Championship matchD Gukesh and Javokhir Sindarov played out their fourth consecutive draw at the 2026 World Chess Championship, with the scores remaining level at 2-2. Gukesh created more opportunities to press for a win, but Sindarov showed defensive resilience to deny the Indian a breakthrough."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-women-beat-china-third-straight-asian-champions-trophy-title-deepika-3049343-2026-11-28",
-      "headline": "Deepika's brace powers India women to hat-trick of Asian Champions Trophy titlesIndia defeated China to clinch their third consecutive Women's Asian Champions Trophy title, completing a historic hat-trick of crowns. Deepika scored twice from penalty corners while Ishika added a goal as the hosts maintained their unbeaten run."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rinku-singh-kkr-captain-ipl-2027-irfan-pathan-shai-hope-3049308-2026-11-28",
-      "headline": "Rinku Singh is the best option to lead KKR in IPL 2027, feels Irfan PathanIrfan Pathan backed Rinku Singh to fill KKR's captaincy vacancy ahead of the IPL 2027 auction. His endorsement highlights the franchise's limited leadership options, although Shai Hope remains an auction alternative."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/cameron-bancroft-australia-test-recall-sandpapergate-george-bailey-3049266-2026-11-28",
-      "headline": "Bancroft wasn't blacklisted from Tests over Sandpapergate, asserts George BaileyGeorge Bailey has denied that Cameron Bancroft's comments in 2021 about the 2018 Sandpapergate scandal played any role in his continued absence from Australia's Test team."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-alastair-cook-test-cricket-3049215-2026-11-28",
-      "headline": "Sooryavanshi can shine in Tests, the format needs players like him: Alastair CookAlastair Cook believes Vaibhav Sooryavanshi has the talent and fearless approach to make a mark in Test cricket, adding that the format needs inspirational players like him. The former England captain hopes the teenage sensation can replicate his white-ball dominance in red-ball cricket and inspire the next generation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-shot-selection-r-ashwin-test-captaincy-nz-vs-ind-2nd-test-3049201-2026-11-28",
-      "headline": "This is why Pant is not Test captain: R Ashwin slams shot selectionR Ashwin questions Rishabh Pant's reckless shot selection, arguing that poor decision-making has cost India and prevented the wicketkeeper-batter from realising his full potential. He also questions how often Pant's attacking approach has won matches."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/jasprit-bumrah-india-coach-backs-pacer-after-tough-new-zealand-series-3049144-2026-11-28",
-      "headline": "Wickets will come for Bumrah: India spin coach backs pacer after tough NZ seriesIndia's spin-bowling coach has backed Jasprit Bumrah after a difficult series against New Zealand, insisting wickets will come for the star pacer. The coach highlighted Bumrah's ability to adapt his bowling according to pitch conditions."
     }
   ],
   "education": [
@@ -569,7 +569,7 @@
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/19850430-bihar-cm-bindeshwari-dubey-says-no-teachers-appointments-would-be-allowed-on-ad-hoc-basis-769995-2013-12-06",
       "headline": "Bihar University: Lessons of the pastPoliticians in Bihar have long been notorious for meddling with higher education. Rules have been changed and appointments made under their pressure - all under the ruse of \"creating a better academic climate\"."
     }
