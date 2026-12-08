@@ -2,6 +2,41 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tk-kurien-step-down-after-one-decade-premji-invest-new-ceo-ravi-kiran-vadapally-take-over-3056628-2026-12-08",
+      "headline": "T K Kurien to step down as Premji Invest CEO, Ravi Kiran Vadapally named successorT K Kurien will step down as Premji Invest CEO, with Ravi Kiran Vadapally taking charge in April 2027. The transition accompanies a stronger AI focus, a fifth fund and Rishad Premji's expanded role."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-surges-700-points-why-is-the-stock-market-rising-today-3056583-2026-12-08",
+      "headline": "Sensex surges 700 points: Why is the stock market rising today?Dalal Street was buzzing on Tuesday as the Sensex surged over 700 points, supported by gains across several sectors. So, what is fuelling the optimism, and which stocks are leading the rally?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/bharat-forge-shares-rise-beml-data-patterns-amca-stealth-fighter-5th-gen-prototype-project-win-3056517-2026-12-08",
+      "headline": "Bharat Forge, BEML, Data Patterns shares gain up to 13% on 5th-gen fighter jet dealBharat Forge shares jumped 8.56% to Rs 1,998.65, while BEML gained 5.89% to Rs 2,580. Data Patterns (India) was the biggest gainer among the three, rising 13.03% to Rs 4,972.30, according to the market snapshot."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-nifty-trade-flat-it-stocks-slide-realty-psu-banks-gain-3056486-2026-12-08",
+      "headline": "Sensex, Nifty trade flat as IT stocks slide; realty and PSU banks support marketSensex and Nifty traded marginally higher as sectoral gains countered an IT sell-off. Falling crude prices and renewed FII buying remained key supports for market resilience."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tata-sons-ipo-tata-steel-motors-power-indian-hotel-stake-sale-shapoorji-pallonji-group-3056462-2026-12-08",
+      "headline": "Tata Sons IPO: From Tata Steel to Tata Power, who could sell shares?Tata Sons has opened talks with group companies about selling holdings through its proposed IPO. The potentially record-sized listing faces opposition from Tata Trusts alongside litigation and RBI requirements."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/spicejet-seeks-rs-250-crore-funding-lifeline-dealy-bank-action-amid-flight-suspension-3056433-2026-12-08",
+      "headline": "SpiceJet's latest SOS: Airline seeks Rs 250 crore lifeline as flights stay groundedSpiceJet is seeking Rs 250 crore and has reportedly asked lenders to defer action during its flight suspension. The funding push comes amid mounting liabilities, heavy losses and concerns raised by its former auditor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/spicejet-auditor-quits-kalyaniwalla-mistryrs-4000-crore-unverified-transactions-aviation-crisis-3056426-2026-12-08",
+      "headline": "SpiceJet auditor quits after flagging over Rs 4,000 crore in unverified dealsSpiceJet confirmed the resignation in a December 7 exchange filing, saying its board had accepted Kalyaniwalla & Mistry's resignation as statutory auditor of the airline and its material subsidiary, SpiceXpress and Logistics Private Limited, after completion of the audit for FY26."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/nirmala-sitharaman-questions-nvidia-handling-of-jensen-huang-saga-flags-serious-governance-issue-3056395-2026-12-08",
       "headline": "Serious governance issue: FM Sitharaman on Nvidia's handling of Jensen Huang sagaNirmala Sitharaman has flagged governance concerns at Nvidia following the abrupt exit and reinstatement of chief executive Jensen Huang, describing the episode as a \"serious governance issue\". The row is unfolding alongside growing scrutiny of Nvidia's dealings with China."
     },
@@ -64,44 +99,94 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/spicejet-auditors-quit-rs-4135-crore-fy26-entries-going-concern-doubts-3055679-2026-12-07",
       "headline": "Rs 4,000 crore under question: Why SpiceJet's auditor raised red flagsSpiceJet's auditor questioned financial entries exceeding Rs 4,135 crore in its FY26 accounts. Evidence gaps and liquidity pressures also raised doubts about the airline's going concern assumptions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-stock-market-23-hour-trading-why-sebi-wont-copy-timings-indian-investors-should-know-3055629-2026-12-07",
-      "headline": "US stocks to trade for 23 hours: What it means for investors, why Sebi won't followUS exchanges have introduced 23-hour weekday trading, enabling Indian investors to transact during daytime. Sebi remains cautious about longer domestic sessions because of liquidity, cybersecurity and operational costs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/oyo-ipo-prism-price-band-rs-12-13-december-11-opening-details-3055620-2026-12-07",
-      "headline": "OYO IPO: PRISM sets Rs 12-13 price band for December 11 openingThe company has fixed a price band of Rs 12-13 per share for the Rs 3,350-crore IPO, valuing it at around Rs 22,957 crore at the upper end of the band. The IPO will close on December 15."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-150-points-higher-nifty-above-25700-infosys-up-2-3055590-2026-12-07",
-      "headline": "IT stocks lift Sensex, Nifty as markets start the week on a positive noteThe Sensex was trading at 83,927.57, up 130.63 points or 0.16%. The Nifty 50 was at 25,736.65, up 37.75 points or 0.15%, at 9:28 am."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/failed-airlines-close-shut-in-india-11-spicejet-losses-flight-suspension-jet-airways-3055577-2026-12-07",
-      "headline": "India's aviation graveyard: 11 airlines that shut down as SpiceJet strugglesSpiceJet suspended scheduled flights amid mounting losses and cash-flow constraints. The crisis has renewed attention on 11 airlines that exited India over a decade ago."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/sebi-new-fno-expiring-closing-rules-expiry-settlement-retail-investors-3055558-2026-12-07",
-      "headline": "Sebi changes F&O expiry rules from today: What stock market traders must knowThe revised framework changes the Closing Auction Session (CAS), shortens the period used to determine the closing price of eligible stocks and brings forward the trading cut-off for index futures and options contracts on expiry days."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-stock-markets-nyse-nasdaq-switch-to-23-hour-trading-to-woo-global-investors-3055519-2026-12-07",
-      "headline": "US stock markets switch to 23-hour trading to woo global investorsThe new schedule allows investors to trade listed stocks for 23 hours a day, from Sunday evening through Friday evening. Exchanges will suspend trading for one hour every evening from Monday to Thursday, between 8 pm and 9 pm Eastern Time (6:30 am to 7:30 am IST), for maintenance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/grounded-planes-mounting-losses-spicejets-financial-crisis-deepens-with-rs-1838-crore-loss-3055118-2026-12-06",
-      "headline": "Grounded planes, Rs 1,838 crore loss: SpiceJet fights for survivalThe airline reported a net loss of Rs 697.65 crore in the January-March quarter alone, underlining the pressure on its finances as it struggles to get its operations back on a stable footing."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dharmendra-91st-birth-anniversary-sunny-bobby-esha-deol-share-memories-3056603-2026-12-08",
+      "headline": "Dharmendra's 91st birth anniversary: Sunny, Bobby, Esha share unseen family moments Sunny Deol, Bobby Deol and Esha Deol remembered Dharmendra on his 91st birth anniversary. Their posts celebrated cherished family moments while reflecting the enduring grief over his absence."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ar-ameen-vijay-in-flight-photograph-wins-fans-affection-3056594-2026-12-08",
+      "headline": "AR Rahman's son's in-flight picture with CM Vijay takes social media by surprise AR Ameen shared a picture with Tamil Nadu Chief Minister Vijay aboard an Emirates flight from Chennai to Dubai. The two were travelling to different destinations for their respective commitments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kalki-2-shoot-amitabh-bachchan-prabhas-set-photos-3056586-2026-12-08",
+      "headline": "Big B begins Kalki 2 shoot with 'stratospheric superstar' Prabhas, shares set pics Amitabh Bachchan has begun filming Kalki 2 and shared set photographs with Prabhas. His blog post confirms their reunion while praising his co-star's humility and dedication."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/mindy-kaling-glp-1-weight-loss-medication-health-journey-3056469-2026-12-08",
+      "headline": "Mindy Kaling finally feels 'liberated' after revealing GLP-1 use for weight loss Mindy Kaling has spoken openly about using GLP-1 medication since 2022 to manage her weight. She says the treatment improved her long-term health focus and helped her feel more like herself."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kartik-aaryan-isnt-the-only-snake-in-naagzilla-ravi-kishan-says-hes-playing-giant-python-3056558-2026-12-08",
+      "headline": "Kartik isn't the only snake in Naagzilla, Ravi Kishan says he's playing giant python Actor-politician Ravi Kishan revealed that he will play a giant shape-shifting python in Naagzilla, alongside Kartik Aaryan. Speaking at Agenda AajTak 2026, he shared details about the fantasy comedy produced by Karan Johar."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/sara-ali-khan-revisits-kedarnath-memories-says-co-star-sushant-shaped-who-she-is-3056533-2026-12-08",
+      "headline": "Sara Ali Khan revisits Kedarnath memories, says co-star Sushant shaped who she is Sara Ali Khan remembered Sushant Singh Rajput as Kedarnath completed eight years. Her emotional post recalled their friendship, her debut and his influence on her journey."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-scores-a-spot-in-neymar-jr-f1-photo-dump-fans-cant-get-enough-3056511-2026-12-08",
+      "headline": "Ranveer Singh scores a spot in Neymar Jr's F1 photo dump, fans can't get enough Brazilian footballer Neymar Jr shared a picture with actor Ranveer Singh from the 2026 Abu Dhabi Grand Prix. The post also featured several global celebrities and caught the attention of Indian fans."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/apoorva-lakhia-deletes-maatrubhumi-post-after-supreme-court-madirapan-setback-3056484-2026-12-08",
+      "headline": "Maatrubhumi director deletes Insta post on film's struggles after court setback Filmmaker Apoorva Lakhia appears to have deleted his post detailing the hurdles faced by his latest film Maatrubhumi. The note defended the film, addressed criticism and thanked Salman Khan for his support."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/dr-hassan-release-date-postponed-when-will-nawazuddin-siddiqui-series-stream-3056479-2026-12-08",
+      "headline": "Dr Hassan release date postponed: When will Nawazuddin Siddiqui's series stream? Actor Nawazuddin Siddiqui's medical drama Dr Hassan, an Indian adaptation of the American series House, has been postponed. The JioHotstar show also stars Dia Mirza and is directed by Rohan Sippy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-darkest-enemy-yet-3056474-2026-12-08",
+      "headline": "Spider-Man Beyond the Spider-Verse trailer: Miles Morales faces his darkest enemy yet Sony Pictures has unveiled the first trailer for Spider-Man: Beyond the Spider-Verse. The trilogy finale pits Miles Morales against his Earth-42 counterpart as his family and multiple universes face danger."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/j-balvin-mumbai-concert-reggaeton-hits-mukesh-mills-3056440-2026-12-08",
+      "headline": "J Balvin brings reggaeton fever and Latin energy to Mumbai with a high-energy gig J Balvin performed his biggest reggaet\u00f3n hits at Mumbai's Mukesh Mills Compound during the weekend. The Jameson Connects show brought Latin and electronic music cultures together."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/munna-bhai-mbbs-reunion-og-pappa-steals-the-show-as-sanjay-dutt-reunites-with-cast-3056425-2026-12-08",
+      "headline": "Munna Bhai MBBS reunion: OG Pappa steals the show as Sanjay Dutt reunites with cast Sanjay Dutt and his Munna Bhai M.B.B.S. co-stars got together in Mumbai ahead of the film's return to theatres. The reunion brought back memories of the 2003 comedy, from its much-loved characters to the classic comic moments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/manish-malhotra-60th-birthday-aishwarya-rai-abhishek-bachchan-bollywood-stars-3056427-2026-12-08",
+      "headline": "Aishwarya brings the drama in red hair, joins Abhishek at Manish Malhotra's birthday Aishwarya Rai Bachchan and Abhishek Bachchan joined Bollywood stars at Manish Malhotra's 60th birthday celebration. The black-themed gathering also spotlighted Karan Johar's warm and humorous tribute to the designer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-day-33-collection-worldwide-1900-crore-gross-kannada-top-five-3056420-2026-12-08",
+      "headline": "Ramayana box office Day 33: Big drop after Rs 1,900 crore, 5th biggest Kannada hit Ramayana: Part One earned Rs 2.45 crore India nett on Day 33 after a steep Monday decline. The film crossed Rs 1,915 crore worldwide and entered the Kannada box office top five."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kani-kusruti-casteism-malayalam-cinema-dalit-representation-wcc-impact-3056407-2026-12-08",
+      "headline": "Actor Kani Kusruti flags caste bias in Malayalam cinema, credits women's film body Kani Kusruti spoke about caste discrimination and the lack of Dalit representation in Malayalam cinema. She also credited the Women in Cinema Collective with improving film-set conditions and complaint mechanisms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yashs-rs-3100-crore-club-ramayana-records-that-make-him-a-box-office-giant-3055698-2026-12-08",
+      "headline": "Yash's Rs 3,100-crore club: Ramayana records that make him a box-office giant Actor Yash has broken multiple box-office records as Ramayana crossed Rs 1,900 crore worldwide. The milestone expands his theatrical reach across Indian languages and overseas markets."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/maatrubhumi-vs-eetha-day-4-shraddha-kapoor-film-scores-salman-khans-slips-on-first-monday-3056405-2026-12-08",
+      "headline": "Maatrubhumi vs Eetha Day 4: Shraddha film scores, Salman's slips on first Monday Shraddha Kapoor's Eetha stayed ahead of Salman Khan's Maatrubhumi at the box office on Monday. The musical drama crossed Rs 30 crore nett in India within four days."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/kannada-superstar-kiccha-sudeep-hints-at-political-entry-ramya-invites-him-congress-3056349-2026-12-07",
@@ -111,203 +196,113 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/sakshi-tanwar-continues-shabd-chiriya-season-2-shoot-despite-fracture-3056195-2026-12-07",
       "headline": "Sakshi Tanwar continues shooting despite severe fracture Actor Sakshi Tanwar returned to the Shabd Chiraiya Season 2 set after suffering a severe fracture. Her decision to complete pending scenes drew praise for her commitment and professionalism."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ayushmann-khurrana-on-genre-bending-films-gen-z-and-his-outsider-journey-3056215-2026-12-07",
-      "headline": "Ayushmann Khurrana on genre-bending films, Gen Z and his outsider journey Actor Ayushmann Khurrana discussed his unconventional film choices at Agenda AajTak 2026. He said starting conversations mattered more than creating a signature genre."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/stree-3-dinesh-vijan-december-2027-release-biggest-franchise-film-3056176-2026-12-07",
-      "headline": "Stree 3 will be biggest film in the franchise, says producer Dinesh Vijan Dinesh Vijan said the completed Stree 3 script promises the franchise's biggest film yet. Production will wait for director Amar Kaushik, with a December 2027 release planned."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/golden-globes-2027-nominations-the-odyssey-leads-with-nine-nods-3056152-2026-12-07",
-      "headline": "Golden Globes 2027: The Odyssey tops nominations with nine nods The 2027 Golden Globe nominations were announced by Cara Delevingne and Mike Colter. The Odyssey leads the film field, while Beef tops television ahead of Nikki Glaser's return."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/inside-manish-malhotra-star-studded-60th-birthday-celebration-3056120-2026-12-07",
-      "headline": "Inside Manish Malhotra's 60th birthday: Kajol, Raveena, Alia lead star lineup Fashion designer Manish Malhotra celebrated his 60th birthday with actors he has styled across three decades. The gathering reflected his enduring Bollywood bonds and growing ties with a younger generation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shraddha-kapoor-blushes-special-someone-instagram-captions-rahul-mody-3056094-2026-12-07",
-      "headline": "Shraddha Kapoor blushes, says 'special someone' helps her with social media posts Shraddha Kapoor said a special writer-director helps film her videos and craft Instagram captions. Her blush and refusal to name the person fuelled curiosity about Rahul Mody."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-ji-toh-lavani-nahi-kar-rahe-na-shraddha-dismisses-eetha-maatrubhumi-clash-3056083-2026-12-07",
-      "headline": "Salman not doing Lavani, I'm not soldier: Shraddha dismisses Eetha-Maatrubhumi clash Shraddha Kapoor and Dinesh Vijan dismissed the box office competition between Eetha and Maatrubhumi as clickbait. While speaking at Agenda AajTak 2026, they highlighted India's large theatrical market and Salman Khan's support for Eetha."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/sanki-first-look-a-bloodied-ahan-shetty-stands-between-medha-rana-and-danger-3056055-2026-12-07",
-      "headline": "Sanki first look: A bloodied Ahan Shetty stands between Medha Rana and danger Actor Ahan Shetty has unveiled his first look from Sanki, his next film after Border 2. The action-romance film also stars Medha Rana and is directed by Tinu Suresh Desai."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-sethupathi-bigg-boss-tamil-blazer-slavery-imagery-backlash-3055918-2026-12-07",
-      "headline": "Vijay Sethupathi faces heat over slavery-themed blazer on Bigg Boss Tamil 10 Vijay Sethupathi is facing criticism over a blazer worn on Bigg Boss Tamil 10. Viewers have accused its embroidered design of glorifying white supremacy and slavery. Neither the actor nor the makers have responded."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/sabki-taqdeer-mein-akelapan-prahlad-cha-panchayat-5-dialogue-thats-breaking-hearts-3055688-2026-12-07",
-      "headline": "Sabki taqdeer mein akelapan...: Prahlad Cha's Panchayat 5 line that's breaking hearts Actor Faisal Malik's Prahlad Cha has once again emerged as the soul of Panchayat in Season 5. His poignant reflection to Pradhan Ji on accepting loneliness as an inescapable truth has left the internet deeply moved."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/story/anjali-varma-what-we-know-about-the-aspiring-actor-in-mumbai-firearms-case-3055972-2026-12-07",
-      "headline": "Anjali Varma: What we know about the aspiring actor in Mumbai firearms case Anjali Varma is a 22-year-old aspiring actor from Shimla who moved to Mumbai to pursue a career in films. She was arrested by the Mumbai Crime Branch in an alleged illegal firearms trafficking case."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-actors-blankets-prasad-lucknow-bada-mangal-promotion-3055964-2026-12-07",
-      "headline": "Hanuman Ansh stars recall wearing blankets in summer, visiting pandals for promotion Shobinaw Satyaa and Purnima Tiwari recalled promoting Hanuman Ansh by serving prasad across Lucknow. The campaign combined Bada Mangal celebrations with Neem Karoli Baba's message of service."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-trailer-ananya-panday-has-a-new-lover-an-ex-and-plenty-of-drama-3055897-2026-12-07",
-      "headline": "Call Me Bae 2 trailer: Ananya Panday has a new lover, an ex and plenty of drama The Call Me Bae season 2 trailer places Bella between new beginnings and returning complications. Her past threatens both a budding romance and her fresh career opportunity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kiccha-sudeep-politics-entry-prashanth-eliminated-bigg-boss-kannada-13-3055810-2026-12-07",
-      "headline": "Time will decide: Kichcha Sudeep hints at political entry on Bigg Boss stage Kichcha Sudeep addressed speculation about his political entry on the Bigg Boss Kannada stage, saying he would enter politics to work, not to become an inspiration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/jaan-hai-tu-meri-teaser-vedang-raina-naomika-saran-dark-romance-3055838-2026-12-07",
-      "headline": "Jaan Hai Tu Meri teaser: Vedang, Naomika's love story takes a dark turn The teaser of Jaan Hai Tu Meri, featuring Vedang Raina and debutante Naomika Saran, was unveiled today. The romantic drama shifts towards obsession, violence and remorse ahead of its Valentine's week 2027 release."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/makkal-kaavalan-cbfc-row-rajmohan-arumugam-condemns-ambedkar-name-censorship-3055819-2026-12-07",
-      "headline": "Deeply painful: Minister Rajmohan on censor board muting Ambedkar in Makkal Kaavalan Tamil Nadu minister Rajmohan Arumugam has criticised the censor board over its directive to mute the protagonist's name, Ambedkar, and blur it in Makkal Kaavalan. Calling the move deeply painful, he said the legacy of Dr BR Ambedkar and the voices of Ambedkarites could not be silenced."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-54-records-rs-1900-crore-global-collection-800-crore-hindi-3055715-2026-12-07",
-      "headline": "Rs 1,900 crore, 54 records and counting: Ramayana's 30 days of box-office glory Ranbir Kapoor and Yash's Ramayana crossed Rs 800 crore in Hindi while completing 32 days in theatres. The milestone extended its record-breaking run as worldwide earnings approached Rs 2,000 crore."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/amid-madirapan-row-maatrubhumi-director-apoorva-lakhia-says-creativity-became-casualty-salman-khan-3055829-2026-12-07",
-      "headline": "Couldn't name our country: Maatrubhumi director bares all on film's painful journey Director Apoorva Lakhia detailed the creative restrictions and release hurdles faced by Maatrubhumi. His remarks followed the Supreme Court setback over the removal of Madirapan."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-beats-sindarov-first-win-chess-world-championship-game-11-match-report-3056370-2026-12-08",
-      "headline": "Gukesh finally breaks the wall, beats Sindarov in Game 11 to keep title bid aliveGukesh kept his World Championship title defence alive with a crucial victory over Javokhir Sindarov in Game 11. The defending champion struck back to cut the deficit to 5-6, setting up a tense finish to the match."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/cbfc-statement-makkal-kaavalan-row-dr-ambedkar-character-name-change-3056653-2026-12-08",
+      "headline": "Name change advised given Dr Ambedkar's stature: CBFC denies censoring charge in Makkal Kaavalan rowName change advised given Dr Ambedkar's stature: CBFC denies censoring charge in Makkal Kaavalan row"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/nirmala-sitharaman-questions-nvidia-handling-of-jensen-huang-saga-flags-serious-governance-issue-3056395-2026-12-08",
-      "headline": "Serious governance issue: FM Sitharaman on Nvidia's handling of Jensen Huang sagaNirmala Sitharaman has flagged governance concerns at Nvidia following the abrupt exit and reinstatement of chief executive Jensen Huang, describing the episode as a \"serious governance issue\". The row is unfolding alongside growing scrutiny of Nvidia's dealings with China."
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-chess-world-championship-spanish-commentary-racism-3056529-2026-12-08",
+      "headline": "Brown banana: Spanish commentators' racist digs at Gukesh shock chess worldSpanish commentators on Chess.com's World Championship broadcast have faced backlash for mocking Indian accents during Gukesh's win over Javokhir Sindarov. Social media users have called on the platform to investigate the remarks and issue a public apology."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indian-air-force-chief-ashutosh-dixit-says-tejas-lca-drdo-kaveri-jet-engine-test-ge-itspc-3056101-2026-12-07",
-      "headline": "IAF has lent DRDO Tejas plane to test indigenous Kaveri jet engine: Air Force chiefThe Indian Air Force has given the DRDO a Tejas fighter plane to test the indigenous Kaveri engine, instead of the one supplied by GE, Air Chief Marshal Ashutosh Dixit said at Agenda AajTak 2026. The plan is to conduct a land test within 1.5 years, in an attempt to close a critical technical gap and make India self-reliant."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-madurai-thiruparankundram-dargah-crescent-flag-row-sandhanakoodu-festival-deepathoon-3056565-2026-12-08",
+      "headline": "Row over flag-hoisting at dargah near Deepathoon, SC to hear case tomorrowA fresh row has erupted over the dargah's plan to hoist a crescent flag atop Thiruparankundram hill ahead of the annual festival, with a Hindu outfit opposing the move and the dargah going to Supreme Court."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-uttar-pradesh-assembly-2027-poll-strategy-party-leaders-hat-trick-lok-sabha-seats-3056076-2026-12-07",
-      "headline": "BJP's UP hat-trick strategy: 40 leaders deployed across 80 Lok Sabha seatsThe BJP has assigned 40 outstation leaders to oversee all 80 Lok Sabha constituencies in Uttar Pradesh for the 2027 Assembly polls. The deployment aims to rebuild booth-level strength after the party's 2024 Lok Sabha poll setback."
+      "url": "https://www.indiatoday.in/world/story/pakistan-khawaja-asif-bureaucracy-police-balochistan-posting-india-reko-diq-attack-3056567-2026-12-08",
+      "headline": "Pak's own goal after blaming India, Khawaja Asif slams officials after Baloch attackPakistan moved swiftly to blame India for the deadly attack on the Reko Diq mining project in Balochistan. However, its defence minister, Khawaja Asif, seems to have punctured that narrative. He pointed to an increasing number of police officers and bureaucrats shunning Balochistan postings."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/holland-hitler-stefan-wijkamp-sentenced-germany-glorifying-nazism-itspc-3051980-2026-12-08",
-      "headline": "He looks like Hitler, hails him. Germany just jailed himA Dutch neo-Nazi, nicknamed 'Holland Hitler' for his striking resemblance to Adolf Hitler, has been sentenced to eight months in prison in Germany for praising the Nazi dictator, glorifying Nazism and inciting hatred. He had argued that his remarks were protected by freedom of speech, but the court rejected his defence."
+      "url": "https://www.indiatoday.in/opinion/story/the-bihar-realignment-will-prashant-kishor-and-rahul-gandhi-join-forces-3056622-2026-12-08",
+      "headline": "The Bihar realignment: Will Prashant Kishor and Rahul Gandhi join forces?As the Congress looks for a way out of the RJD's shadow, a possible rapprochement with Jan Suraaj presents both an opportunity and a dilemma."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kalli-purie-agenda-aaj-tak-2026-impact-journalism-public-issues-3055661-2026-12-07",
-      "headline": "Beyond breaking news, our focus is on impact that drives change: Kalli Purie at Agenda AajTakIndia Today Group Vice-Chairperson and Executive Editor-in-Chief Kalli Purie outlined AajTak's growing focus on impact journalism at Agenda AajTak 2026. She said the organisation would use its reach to advance public welfare and systemic change."
+      "url": "https://www.indiatoday.in/india/story/akhilesh-yadav-ayodhya-visit-seers-demand-apology-1990-police-firing-kar-sevaks-itspc-3056560-2026-12-08",
+      "headline": "Apologise first over police firing: Seers warn Akhilesh Yadav over Ayodhya visitSeers have demanded an apology from Samajwadi Party chief Akhilesh Yadav over the 1990 police firing on kar sewaks amid reports that he would be visiting the Ayodhya Ram temple today. They warned of black flags and protests if the Kannauj MP visited the Ram temple without expressing regret first."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/tilak-varma-criticism-rohit-sharma-advice-gautam-gambhir-commentators-3056160-2026-12-07",
-      "headline": "After Gambhir's dig at commentators, Tilak Varma talks about dealing with criticismGautam Gambhir's fiery remarks against commentators and former cricketers have kept Indian cricket's criticism debate alive. While Tilak Varma credits Rohit Sharma for teaching him to shut out outside noise, Akash Deep believes criticism can also help players improve."
+      "url": "https://www.indiatoday.in/education-today/news/story/manish-sharma-appointed-accenture-americas-ceo-after-john-walsh-exit-no-iit-iim-tag-3056460-2026-12-08",
+      "headline": "No IIT-IIM tag, 31 years at Accenture: How Manish Sharma rose to the topAccenture has appointed Manish Sharma CEO-Americas after terminating John Walsh following an independent review. The University of Mumbai graduate returns to lead the company's largest geographical market. Here's a look at what he studied and how he made his way to lead Accenture Americas."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/nvidia-board-faces-legal-action-over-jensen-huang-return-before-affair-probe-was-over-3056369-2026-12-08",
-      "headline": "Nvidia board faces legal action over Huang's return before affair probe was overThe lawsuit was reportedly filed on Friday in Delaware Chancery Court by Rob Jennis, a trustee of the Jennis Trust and a beneficial owner of Nvidia shares. It challenges the board's decision to bring Huang back just 11 days after he resigned, arguing that directors acted before completing an independent investigation into the allegations surrounding him."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/narendra-modi-murugan-visit-bjp-hindutva-strategy-tamil-nadu-3056089-2026-12-07",
-      "headline": "From Ram to Murugan: History repeats, but will politics follow?Nearly four decades after the BJP enlisted Ram in its quest for national power, Narendra Modi has turned to Murugan in its bid for a political foothold in Tamil Nadu. The spectacle was impressive, the symbolism impeccable, but Tamil Nadu's bhakti has repeatedly confounded the electoral arithmetic of Hindutva."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/accenture-sacks-americas-ceo-john-walsh-undisclosed-employee-relationship-3056048-2026-12-07",
-      "headline": "Accenture sacks Americas CEO John Walsh over undisclosed relationship with employeeThe IT consulting firm said on Monday that Walsh's employment had been terminated for cause following an investigation conducted by an external law firm. The probe concluded that the senior executive had breached company rules by not disclosing the relationship, prompting the company to take disciplinary action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-praises-166-mps-opposing-delimitation-constitution-amendment-bill-ptag-3056190-2026-12-07",
-      "headline": "Defied threats, rejected crores: Rahul to 166 MPs who opposed Delimitation BillRahul Gandhi praised the 166 Lok Sabha MPs who voted against the delimitation-linked Constitution amendment Bill, alleging they resisted threats and rejected money to defend democracy. In a letter, he called the BJP a \"sinking ship\" and said the Opposition's stand would lead to eventual victory."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-ncr-aqi-drops-from-400-to-65-as-northwesterly-winds-clear-pollution-3055839-2026-12-07",
-      "headline": "Delhi's AQI at 65: What cleaned the toxic air? Blue skies emergeDelhi-NCR's AQI fell from around 400 to nearly 60 on Monday as strong northwesterly winds dispersed pollutants. The sharp improvement brought blue skies, though night-time pollution may rise again."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-ji-toh-lavani-nahi-kar-rahe-na-shraddha-dismisses-eetha-maatrubhumi-clash-3056083-2026-12-07",
-      "headline": "Salman not doing Lavani, I'm not soldier: Shraddha dismisses Eetha-Maatrubhumi clashShraddha Kapoor and Dinesh Vijan dismissed the box office competition between Eetha and Maatrubhumi as clickbait. While speaking at Agenda AajTak 2026, they highlighted India's large theatrical market and Salman Khan's support for Eetha."
+      "url": "https://www.indiatoday.in/cities/chennai/story/vandalur-tiger-escape-schools-colleges-closed-chennai-search-3056428-2026-12-08",
+      "headline": "Man-eating tiger on the loose spotted on Chennai highway, NSG commandos join hunt Live UpdatesVideos showing the 12-year-old man-eating tiger running along the Chennai highway have gone viral. Authorities have declared a holiday for schools and colleges in Vandalur as a safety precaution."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/punjab/story/navjot-kaur-sidhu-contest-amritsar-east-punjab-assembly-elections-3056367-2026-12-08",
-      "headline": "Navjot Kaur Sidhu eyes Amritsar East, says party's vision will decide allianceNavjot Kaur Sidhu confirmed she will contest from Amritsar East but has not chosen a party. Her announcement renewed interest in the Sidhu family's political future in Punjab."
+      "url": "https://www.indiatoday.in/trending-news/story/family-lays-out-a-feast-on-bengaluru-airport-benches-leaves-people-disgusted-3056439-2026-12-08",
+      "headline": "Family lays out a feast on Bengaluru airport benches, leaves people disgustedA family of 11 was filmed eating snacks in Bengaluru airport's waiting area. The clip prompted criticism, though it did not show whether they cleaned up."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/telangana/story/telangana-global-summit-pakistani-qawwali-tajdar-e-haram-atif-aslam-muslim-hindu-backlash-congress-revanth-reddy-itspc-3056072-2026-12-07",
-      "headline": "Pak's Tajdar-e-Haram at Telangana govt summit triggers both Muslims, Hindu outfitsA dance performance set to Atif Aslam's rendition of Tajdar-e-Haram at the Telangana Rising Global Summit, hosted by the Revanth Reddy-led Congress government, has drawn criticism. The song was originally sung by Sabri Brothers. While some Muslims called it an insult to a sacred qawwali in praise of Prophet Muhammad, VHP and BJP leaders questioned the choice of a Pakistani song at a government event."
+      "url": "https://www.indiatoday.in/india/story/akhilesh-yadav-ayodhya-visit-live-updates-dimple-yadav-ram-temple-3056561-2026-12-08",
+      "headline": "Live: BJP calls Akhilesh's Ayodhya visit an ideological victory, Owaisi slams moveNearly three years after the prana pratishtha ceremony of the Ram Lalla idol at the Ram Mandir in Ayodhya, Samajwadi Party chief Akhilesh Yadav is set to visit the Ramjanmabhoomi temple for the very first time. The visit, which has drawn opposition from a section of Hindu seers, comes as political parties gear up for the 2027 Uttar Pradesh Assembly elections. The BJP has sharpened its attack on Akhilesh, demanding an apology for the 1990 police firing on kar sevaks under the Samajwadi Party government."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/baba-ramdev-rules-out-elections-says-he-makes-mps-mlas-cms-pms-political-aspirations-agenda-aajtak-3056231-2026-12-07",
-      "headline": "We make MPs, MLAs, CMs and PMs: Baba Ramdev rules out contesting electionsYoga guru Baba Ramdev, speaking at the Agenda AajTak event, addressed a range of issues, from controversial remarks by Bageshwar Dham's Dhirendra Shastri to the delimitation Bill, caste-based divisions and his own political ambitions."
+      "url": "https://www.indiatoday.in/technology/news/story/anthropic-employee-quits-in-7-months-fears-ai-will-kill-him-and-companies-have-no-safety-plan-3056559-2026-12-08",
+      "headline": "Anthropic staffer quits in 7 months, fears AI will kill him with no safety planGavin Weinberg has joined AI policy group Encode alongside former OpenAI staffer Jasmine Wang, warning that Claude now leads over a quarter of Anthropic's research and urging lawmakers to pass strict rules immediately."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ayushmann-khurrana-on-genre-bending-films-gen-z-and-his-outsider-journey-3056215-2026-12-07",
-      "headline": "Ayushmann Khurrana on genre-bending films, Gen Z and his outsider journeyActor Ayushmann Khurrana discussed his unconventional film choices at Agenda AajTak 2026. He said starting conversations mattered more than creating a signature genre."
+      "url": "https://www.indiatoday.in/science/story/two-cyclones-seen-churning-in-indian-ocean-from-space-india-keeping-watch-3056071-2026-12-08",
+      "headline": "Two cyclones seen churning in Indian Ocean from space, India keeping watchAn INSAT-3DS image shows Cyclone Bertrand and a developing depression on opposite sides of the equator. India is monitoring the depression as it approaches Sri Lanka and could intensify further."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-biennale-2026-delhi-inauguration-pm-modi-rahul-gandhi-vote-chori-venice-pavilion-art-award-3056351-2026-12-08",
-      "headline": "Someone will claim vote chori here too: PM ribs Rahul over India's Venice art awardPrime Minister Narendra Modi took a swipe at Rahul Gandhi over his vote chori allegations, joking that someone might raise similar claims over the public voting that helped India's pavilion win an award at the Venice Art Biennale."
+      "url": "https://www.indiatoday.in/jobs/in-focus/story/aditya-halwasiya-from-st-xaviers-college-and-fordham-university-to-rs-20000-crore-stake-educ-3056553-2026-12-08",
+      "headline": "This St Xavier's alumnus' Rs 159-crore bet turned into a Rs 20,000-crore stake: ReportAditya Halwasiya, a St Xavier's College graduate who pursued higher studies at Fordham University, made headlines after his Rs 159-crore Cupid acquisition grew into a shareholding valued at over Rs 20,000 crore, as per reports."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amca-project-bharat-forge-beml-data-patterns-win-indigenous-stealth-fighter-bid-3056293-2026-12-07",
-      "headline": "Bharat Forge-led consortium wins project to develop India's fifth-gen fighter jetA consortium comprising Bharat Forge, defence PSU BEML and Data Patterns has won the Rs 15,000-crore project to develop India's indigenous fifth-generation fighter jet, the Advanced Medium Combat Aircraft (AMCA), marking a major step in the country's efforts to build homegrown stealth aviation and strengthen domestic defence manufacturing capabilities."
+      "url": "https://www.indiatoday.in/india/story/born-hindu-behave-like-hindu-bjp-ravi-kishan-akhilesh-yadhav-ayodhya-ram-mandir-visit-womens-quota-gen-z-3056528-2026-12-08",
+      "headline": "You were born Hindu, behave like one: Ravi Kishan on Akhilesh's Ram temple runBJP MP Ravi Kishan's remarks at Agenda AajTak 2026 came as Akhilesh Yadav prepared to visit the Ram Temple in Ayodhya with his wife, Dimple Yadav, and offer prayers at Hanumangarhi today."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-claims-9-drone-incursions-indian-says-air-force-defensive-measures-itspc-3056516-2026-12-08",
+      "headline": "Bangladesh claims 9 Indian drone incursions, says Air Force took defensive measuresBangladesh's military has alleged that nine Indian drones entered its airspace from sectors along its western and north-western border on Monday. The Bangladesh Air Force said it detected the objects on radar and took defensive measures before they exited its airspace. Dhaka has not provided any concrete evidence to substantiate its claims."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-govt-grants-z-plus-security-cover-to-rjd-chief-lalu-prasad-yadav-and-former-cm-rabri-devi-3056171-2026-12-07",
-      "headline": "RJD chief Lalu Yadav and ex-Bihar CM Rabri Devi get Z+ security coverThe Bihar government enhanced the security cover for RJD chief Lalu Yadav and his wife and former Chief Minister Rabri Devi to Z+ category. The move comes six months after their security was downgraded, triggering a row between the RJD and the BJP."
+      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/indias-semiconductor-boom-what-class-9-12-students-must-study-to-get-chip-engineering-jobs-3056095-2026-12-08",
+      "headline": "JEE aspirants, here's an engineering career option you may not have consideredFor years, Computer Science has been the most sought-after engineering branch. But India's growing semiconductor industry is opening up another career route. From chip design and testing to manufacturing, here is how school students can choose the right engineering branch, colleges to target, skills to learn, where to find internships and how much these jobs pay."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/surat-police-drug-crackdown-ndps-over-700-allegedly-beaten-covered-tent-3055978-2026-12-07",
+      "headline": "Screams and limping men: Surat Police round up 700 drug accused, 'thrash' themSurat Police rounded up over 700 people previously arrested in drug-related cases and sent them one by one into a covered tent. Several emerged limping and crying in pain amid allegations of police beatings."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-actors-blankets-prasad-lucknow-bada-mangal-promotion-3055964-2026-12-07",
-      "headline": "Hanuman Ansh stars recall wearing blankets in summer, visiting pandals for promotionShobinaw Satyaa and Purnima Tiwari recalled promoting Hanuman Ansh by serving prasad across Lucknow. The campaign combined Bada Mangal celebrations with Neem Karoli Baba's message of service."
+      "url": "https://www.indiatoday.in/auto/the-advisor/story/what-maintenance-do-evs-need-and-are-there-enough-service-centres-3056574-2026-12-08",
+      "headline": "What maintenance do EVs need and are there enough service centres?Electric cars need less routine maintenance than petrol and diesel vehicles, but battery checks, software updates and specialised repairs remain essential. Here's what owners should know about servicing and service centre availability."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/why-tamil-nadu-cm-vijay-has-been-invited-to-2026-nobel-prize-ceremony-in-norway-3056256-2026-12-07",
-      "headline": "Tamil Nadu CM Vijay to attend 2026 Nobel Prize ceremony in NorwayTamil Nadu Chief Minister C Joseph Vijay will attend the 2026 Nobel Prize ceremony in Oslo as a special guest. Before leaving, he reviewed contingency measures after deficient monsoon rainfall raised summer drinking water concerns."
+      "url": "https://www.indiatoday.in/sports/football/story/neymar-jr-india-visit-jamnagar-anant-ambani-vantara-tour-3056207-2026-12-07",
+      "headline": "After Messi, Neymar arrives in India to visit Anant Ambani's VantaraNeymar Jr has arrived in Jamnagar on his first visit to India and is set to tour Vantara. The trip brings the Brazilian football star to the wildlife centre founded under Anant Ambani's vision."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-meets-amit-shah-advice-stay-humble-3056409-2026-12-08",
+      "headline": "Stay humble, focus on cricket: Home Minister Amit Shah's advice to SooryavanshiVaibhav Sooryavanshi met Union Home Minister Amit Shah at his residence in New Delhi on Monday. During the meeting, Shah advised the 15-year-old to stay humble, remain disciplined and keep his focus on cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/mobile-in-one-hand-and-one-on-steering-indians-must-be-forced-to-buy-automatic-cars-3056117-2026-12-08",
+      "headline": "Mobile in one hand and one on steering, Indians must be forced to buy automatic carsIndia Today Technology Editor Javed Anwer argues that India should make automatic cars mandatory to tackle erratic driving, reduce driver stress and improve road safety. He believes freeing drivers from constant gear changes could ease the temptation to juggle mobile phones while driving."
     },
     {
       "sentiment": "positive",
@@ -316,65 +311,130 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-delhi-ev-technology-programme-applications-january-2027-3056200-2026-12-07",
-      "headline": "IIT Delhi's 6-month EV course: Rs 1.59 lakh fee, January 2027 startIIT Delhi has invited applications for the 11th batch of its advanced electric vehicle technology programme. The six-month is ready to offer specialised skills in batteries, powertrains and charging systems."
+      "url": "https://www.indiatoday.in/cities/chennai/story/vandalur-tiger-escape-live-updates-rescue-operation-chennai-highway-3056524-2026-12-08",
+      "headline": "Live: Tamil Nadu top cop in Vandalur as man-eating tiger frustrates capture effortsVandalur Tiger Escape Live Updates: A massive search operation is underway in Chennai to track down a 12-year-old man-eating tiger that escaped from the Vandalur Zoo in Chennai four days ago, with the animal's sighting along a highway in the early hours of Tuesday. The tiger, which was earlier believed to be moving within the confines of the zoo's rehabilitation centre, was spotted running along a road near the city, prompting officials to expand the search beyond the facility. Videos purportedly showing the animal sprinting along the highway have since gone viral, raising fears that it could stray into populated areas. Schools and colleges in the area remain closed, while state transport buses have issued advisories as the man-eating tiger remains on the loose and authorities have stepped up efforts to locate and safely capture it. NSG commandos have also joined the operation as the search enters a crucial phase. Follow this India Today live blog for the latest developments and search updates from the ground."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/spicejet-seeks-rs-250-crore-funding-lifeline-dealy-bank-action-amid-flight-suspension-3056433-2026-12-08",
+      "headline": "SpiceJet's latest SOS: Airline seeks Rs 250 crore lifeline as flights stay groundedSpiceJet is seeking Rs 250 crore and has reportedly asked lenders to defer action during its flight suspension. The funding push comes amid mounting liabilities, heavy losses and concerns raised by its former auditor."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-usman-khawaja-sandpapergate-claims-new-zealand-tests-3056637-2026-12-08",
+      "headline": "Cummins leaves Khawaja on read after fresh Sandpapergate claims Australia captain Pat Cummins has revealed that he is yet to respond to Usman Khawaja's message after the former opener reignited the Sandpapergate controversy in his book Sabr. The Australia captain said addressing Khawaja's allegations was not a priority as he prepares for a busy Test schedule."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/team-india-wins-international-tennis-tournament-commemorating-75-years-of-iltc-india-ytvd-3056615-2026-12-08",
+      "headline": "Team India wins international tennis tournament honouring ILTC India's 75th anniversary Team India triumphed at an international tennis competition marking the 75th anniversary of the International Lawn Tennis Club of India. The tournament featured teams from 10 countries and was held at the Delhi Gymkhana Club."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-available-vijay-hazare-trophy-delhi-captaincy-3056568-2026-12-08",
+      "headline": "Pant available for Vijay Hazare Trophy, set to be offered Delhi captaincy Rishabh Pant has confirmed his availability for Delhi's entire Vijay Hazare Trophy campaign. He will be the first choice to captain the side, provided he does not decline the responsibility."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-chess-world-championship-spanish-commentary-racism-3056529-2026-12-08",
+      "headline": "Brown banana: Spanish commentators' racist digs at Gukesh shock chess world Spanish commentators on Chess.com's World Championship broadcast have faced backlash for mocking Indian accents during Gukesh's win over Javokhir Sindarov. Social media users have called on the platform to investigate the remarks and issue a public apology."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jay-shah-icc-chairman-bcci-felicitation-goa-ipl-meeting-december-15-3056532-2026-12-08",
+      "headline": "BCCI to felicitate Jay Shah at IPL stakeholders' meeting in Goa on Dec 15 The BCCI will felicitate Jay Shah for securing a second consecutive term as ICC Chairman at a meeting of IPL stakeholders in Goa on December 15, with the board also set to discuss preparations for the league's landmark 20th season in 2027."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/video/vaibhav-suryavanshi-on-managing-early-fame-and-staying-consistent-in-cricket-ytvd-3056459-2026-12-08",
+      "headline": "How Vaibhav Suryavanshi balances fame, discipline and cricket Teenage cricket sensation Vaibhav Suryavanshi opens up about handling early fame, his personal journey and staying consistent in his game. He discusses the importance of hard work, dealing with the ups and downs of sport and surrounding himself with cricketing friends."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/praful-patel-set-for-aiff-return-as-arvind-menon-likely-to-withdraw-3056453-2026-12-08",
+      "headline": "Praful Patel set to return as AIFF chief; Arvind Menon to drop out of race Praful Patel is set to return as AIFF president, with Uttar Pradesh Football Association chief Arvind Menon likely to withdraw from the presidential race, sources said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/courtney-walsh-appointed-zimbabwe-mens-head-coach-2028-t20-world-cup-3056430-2026-12-08",
+      "headline": "Courtney Walsh appointed Zimbabwe men's head coach until 2028 T20 World Cup West Indies great Courtney Walsh has been appointed head coach of the Zimbabwe men's cricket team until the 2028 T20 World Cup. Zimbabwe Cricket also named former captain Dave Houghton as the new head coach of the women's team on Monday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-ronaldo-calma-calma-celebration-sindarov-world-chess-championship-3056417-2026-12-08",
+      "headline": "Gukesh channels Ronaldo's Calma Calma after fighting back to beat Sindarov D Gukesh finally had a win to celebrate at the World Chess Championship, but first, he had to remind himself to stay calm, in a moment reminiscent of Cristiano Ronaldo's famous 'Calma Calma' celebration."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/heather-knight-retires-professional-cricket-world-cup-winning-england-captain-3056411-2026-12-08",
+      "headline": "World Cup-winning England captain Heather Knight retires from professional cricket Heather Knight, England's 2017 World Cup-winning captain, has announced her retirement from professional cricket at the age of 35. She played her final match for Sydney Thunder in the Women's Big Bash League (WBBL) last month."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-meets-amit-shah-advice-stay-humble-3056409-2026-12-08",
+      "headline": "Stay humble, focus on cricket: Home Minister Amit Shah's advice to Sooryavanshi Vaibhav Sooryavanshi met Union Home Minister Amit Shah at his residence in New Delhi on Monday. During the meeting, Shah advised the 15-year-old to stay humble, remain disciplined and keep his focus on cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-vs-sindarov-game-11-summary-chess-world-championship-3056404-2026-12-08",
+      "headline": "Gukesh rages against the dying light, refuses to let his crown slip awayD Gukesh had endured back-to-back defeats and a series of missed chances in his World Chess Championship match with Javokhir Sindarov. However, on Monday, he won Game 11 and cut the deficit to 6-5, reviving his title defence."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/krunal-pandya-india-comeback-sri-lanka-t20i-squad-omission-3056217-2026-12-08",
-      "headline": "Krunal Pandya not giving up on India return: Doing what is in my hands Krunal Pandya reiterated his desire to return to India duty after another T20I squad omission. His domestic and IPL performances continue to sustain his hopes of a national recall."
+      "headline": "Krunal Pandya not giving up on India return: Doing what is in my handsKrunal Pandya reiterated his desire to return to India duty after another T20I squad omission. His domestic and IPL performances continue to sustain his hopes of a national recall."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/r-ashwin-sanju-samson-csk-ipl-600-runs-vaibhav-sooryavanshi-3056201-2026-12-08",
-      "headline": "Sanju Samson must break the roof down at CSK to revive India T20I hopes: Ashwin R Ashwin believes Sanju Samson must deliver a massive IPL season with Chennai Super Kings to revive his India T20I hopes. Ashwin says Samson needs 600 runs after losing his place in the squad, with Vaibhav Sooryavanshi emerging as a rival."
+      "headline": "Sanju Samson must break the roof down at CSK to revive India T20I hopes: AshwinR Ashwin believes Sanju Samson must deliver a massive IPL season with Chennai Super Kings to revive his India T20I hopes. Ashwin says Samson needs 600 runs after losing his place in the squad, with Vaibhav Sooryavanshi emerging as a rival."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-beats-sindarov-first-win-chess-world-championship-game-11-match-report-3056370-2026-12-08",
-      "headline": "Gukesh finally breaks the wall, beats Sindarov in Game 11 to keep title bid alive Gukesh kept his World Championship title defence alive with a crucial victory over Javokhir Sindarov in Game 11. The defending champion struck back to cut the deficit to 5-6, setting up a tense finish to the match."
+      "headline": "Gukesh finally breaks the wall, beats Sindarov in Game 11 to keep title bid aliveGukesh kept his World Championship title defence alive with a crucial victory over Javokhir Sindarov in Game 11. The defending champion struck back to cut the deficit to 5-6, setting up a tense finish to the match."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/messi-ronaldo-world-cup-argument-fatal-stabbing-sweden-five-charged-3056345-2026-12-07",
-      "headline": "Messi vs Ronaldo fan debate turns deadly in Sweden, leaves one man dead A dispute between football fans over Lionel Messi and Cristiano Ronaldo escalated into a fatal confrontation in Sweden. One man died, another was injured, and five young men have been charged with murder and attempted murder."
+      "headline": "Messi vs Ronaldo fan debate turns deadly in Sweden, leaves one man deadA dispute between football fans over Lionel Messi and Cristiano Ronaldo escalated into a fatal confrontation in Sweden. One man died, another was injured, and five young men have been charged with murder and attempted murder."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/indian-cricket-prodigy-vaibhav-suryavanshi-on-discipline-and-finances-ytvd-3056333-2026-12-07",
-      "headline": "Indian cricket star Vaibhav Suryavanshi talks discipline and money management Vaibhav Suryavanshi shares about his discipline at home and how his father manages his finances."
+      "headline": "Vaibhav Suryavanshi reveals how father keeps him grounded despite fameIndian cricket prodigy Vaibhav Suryavanshi appeared on Agenda Aaj Tak alongside his father, opening up about his personal life and rapid rise in cricket."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/aarit-kapil-india-second-youngest-international-master-chess-3056314-2026-12-07",
-      "headline": "11-year-old Aarit Kapil becomes India's second-youngest International Master Delhi's 11-year-old Aarit Kapil has become India's second-youngest International Master after crossing the 2400 rating mark at the El Llobregat Open in Spain. He completed all three IM norms in just eight months and is now the world's sixth-youngest IM."
+      "headline": "11-year-old Aarit Kapil becomes India's second-youngest International MasterDelhi's 11-year-old Aarit Kapil has become India's second-youngest International Master after crossing the 2400 rating mark at the El Llobregat Open in Spain. He completed all three IM norms in just eight months and is now the world's sixth-youngest IM."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/leny-yoro-injury-pochettino-premier-league-delayed-kickoff-man-utd-3056284-2026-12-07",
-      "headline": "Pochettino holds Premier League responsible for Leny Yoro's latest injury Manchester United defender Leny Yoro faces an uncertain spell on the sidelines with a muscle injury. Manager Mauricio Pochettino has blamed the Premier League's handling of a delayed kickoff against Coventry for leaving players short of preparation time."
+      "headline": "Pochettino holds Premier League responsible for Leny Yoro's latest injuryManchester United defender Leny Yoro faces an uncertain spell on the sidelines with a muscle injury. Manager Mauricio Pochettino has blamed the Premier League's handling of a delayed kickoff against Coventry for leaving players short of preparation time."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/deepti-sharma-india-south-africa-womens-test-lords-win-sa-w-vs-ind-w-3056270-2026-12-07",
-      "headline": "After Lord's high, Deepti wants India to conquer South Africa in one-off Test Deepti Sharma wants India to carry the confidence from their historic Lord's Test victory into the one-off clash against South Africa. The vice-captain says the team is ready for the challenge as they begin their multi-format tour."
+      "headline": "After Lord's high, Deepti wants India to conquer South Africa in one-off TestDeepti Sharma wants India to carry the confidence from their historic Lord's Test victory into the one-off clash against South Africa. The vice-captain says the team is ready for the challenge as they begin their multi-format tour."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/video/tilak-varma-and-akash-deep-discuss-cricket-careers-and-strategies-ytvd-3056248-2026-12-07",
-      "headline": "Tilak Varma and Akash Deep reflect on cricket journeys and goals Tilak Varma and Akash Deep discuss their cricket journeys, strategies, and ambitions, including plans for the 2027 ODI World Cup. Yoga expert Baba Ramdev shared recovery techniques."
+      "headline": "Tilak Varma, Akash Deep discuss India ambitions and lessons from international cricketTilak Varma and Akash Deep reflected on their international careers, biggest milestones and future ambitions during a panel discussion. Varma spoke about dealing with pressure and his leadership aspirations, while Deep shared insights into his bowling plans and battles with injuries."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/neymar-jr-india-visit-jamnagar-anant-ambani-vantara-tour-3056207-2026-12-07",
-      "headline": "After Messi, Neymar arrives in India to visit Anant Ambani's Vantara Neymar Jr has arrived in Jamnagar on his first visit to India and is set to tour Vantara. The trip brings the Brazilian football star to the wildlife centre founded under Anant Ambani's vision."
+      "headline": "After Messi, Neymar arrives in India to visit Anant Ambani's VantaraNeymar Jr has arrived in Jamnagar on his first visit to India and is set to tour Vantara. The trip brings the Brazilian football star to the wildlife centre founded under Anant Ambani's vision."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/tilak-varma-criticism-rohit-sharma-advice-gautam-gambhir-commentators-3056160-2026-12-07",
-      "headline": "After Gambhir's dig at commentators, Tilak Varma talks about dealing with criticism Gautam Gambhir's fiery remarks against commentators and former cricketers have kept Indian cricket's criticism debate alive. While Tilak Varma credits Rohit Sharma for teaching him to shut out outside noise, Akash Deep believes criticism can also help players improve."
+      "headline": "After Gambhir's dig at commentators, Tilak Varma talks about dealing with criticismGautam Gambhir's fiery remarks against commentators and former cricketers have kept Indian cricket's criticism debate alive. While Tilak Varma credits Rohit Sharma for teaching him to shut out outside noise, Akash Deep believes criticism can also help players improve."
     },
     {
       "sentiment": "positive",
@@ -410,66 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-brother-ashirvad-father-sanjeev-funny-cricket-assessment-3055887-2026-12-07",
       "headline": "Another Sooryavanshi for Indian cricket? Vaibhav's father rates younger son AshirvadVaibhav Sooryavanshi's rise has put his family in the spotlight, but could younger brother Ashirvad follow in his footsteps? Their father shared a humorous assessment of the youngster's cricketing abilities at Agenda AajTak in New Delhi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-pocket-money-father-agenda-aaj-tak-3055890-2026-12-07",
-      "headline": "Vaibhav Sooryavanshi doesn't get pocket money, father explains whyVaibhav Sooryavanshi does not receive a fixed weekly pocket money allowance. At Agenda AajTak, his father explained the family's approach to money, while the teenage cricketer spoke about his spending habits and friends from the cricket field."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-agenda-aajtak-fans-message-3055873-2026-12-07",
-      "headline": "Keep supporting me the way you have been, Sooryavanshi tells fans at Agenda AajTakAt Agenda AajTak in New Delhi on Monday, teenage cricket sensation Vaibhav Sooryavanshi fielded questions from India Today Group Vice-Chairperson Kalli Purie, speaking about his cricketing journey, his fans and life beyond the game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/photo/f1-abu-dhabi-gp-ronaldo-neymar-shubman-gill-kim-kardashian-photos-3055823-2026-12-07",
-      "headline": "Grand Prix of glamour: Ronaldo, Neymar and Gill light up Abu DhabiFrom Shubman Gill and Neymar to Ronaldo and Kim Kardashian, the Abu Dhabi Grand Prix paddock became a star-studded runway, where sporting icons and celebrities brought the glamour on Sunday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/krunal-pandya-india-return-kriss-srikkanth-questions-selection-snub-3055757-2026-12-07",
-      "headline": "What more should he do? Srikkanth questions Krunal Pandya's continued India snubFormer selector Kriss Srikkanth questioned India's continued omission of Krunal Pandya. He said the all-rounder's recent domestic and IPL record warrants another opportunity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-shreyas-iyer-vice-captaincy-exit-2019-interview-aakash-chopra-3055748-2026-12-07",
-      "headline": "Gambhir's 2019 vice-captaincy question comes back to haunt him after Iyer's exitAakash Chopra revisited Gautam Gambhir's 2019 remarks after KL Rahul replaced Shreyas Iyer as ODI vice-captain. The reshuffle highlights India's frequent leadership changes and intensifies scrutiny of Iyer's role."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/gukesh-vs-sindarov-four-games-save-world-chess-championship-crown-3055719-2026-12-07",
-      "headline": "Four games to save his crown: Can Gukesh pull off the unthinkable?Gukesh remains two points behind Sindarov with just four games left, but his fighting display in Game 10 offered hope. Can the defending champion turn the tide and pull off a remarkable comeback?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/max-verstappen-emotional-abu-dhabi-gp-win-uncle-death-lambiase-3055678-2026-12-07",
-      "headline": "Watch: Emotional Max Verstappen dedicates Abu Dhabi GP win to late uncleMax Verstappen revealed he broke down in tears during his Abu Dhabi Grand Prix victory after promising his family he would win the race following his uncle Johan Geenen's death. The Red Bull star also paid tribute to his departing race engineer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-ilt20-dismissal-commentary-row-pakistan-fans-disrespect-3055683-2026-12-07",
-      "headline": "Babar Azam's latest failure invites brutal commentary, Pakistan fans cry disrespectBabar Azam scored just three against Dubai Capitals in the ILT20 on Sunday. A commentator's blunt assessment of his dismissal has since sparked debate, with a section of Pakistan fans accusing him of disrespect."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/shubman-gill-ronaldo-indian-ronaldo-abu-dhabi-grand-prix-3055652-2026-12-07",
-      "headline": "Shubman Gill the Indian Ronaldo? Football great's comment at Abu Dhabi GP is viralShubman Gill shared a light-hearted moment with Brazil great Ronaldo Nazario during an interview at the Abu Dhabi Grand Prix. The Indian captain also revealed his childhood memories of watching the football legend."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/book-review-the-boom-effect-decoding-magic-jasprit-bumrah-penguin-ayush-purthan-3055601-2026-12-07",
-      "headline": "The Boom Effect book review: A deep dive into the making of Jasprit BumrahThe Boom Effect attempts to decode Jasprit Bumrah's extraordinary bowling through his childhood, technical brilliance and career. While the book offers fascinating insights into his craft, it leaves readers wanting more of the man behind the cricketer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/prema-rawat-replaces-vaishnavi-sharma-india-women-odi-squad-south-africa-tour-3055614-2026-12-07",
-      "headline": "India rope in Prema Rawat to replace injured Vaishnavi Sharma for SA WODIsIndia have named Prema Rawat as Vaishnavi Sharma's replacement in the ODI squad for the South Africa tour. Vaishnavi was ruled out after suffering a fracture to her right hand during the India A vs England A T20 match in Pune."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/ravi-shastri-jay-shah-chris-gayle-mika-hakkinen-abu-dhabi-grand-prix-3055598-2026-12-07",
-      "headline": "Shastri chills with Jay Shah, Gayle and F1 icon Mika Hakkinen at Abu Dhabi GPRavi Shastri enjoyed a star-studded outing at the 2026 Abu Dhabi Grand Prix, posing alongside ICC chairman Jay Shah, Chris Gayle and F1 legend Mika Hakkinen. Max Verstappen won the season finale."
     }
   ],
   "education": [
@@ -544,7 +544,7 @@
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     },
