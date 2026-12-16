@@ -1,6 +1,56 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/karnataka-hc-pauses-ed-proceedings-against-myntra-over-potential-535-million-penalty-3061939-2026-12-15",
+      "headline": "Karnataka HC pauses ED proceedings against Myntra over potential $535 million penaltyThe fashion retailer faces a potential penalty of up to $535 million, following allegations that it used a dummy company to get around restrictions on foreign-funded e-commerce businesses."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-who-benefits-farmers-msmes-textiles-fishermen-america-market-3061749-2026-12-15",
+      "headline": "How trade deal opens up Rs 59 lakh crore US market for Indian farmers, MSMEsThe US is one of India's biggest trading partners. Thus, any trade agreement that gives greater access to American markets will benefit exporters. With the fine print yet to be released, government sources have told India Today which sectors stand to benefit the most."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-fall-india-us-trade-deal-optimism-inflation-global-markets-3061717-2026-12-15",
+      "headline": "Trade deal optimism fades: Sensex falls 143 points, Nifty sheds 31 pointsThe BSE Sensex ended at 84,459.91, down 142.64 points or 0.17%. The NSE Nifty 50 closed at 25,900.60, falling 30.90 points or 0.12%."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/why-are-1-in-3-taxpayers-paying-extra-interest-despite-paying-income-tax-cleartax-report-3061712-2026-12-15",
+      "headline": "Why are 1 in 3 taxpayers paying extra interest despite paying income tax?Paying income tax on time should settle your dues, shouldn't it? Then why are 1 in 3 taxpayers facing extra interest on advance tax?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/cash-strapped-spicejet-suspends-operations-for-third-time-all-commercial-flights-halted-till-dec-31-sources-3061683-2026-12-15",
+      "headline": "SpiceJet extends flight suspension till December 31 amid cash crunchThe airline had initially suspended its scheduled operations until December 11. The shutdown was subsequently extended until December 17, and has now been prolonged by another two weeks, taking the suspension through the end of the month."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/video/pm-modi-has-been-the-man-of-the-match-piyush-goyal-on-indias-trade-deals-us-trade-deal-3061629-2026-12-15",
+      "headline": "PM Modi has been the man of the match: Piyush Goyal on India's trade dealsGoyal said the government had kept India's interests at the centre of the negotiations, with the guiding principle being \"India First\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-first-was-our-guiding-principle-in-us-trade-deal-says-piyush-goyal-3061602-2026-12-15",
+      "headline": "'India First' was our guiding principle in US trade deal, says Piyush GoyalGoyal said the deal would support India's ambition to become a developed nation by 2047 by opening up access to global markets. He added that the deal had been negotiated while keeping India's interests in mind."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/spicejet-plea-suspension-of-trading-shares-bse-dismissed-securities-appellate-tribunal-3061551-2026-12-15",
+      "headline": "SpiceJet's plea rejected: BSE trading suspension upheld by appellate tribunalThe airline had challenged the suspension, arguing that the move could derail its revival plans, make it harder to attract fresh investors and further strengthen the IndiGo-Air India duopoly in India's aviation market."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-what-gets-cheaper-and-which-sectors-stand-to-gain-3061536-2026-12-15",
+      "headline": "India-US trade deal: What gets cheaper and which sectors stand to gain?Textiles and apparel are among the key beneficiaries. India currently exports around $10 billion worth of these products to the US, a market that imports textiles and apparel worth about $111 billion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-interim-why-piyush-goyal-tariff-relief-legal-scrubbing-implementation-pm-modi-trump-3061468-2026-12-15",
+      "headline": "Why is the India-US trade deal being called interim?US President Donald Trump described the deal as one of the biggest, saying it was worth at least $500 billion. Prime Minister Narendra Modi called it a \"powerful and highly beneficial agreement for India's bright future.\""
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-200-points-higher-nifty-above-26000-techm-up-3-india-us-trade-deal-3061439-2026-12-15",
       "headline": "Sensex, Nifty open higher on India-US trade deal optimism; IT stocks gainAt around 9:28 am, the Sensex was trading at 84,664.78, up 62.23 points or 0.07%. The NSE Nifty 50 also opened above the 26,000 mark at 26,017.20. It touched an early high of 26,050.20 before easing to 25,958.65, up 27.15 points or 0.10%."
@@ -18,7 +68,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/absolutely-no-compromise-on-farmers-interests-us-trade-agreement-opens-up-opportunities-piyush-goyal-3061400-2026-12-15",
-      "headline": "How is India protecting farmers under US trade deal? Piyush Goyal revealsThe interim trade deal, which ends nearly two years of negotiations, was signed on the sidelines of the G20 Summit in the presence of Prime Minister Narendra Modi and Donald Trump."
+      "headline": "No dairy, poultry, grains: What interim India-US trade deal means for farmersThe interim trade deal, which ends nearly two years of negotiations, was signed on the sidelines of the G20 Summit in the presence of Prime Minister Narendra Modi and Donald Trump."
     },
     {
       "sentiment": "positive",
@@ -49,190 +99,372 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/retail-inflation-edges-up-to-617-in-november-as-food-prices-stay-high-3060951-2026-12-14",
       "headline": "Retail inflation edges up to 6.17% in November as food prices stay highRetail inflation edges up to 6.17% in November as food prices stay high"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/market-closing-sensex-nifty-close-flat-it-fmcg-stocks-offset-pharma-realty-gains-3060939-2026-12-14",
-      "headline": "Sensex ends flat, Nifty edges higher as IT, FMCG stocks weigh on sentimentSensex closed marginally lower while Nifty eked out a small gain on Monday. Sectoral divergence and caution over inflation and global policy kept trade range-bound."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/earn-from-rent-shares-or-fds-dont-miss-this-december-15-advance-tax-deadline-3060927-2026-12-14",
-      "headline": "Earn from rent, shares or FDs? Don't miss this December 15 tax deadlineA salary is not your only source of income? If you also earn from rent, shares or FDs, December 15 could be an important tax deadline for you."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/carlsberg-india-eyes-265-billion-valuation-in-december-17-ipo-3060838-2026-12-14",
-      "headline": "Carlsberg India eyes $2.65 billion valuation in December 17 IPOIndia's beer market was valued at about $9.2 billion in fiscal 2026 and is expected to grow at an annual rate of 9.5%-10.5% through fiscal 2030, according to a Crisil Intelligence report cited in Carlsberg India's offer document."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bombay-hc-dismisses-volkswagens-plea-against-record-12-billion-tax-notice-in-setback-to-german-carmaker-3060828-2026-12-14",
-      "headline": "Volkswagen loses court battle over record $1.2 billion tax disputeThe Bombay High Court said tax authorities should proceed against Volkswagen in accordance with the prescribed procedure and gave the company six weeks to respond to the tax authorities' notice."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/pressure-is-a-privilege-ananya-birla-on-lessons-learnt-from-father-kumar-mangalam-birla-3060778-2026-12-14",
-      "headline": "Pressure is a privilege: Ananya Birla on lessons learnt from father Kumar Mangalam BirlaIn an exclusive interview with India Today, Ananya Birla spoke about how her father's values and leadership inspire her."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-consumer-survey-urban-indians-spending-essential-costs-income-squeeze-3060721-2026-12-14",
-      "headline": "Why are Indians spending more but feeling less secure? RBI survey has answersAn RBI survey found urban households spending more even as income perceptions remained weak. The divergence reflects pressure from essential costs, rising prices and employment concerns."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/india-opens-door-to-unlimited-duty-free-sugar-imports-till-july-2027-3060808-2026-12-14",
-      "headline": "India opens door to unlimited duty-free sugar imports till July 2027India's sugar production has been falling, with prices hitting record highs earlier this year, prompting the government in August to allow duty-free imports of 1 million tons of raw sugar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indigo-outage-flight-cancellation-delhi-mumbai-bengaluru-airfares-surge-rs-60000-3060792-2026-12-14",
-      "headline": "Rs 33,000 for Delhi-Mumbai flight as IndiGo cancellations send fares soaringAirfares rose sharply on key Delhi routes as an IndiGo systems outage disrupted flights. The disruption pushed passengers towards scarce, costly alternatives while services gradually stabilised."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-canada-trade-deal-which-sector-benefits-textiles-jewellery-pharma-auto-parts-msmes-3060719-2026-12-14",
-      "headline": "India-Canada trade deal: Textiles, jewellery, pharma, among sectors that could gainIndia and Canada concluded CEPA negotiations after seven rounds, proposing broad tariff cuts. The pact could widen market access for Indian exporters, services firms and MSMEs."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/spicejet-appoints-srga-new-auditor-after-kalyaniwalla-mistry-resignation-bse-filing-3060696-2026-12-14",
-      "headline": "SpiceJet appoints new auditor after Kalyaniwalla & Mistry exitIn an exchange filing dated December 14, SpiceJet said its board had approved the appointment of S R G A & Co. on December 13, based on the recommendation of the Audit Committee."
     }
   ],
   "entertainment": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-day-40-record-low-rs-1-50-crore-1900-crore-3061452-2026-12-15",
-      "headline": "Ramayana box office Day 40: Film adds Rs 2 crore, records lowest single-day number Ramayana: Part One earned Rs 1 crore and 50 lakh nett in India on Day 40, its lowest daily collection yet. The decline leaves the film Rs 53 crore and 62 lakh short of Rs 2,000 crore worldwide."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/oscars-2027-odyssey-makes-the-cut-indias-gondhal-angh-and-ramayana-miss-shortlist-3062141-2026-12-16",
+      "headline": "Oscars 2027: Odyssey makes the cut, India's Gondhal, Angh and Ramayana miss shortlist The Academy announced shortlists in 12 categories for the 99th Academy Awards. India's Gondhal, Angh and Ramayana failed to progress to the nomination voting stage."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/jamie-dornan-joins-lord-of-the-rings-as-aragorn-in-the-hunt-for-gollum-first-teaser-3061429-2026-12-15",
-      "headline": "Jamie Dornan joins Lord of the Rings as Aragorn in The Hunt for Gollum first teaser Warner Bros has released the first teaser for Andy Serkis's The Lord of the Rings: The Hunt for Gollum. The film reunites familiar Middle-earth characters while introducing a new cast and story."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chaturvedi-mocks-sanam-saeed-over-netflix-series-india-restrictions-3061421-2026-12-15",
-      "headline": "Priyanka Chaturvedi mocks Sanam Saeed's 'Indians are afraid' remark over Pak show ban Shiv Sena (UBT) leader and former Rajya Sabha MP Priyanka Chaturvedi mocked Sanam Saeed's claim that Indians fear Pakistani artistes. The exchange has intensified debate over ban on Pakistani entertainment content in India."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ssunita-ahuja-is-ready-to-spook-in-her-debut-film-hero-ki-horrorine-poster-out-3061985-2026-12-15",
+      "headline": "Ssunita Ahuja is ready to spook in her debut film Hero Ki Horrorine. Poster out Ssunita Ahuja, wife of actor Govinda, will make her big-screen debut alongside son Yashvardhan Ahuja in Sajid Khan's Hero Ki Horrorine. The horror-comedy film will release on February 5, 2027."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/did-sara-ali-khan-counter-saif-ali-khan-an-absent-father-chatter-with-new-post-3061397-2026-12-15",
-      "headline": "Did Sara Ali Khan counter 'Saif an absent father' chatter with new post? Sara Ali Khan shared unseen photographs capturing her bond with Saif Ali Khan. The post followed a candid discussion about her parents' separation and family relationships."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/eetha-box-office-laxman-utekar-defends-shraddha-kapoor-rejects-corporate-booking-claims-3061973-2026-12-15",
+      "headline": "Laxman Utekar defends Shraddha Kapoor's casting in Eetha, dismisses criticism Laxman Utekar defended Shraddha Kapoor's casting in Eetha and rejected allegations of inflated collections. He said audience appreciation and voluntary group screenings reflected genuine interest in the film."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/no-rajini-vijay-or-ajith-tamil-cinemas-4-month-box-office-slump-has-begun-until-summer-2027-3060979-2026-12-15",
-      "headline": "No Rajini, Vijay or Ajith: Tamil cinema's 4-month box-office slump has begun Kollywood faces a four-month gap without a major star-led release from December 2026. The drought spans Christmas and Pongal, opening prime screens to smaller and mid-budget films."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-recalls-struggling-to-switch-off-after-raha-birth-opens-up-about-adhd-3061955-2026-12-15",
+      "headline": "I couldn't shut my brain down: Alia Bhatt on ADHD after Raha's birth Actor Alia Bhatt opened up about motherhood, ADHD and the challenges of balancing work and raising daughter Raha Kapoor. In a recent interview, she revealed why she struggled to switch off after embracing motherhood."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-savage-reply-to-trolls-questioning-his-parenting-ibrahim-ali-khan-sara-ali-khan-amrita-singh-3061384-2026-12-15",
-      "headline": "Not everything is for Koffee couch: Saif's reply to trolls questioning his parenting Saif Ali Khan responded to Instagram users questioning his role in raising Sara and Ibrahim. His reply stressed that their family relationship need not unfold on national television."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/anil-kapoor-bald-king-look-meme-fest-lex-luthor-shakaal-kancha-cheena-villain-comparisons-3061947-2026-12-15",
+      "headline": "Shakaal to Lex Luthor: Anil Kapoor's King look is meme material Anil Kapoor's bald appearance in the King trailer prompted memes and comparisons with famous villains. The brief reveal has become a major talking point despite offering few character details."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mahesh-babu-says-ss-rajamouli-varanasi-is-6-times-bigger-than-rrr-has-indiana-jones-vibe-3061380-2026-12-15",
-      "headline": "Mahesh Babu says Varanasi is 6 times bigger than RRR, has Indiana Jones vibe Mahesh Babu has revealed that SS Rajamouli's Varanasi will dwarf RRR in scale. The globe-trotting drama blends adventure, emotion and varied genres around Rudhra's journey."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/suhana-khan-king-trailer-reaction-nepo-baby-praise-shah-rukh-khan-3061797-2026-12-15",
+      "headline": "Suhana Khan's King trailer has the internet eating its words on 'nepo baby' tag Actor Shah Rukh Khan leads King, and daughter Suhana Khan joins him in her first big-screen outing. The positive response to the trailer marks a shift from the criticism surrounding her debut in The Archies."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shikhar-pahariya-calls-janhvi-kapoor-her-jahn-in-mushy-post-celebrating-her-skincare-brand-launch-3061379-2026-12-15",
-      "headline": "Shikhar calls Janhvi her 'Jahn' in mushy post celebrating her skincare brand launch Janhvi Kapoor's latest venture, Jahn, came with a little romance on the side as Shikhar Pahariya had a rather sweet message for her. While Janhvi introduced her makeup brand to the world, Shikhar gave fans a peek into the hard work that went into building it, making their exchange all the more personal."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-early-reviews-critics-robert-downey-jr-doctor-doom-pure-shock-awe-soulless-3061891-2026-12-15",
+      "headline": "Pure shock and awe to soulless: Avengers Doomsday divides critics Critics are divided over Avengers: Doomsday, with some praising Robert Downey Jr's return as Doctor Doom and the film's action. Others have criticised its storytelling, crowded cast and reliance on nostalgia."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/king-trailer-release-shah-rukh-khan-confirms-december-15-launch-3061191-2026-12-14",
-      "headline": "King trailer delay confirmed: Shah Rukh Khan shares new release update Shah Rukh Khan has confirmed that the King trailer will release after 12 pm on December 15. The announcement ends hours of waiting and confirms a one-day delay."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nagarjuna-tabu-rumours-chiranjeevi-megaverse-netflix-promo-3061868-2026-12-15",
+      "headline": "Chiranjeevi brings up Tabu as he teases Nagarjuna, gets a quirky reply Chiranjeevi brings up long-standing rumours about actors Nagarjuna and Tabu on Netflix's Megaverse, prompting a cheeky response from the Telugu superstar. The talk show starts streaming on December 18."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-advance-booking-crosses-rs-200-crore-beats-dune-3-india-3061156-2026-12-14",
-      "headline": "Dune 3's Doomsday-sized box-office mess: Just Rs 9 crore in advance bookings in India Avengers: Doomsday has surged ahead of Dune: Part Three in India's advance-booking race. The gap highlights sharply different pre-release demand before their back-to-back openings."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/nithya-raman-los-angeles-first-indian-origin-woman-mayor-3061890-2026-12-15",
+      "headline": "Nithya Raman is LA's first Indian-origin woman mayor, here's her Hollywood link Nithya Raman took oath as Los Angeles mayor after defeating incumbent Karen Bass. Her elevation marks a historic first for women of Indian or South Asian origin."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/diljit-dosanjh-abu-dhabi-concert-postponed-november-2027-3061152-2026-12-14",
-      "headline": "Diljit Dosanjh's New Year's Eve show in Abu Dhabi postponed to November 2027 Diljit Dosanjh's New Year's Eve concert in Abu Dhabi has been rescheduled for November 27, 2027. Existing tickets remain valid, while eligible buyers can seek refunds through their original booking platforms."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-mobbed-by-fans-at-kashi-vishwanath-temple-security-steps-in-video-3061819-2026-12-15",
+      "headline": "Govinda mobbed by fans at Kashi Vishwanath temple, security steps in. Video Govinda was surrounded by fans during his visit to Baba Kashi Vishwanath Dham in Varanasi. The visit came amid promotions for his son Yashvardhan Ahuja's debut film."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/naga-chaitanya-misses-nandi-awards-vijayawada-flight-disruption-3061105-2026-12-14",
-      "headline": "Naga Chaitanya apologises for missing Nandi Awards ceremony, cites flight disruption Actor Naga Chaitanya apologised for missing the Nandi Awards ceremony after a technical outage disrupted flights. His absence came as Andhra Pradesh revived the honours after several years."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sadhak-bamakhyapa-hindi-release-bengali-spiritual-film-3061776-2026-12-15",
+      "headline": "Sadhak Bamakhyapa: All about the Bengali hit now set for Hindi release Bengali film Sadhak Bamakhyapa is set for a Hindi theatrical release. The move will take Bamakhyapa's spiritual story and Tarapith traditions beyond Bengal."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/karan-johar-wants-to-be-carefree-again-reflects-on-toxicity-validation-as-kabhi-khushi-kabhie-gham-turns-25-3061111-2026-12-14",
-      "headline": "KJo 'wants to be carefree again'; reflects on toxicity, validation as K3G turns 25 Karan Johar marked 25 years of Kabhi Khushi Kabhie Gham with an emotional Instagram note. He admitted online criticism had affected him and sought to rediscover his carefree creative spirit."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-gives-king-trailer-a-roaring-review-praises-shah-rukh-khan-and-suhana-3061779-2026-12-15",
+      "headline": "Karan Johar gives King trailer a roaring review, praises Shah Rukh and Suhana Filmmaker Karan Johar is all praise for Shah Rukh Khan's King trailer. He called it a 'beyond blockbuster' and praised the film's cast and crew."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/guru-randhawa-responds-backlash-songs-drugs-alcohol-delhi-concert-3061055-2026-12-14",
-      "headline": "Never about encouraging harm: Guru Randhawa responds to backlash for his songs Singer Guru Randhawa addresses backlash over his songs allegedly glorifying drugs and alcohol. He emphasises his respect for his audience and his responsibility to ensure a positive live experience for them."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-monster-ai-teaser-rugged-reinvention-comeback-buzz-3061535-2026-12-15",
+      "headline": "Salman's AI Monster teaser goes viral, and fans have a message: He's not done, bro A fan-made AI teaser for Monster has prompted Salman Khan's fans to debate his rugged new avatar. The response underscores demand for reinvention after several underperforming releases."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aneet-padda-shakti-shalini-vs-mauja-hi-mauja-eid-2027-akshay-kumar-box-office-clash-3061114-2026-12-14",
-      "headline": "Aneet Padda's Shakti Shalini to have Eid 2027 clash with Akshay's Mauja Hi Mauja Maddock Films has scheduled Aneet Padda's Shakti Shalini against Akshay Kumar's Mauja Hi Mauja for Eid 2027. The shared festive window sets up a contest between horror comedy and comic entertainment."
+      "url": "https://www.indiatoday.in/entertainment/music/story/diljit-dosanjhs-new-years-eve-plans-aura-tour-finale-concert-in-hometown-ludhiana-3061739-2026-12-15",
+      "headline": "Diljit Dosanjh's New Year's Eve plans: Aura tour finale concert in hometown Ludhiana Actor-singer Diljit Dosanjh will conclude the Aura India Tour 2026 at Ludhiana's PAU grounds on December 31. The New Year's Eve concert marks a homecoming to the city that shaped his musical journey."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/tantara-part-1-review-song-hye-kyo-gong-yoo-netflix-period-drama-3061065-2026-12-14",
-      "headline": "Tantara Part 1 review: Song Hye-kyo, Gong Yoo's period drama deserves your timeRelease Date:Fri Dec 11, 2026 Tantara Part 1 follows childhood friends pursuing dignity and dreams in post-war Korea. Its patient storytelling examines poverty, patriarchy and the roots of Korean showbiz."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-clarifies-orry-photo-after-sara-ibrahim-koffee-with-karan-row-3061696-2026-12-15",
+      "headline": "Saif says posing with Orry was just 'a pic with fan' amid Sara-Ibrahim Koffee row Actor Saif Ali Khan explained that posing for a photo with internet sensation Orry was simply 'a picture with a fan' and not support against his children, Sara Ali Khan and Ibrahim Ali Khan."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nandi-awards-winners-2012-2016-rajamouli-prabhas-mahesh-babu-jr-ntr-3061036-2026-12-14",
-      "headline": "Nandi Awards 2012-2016 winners: SS Rajamouli, Prabhas, Nani, Jr NTR honoured The Andhra Pradesh government presented revived Nandi film honours for 2012-2016 in Vijayawada. The ceremony marked their first presentation since 2011 and outlined plans for annual awards."
+      "url": "https://www.indiatoday.in/entertainment/music/story/burna-boy-big-sean-gunna-make-india-debut-indian-rappers-own-rolling-loud-2026-3061666-2026-12-15",
+      "headline": "Burna Boy, Big Sean, Gunna make India debut; Indian rappers own Rolling Loud 2026 Rolling Loud India 2026 brought international stars Burna Boy, Metro Boomin and Gunna together with Indian hip-hop artists Karan Aujla, Seedhe Maut and Raja Kumari. Here's a look at the festival's biggest performances, standout moments and misses."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/the-murder-of-jonbenet-ramsey-review-netflix-show-is-tragedy-lost-in-its-own-mystery-3061024-2026-12-14",
-      "headline": "The Murder of JonBenet Ramsey review: Netflix show is tragedy lost in its own mysteryRelease Date:Thu Dec 10, 2026 The Murder of JonBenet Ramsey review: Netflix revisits six-year-old JonBenet Ramsey's unsolved murder, but strong performances can't save this muddled, occasionally insensitive retelling."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/king-trailer-rgv-praises-siddharth-anand-ram-baan-shah-rukh-khan-action-film-3061697-2026-12-15",
+      "headline": "RGV reviews King trailer, calls it Siddharth Anand's Ram baan against South films Ram Gopal Varma praised the King trailer and its principal cast. He called the film Siddharth Anand's answer to large-scale South action cinema."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/maatrubhumi-box-office-chitrangda-singh-salman-khan-film-missed-expectations-3061014-2026-12-14",
-      "headline": "After Salman Khan, Chitrangda admits Maatrubhumi didn't perform well at box office Actor Chitrangda Singh said Maatrubhumi did not receive the response its team had hoped for. Her remarks echoed actor Salman Khan's acknowledgement that the film underperformed. It collected Rs 33.40 crore net in India in its first 10 days."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prabhas-fauzi-april-14-2027-release-varanasi-delay-reports-3061709-2026-12-15",
+      "headline": "Prabhas's Fauzi moves to April 2027 amid SS Rajamouli's Varanasi delay rumours Prabhas' Fauzi is targeting an April 14, 2027, theatrical release. The shift in release date offers an extended festive window amid reports of Varanasi being delayed."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dentist-by-day-dancer-by-evening-dhanashree-verma-on-her-journey-to-telugu-cinema-3061541-2026-12-15",
+      "headline": "Dentist by day, dancer by evening: Dhanashree Verma on her journey to Telugu cinema Actor-dancer Dhanashree Verma discussed her journey from practising dentistry to leading the Telugu movie Hey Kannamma. This debut marks a new acting chapter shaped by childhood performance, dance and persistence."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/absolutely-no-compromise-on-farmers-interests-us-trade-agreement-opens-up-opportunities-piyush-goyal-3061400-2026-12-15",
-      "headline": "No dairy, poultry, grains: What interim India-US trade deal means for farmersThe interim trade deal, which ends nearly two years of negotiations, was signed on the sidelines of the G20 Summit in the presence of Prime Minister Narendra Modi and Donald Trump."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-g20-child-safe-ai-energy-security-critical-minerals-3062102-2026-12-15",
+      "headline": "Make AI safe for children, ensure data security: PM Modi to G20 leadersAddressing world leaders at the G20 Summit in Miami, PM Modi stressed the need for safeguards to protect children from AI-related risks and proposed three initiatives to strengthen global energy security."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/west-bengal/story/asansol-coal-mine-blast-live-updates-west-bengal-death-toll-trapped-workers-rescue-operation-suvendu-adhikari-3061419-2026-12-15",
-      "headline": "Live: Toxic gas hampers rescue efforts at Asansol mine; 57 workers remain trappedBengal Coal Mine Explosion Live Updates: A desperate race to reach 57 workers trapped inside an underground coal mine in West Bengal's Asansol is becoming increasingly perilous, with toxic gases hampering rescue efforts and five members of the rescue team falling ill during the operation. At least one worker has died following the explosion at Chinakuri No. 3 Colliery in Kulti, Paschim Bardhaman, on Sunday evening. As of Tuesday morning, the rescue operation has advanced to the 27th level, with five more levels to be covered before teams can reach the site of the accident on the 32nd level. The operation has been underway amid extremely difficult conditions, with multiple agencies working together to bring the stranded workers out safely. Follow indiatoday.in for live updates."
+      "url": "https://www.indiatoday.in/india/story/trump-claims-india-has-agreed-to-reduce-or-eliminate-tariffs-on-all-american-industrial-goods-3062137-2026-12-16",
+      "headline": "Trump claims India has agreed to reduce or eliminate tariffs on all American industrial goodsUS President Donald Trump claimed that India has agreed to reduce or eliminate tariffs on American industrial goods. Speaking after the G20 Summit in Florida, Trump described the move as a major concession, saying it would end high duties faced by Washington."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-carpet-moment-with-pm-modi-before-india-us-trade-deal-signing-at-g20-summit-3061383-2026-12-15",
-      "headline": "Now it's ruined: Trump's carpet moment with PM Modi before trade deal signingPrime Minister Narendra Modi and US President Donald Trump shared a light-hearted exchange over a specially recreated ballroom and its carpet before witnessing the signing of the India-US trade agreement at the G20 Summit in Miami."
+      "url": "https://www.indiatoday.in/world/story/zelenskiy-says-he-is-ready-to-step-aside-and-not-seek-re-election-if-russia-ends-war-3062134-2026-12-16",
+      "headline": "Ukraine's Zelenskyy ready to step aside if Russia agrees to end warZelenskyy, in an exclusive interview with Reuters, also rejected Russian President Vladimir Putin's assertion that his government lacks legitimacy, calling it a pretext for Moscow to continue the conflict. Putin reiterated the claim at the G20 summit on Monday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-trade-deal-with-sets-17-percent-tariff-on-india-1850-product-categories-exempted-3061374-2026-12-15",
-      "headline": "1,850 Indian goods exempt, 17% tariff on rest: Takeaways from interim US trade dealIndia and the US have agreed on interim trade terms offering tariff concessions across key sectors. The pact promises greater export certainty while shielding India's sensitive agricultural and dairy products."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-tinted-car-window-exemption-maharashtra-review-3061940-2026-12-15",
+      "headline": "Maharashtra may revoke Rohit Sharma's special permission for tinted car windowsMaharashtra's Assembly questioned the special tinted window permission granted to Rohit Sharma. The government may revoke the exemption and launch a statewide enforcement drive."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/india-cost-of-living-cheap-survival-expensive-quality-life-3061239-2026-12-15",
-      "headline": "India is one of the most expensive places to live. Come, change my mindIt is very cheap to survive in India. But extremely expensive if you want to live! The prices for many essentials are among the highest in the world, not just as a fraction of per capita income but also in absolute terms."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-g20-family-photo-second-row-red-carpet-welcome-controversies-congress-3061674-2026-12-15",
+      "headline": "Why fuss over PM Modi's position in G20 pic and airport welcome misses the pointPM Modi's placement in the second row during the G20 family photo and the absence of a red carpet when he landed at the airport have sparked a row back home. The opposition seems to have made a mountain out of a molehill. We explain why."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-delimitation-cm-vijay-silence-dmk-credit-congress-rahul-gandhi-itspc-3060715-2026-12-15",
-      "headline": "Why is CM Vijay silent on delimitation? Has Stalin's DMK won Round 1?Congress leader Rahul Gandhi and DMK supremo MK Stalin have been engaged in a heated exchange of words on the Delimitation Bill. However, Tamil Nadu Chief Minister C Joseph Vijay, a Congress ally, has maintained absolute silence. What's behind Vijay's silence and has DMK finally found an opening to take on the TVK?"
+      "url": "https://www.indiatoday.in/india/story/sri-lanka-president-anura-kumara-dissanayake-2027-republic-day-chief-guest-tamil-nadu-congress-mdmk-pmk-itspc-3061892-2026-12-15",
+      "headline": "Congress MP, BJP ally protest against Lanka President as Republic Day chief guestTamil Nadu leaders across party lines have opposed the Centre's invitation to Sri Lankan President Anura Kumara Dissanayake to be the chief guest at India's Republic Day 2027 celebrations. They cited alleged wartime atrocities against Eelam Tamils and the continued arrest of Indian fishermen by the Lankan Navy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/indian-ai-startup-intern-apologises-for-go-do-dishes-remark-quits-company-3061755-2026-12-15",
+      "headline": "Indian AI startup intern apologises for 'go do dishes' remark, quits companyThe controversy erupted after the intern told X user Antaripa Saha, who works in AI evaluations, to \"go do dishes\" after she criticised the startup's launch of a new feature last week."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/warren-buffett-will-nearly-160-billion-for-charity-millions-for-family-and-berkshire-hathaway-employees-3061390-2026-12-15",
-      "headline": "$100,000 for Berkshire staff, $160 billion to charity: Inside Warren Buffett's willWarren Buffett, who led Berkshire Hathaway for six decades, was known for his frugal lifestyle despite his enormous wealth. He never drew an annual salary exceeding $100,000 from the company and reportedly returned half of even that amount to cover personal use of its resources."
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-considers-lifetime-bans-players-quit-ipl-join-psl-mitchell-marsh-3062092-2026-12-15",
+      "headline": "BCCI may impose life-time bans for players quitting IPL to join rival leaguesThe BCCI is considering lifetime IPL bans for players who withdraw at the last minute to join rival leagues like the PSL. The proposed action could also shut them out of future coaching and commentary opportunities after retirement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/oscars-2027-odyssey-makes-the-cut-indias-gondhal-angh-and-ramayana-miss-shortlist-3062141-2026-12-16",
+      "headline": "Oscars 2027: Odyssey makes the cut, India's Gondhal, Angh and Ramayana miss shortlistThe Academy announced shortlists in 12 categories for the 99th Academy Awards. India's Gondhal, Angh and Ramayana failed to progress to the nomination voting stage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-madras-learner-hemasuria-k-scores-97-percentile-in-gate-after-childbirth-3061772-2026-12-15",
+      "headline": "Two months after childbirth, Chennai woman scored 97 percentile in GATEJust weeks after giving birth to her daughter, Hemasuria K began preparing for GATE. The IIT Madras learner studied for six to eight hours a day and scored in the 97th percentile, after continuing her education through pregnancy and maternity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kirti-azad-mahua-moitra-tmc-row-delimitation-vote-press-conference-3062107-2026-12-16",
+      "headline": "Kirti Azad plans press meet amid row with Mahua Moitra, vows to expose 'real traitors'TMC MP Kirti Azad has announced a December 17 press conference amid his escalating dispute with Mahua Moitra over the delimitation-linked bills. He has promised to expose the \"real traitors\" in Parliament and the Trinamool Congress."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-army-chief-waker-uz-zaman-singapore-visit-sheikh-hasina-return-date-buzz-itspc-3061571-2026-12-15",
+      "headline": "Army chief leaves Bangladesh for 12 days amid Sheikh Hasina return buzzBangladesh Army Chief General Waker-Uz-Zaman has left Bangladesh for a 12-day visit to Singapore. This is one of his longest overseas trips since taking charge in June 2024, and comes amid intensifying buzz over ousted prime minister Sheikh Hasina's return to Bangladesh and agitations in the country."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-army-chief-waker-uz-zaman-singapore-visit-sheikh-hasina-return-date-buzz-itspc-3061571-2026-12-15",
+      "headline": "Army chief leaves Bangladesh for 12 days amid Sheikh Hasina return buzzBangladesh Army Chief General Waker-Uz-Zaman has left Bangladesh for a 12-day visit to Singapore. This is one of his longest overseas trips since taking charge in June 2024, and comes amid intensifying buzz over ousted prime minister Sheikh Hasina's return to Bangladesh and agitations in the country."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/story/firing-reported-at-ekta-kapoor-owned-balaji-telefilms-office-gate-in-mumbais-andheri-west-cops-on-the-spot-3062008-2026-12-15",
+      "headline": "Firing outside Ekta Kapoor's Balaji office, Lawrence Bishnoi gang claims attackA social media post purportedly issued by a Lawrence Bishnoi gang member has claimed responsibility for the firing. The post also carried an audio message attributed to gangster Hritik Boxer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/g20-presidency-britain-ai-safety-universal-health-good-growth-agenda-3062135-2026-12-16",
+      "headline": "Trump hands over G20 presidency to UK, Burnham unveils 2027 agendaDonald Trump handed the G20 presidency to British PM Andy Burnham as the Miami summit concluded. Britain will prioritise trusted AI, universal health and good growth before hosting leaders in Manchester."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/ex-samajwadi-party-mla-madhubala-pasi-joins-bjp-eyes-aurai-seat-bhadohi-uttar-pradesh-polls-3061724-2026-12-15",
+      "headline": "Ex-Samajwadi Party MLA Madhubala Pasi joins BJP, eyes Aurai ticket for 2027 pollsPasi, who represented Bhadohi and later Aurai, is reportedly eyeing the BJP ticket from the reserved Aurai seat. Her switch comes after the SP named Anjani Saroj, who contested the 2022 polls, as the constituency in-charge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/story/icoty-2027-kia-seltos-wins-indian-car-of-the-year-title-3061845-2026-12-15",
+      "headline": "ICOTY 2027: Kia Seltos wins Indian Car of the Year titleKia Seltos has won the Indian automotive industry's most prestigious honours following a rigorous jury-led evaluation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/chhattisgarh-transfers-raipur-collector-gaurav-kumar-singh-shifts-adg-intelligence-amit-kumar-to-police-hq-3062036-2026-12-15",
+      "headline": "Chhattisgarh orders major reshuffle hours after Assembly, CM's office vandalisedHours after tribal protesters stormed and vandalised the Chhattisgarh Assembly premises, the state government ordered a major administrative and police rejig. Raipur Collector Gaurav Kumar Singh was removed, ADG Intelligence Amit Kumar attached to Police Headquarters, and several other senior officers reassigned."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-goa-date-player-list-team-purses-targets-rules-3061659-2026-12-15",
+      "headline": "IPL 2027 auction: Big trades done, but plenty left to play for in GoaThe IPL 2027 mini-auction will take place in Goa on December 16, with 10 teams looking to fill 68 slots from 281 players. LSG have the biggest purse at INR 50.85 crore, followed by KKR and SRH. Ben Stokes, Trent Boult and Rachin Ravindra are among the big names up for grabs. Here's all you need to know."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-mini-auction-2027-daryl-mitchell-michael-bracewell-withdraw-psl-mayank-conway-3061961-2026-12-15",
+      "headline": "3 more foreign stars pull out, Mayank Agarwal added on eve of IPL auctionThree more overseas players, including Daryl Mitchell and Michael Bracewell, have withdrawn from the IPL mini-auction, with both New Zealanders joining the PSL. The IPL has added Mayank Agarwal, Devon Conway and Rahmanullah Gurbaz to the auction pool."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/king-trailer-shah-rukh-khan-and-suhana-gear-up-for-a-high-stakes-showdown-3060661-2026-12-15",
+      "headline": "King trailer: SRK-Suhana bring the heat against menacing Abhishek-Anil KapoorThe trailer for Shah Rukh Khan's upcoming action thriller King is out. Directed by Siddharth Anand, the film also stars Suhana Khan, Deepika Padukone and Abhishek Bachchan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/5-accused-including-2-assam-rifles-personnel-chargesheeted-in-ambush-on-manipur-cm-biren-singhs-convoy-3062020-2026-12-15",
+      "headline": "5, including 2 Assam Rifles personnel, chargesheeted in ambush on Biren Singh's convoyThe agency said the accused include three armed cadres of the Kuki National Front-Military Council (KNF-MC) and two Assam Rifles personnel who allegedly acted as overground workers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/g20-summit-live-updates-pm-modi-donald-trump-india-us-trade-deal-miami-3061913-2026-12-15",
+      "headline": "Live: PM Modi wraps up G20 engagements, leaves Miami for BelgiumG20 Summit Live Updates: US President Donald Trump on Wednesday described the G20 summit as a \"historically successful week\", saying \"tremendous things\" had been achieved during the gathering of world leaders in Miami. He made the remarks while formally closing the summit and handing over the G20 presidency to UK Prime Minister Andy Burnham. Earlier, India and the US have announced the \"substantial conclusion\" of negotiations for the first phase of their bilateral trade agreement (BTA), targeting USD 500 billion in bilateral trade by 2030. US Trade Representative Jamieson Greer said India had committed to eliminating or reducing tariffs on all US industrial goods and a wide range of American food and agricultural products, besides purchasing USD 500 billion worth of US energy products, aircraft, technology and coal over five years. He said the deal would open India's market of over 1.4 billion consumers to American products. On India's side, Commerce Minister Piyush Goyal said sensitive interests, including those of farmers and the dairy sector, were protected. The deal also offers zero duty on Basmati rice and export opportunities for poll-bound states. Meanwhile, the BJP and Congress have traded barbs over the agreement, with the BJP targeting Rahul Gandhi over his criticism. Stay tuned to indiatoday.in for all the latest updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/most-bihar-congress-leaders-favour-snapping-ties-rjd-delimitation-bill-vote-misa-bharti-randeep-surjewala-rahul-gandhi-3061874-2026-12-15",
+      "headline": "Bihar Congress 'unanimously resolves' to sever nearly 30-year alliance with RJDBihar Congress president Rajesh Kumar Ram said the recommendation to end the alliance would be conveyed to the party's central leadership through AICC general secretary Randeep Surjewala."
+    }
+  ],
+  "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-2nd-odi-sri-lanka-crack-code-world-cup-preparation-bengaluru-3062108-2026-12-16",
+      "headline": "Not a one trick pony: Have Sri Lanka cracked the code of ODI World Cup preparation? Sri Lanka have spent the past eight months building an ODI bowling attack with the variety to handle different conditions, with the 2027 World Cup in South Africa firmly in mind. As India stick to a specific fast-bowling blueprint, Sri Lanka's fast bowling coach explains how they are preparing for the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/icc-broadcasting-deal-revenue-cuts-member-boards-3062056-2026-12-15",
+      "headline": "ICC warns board members of revenue cuts as next broadcast deal set to shrink The ICC has warned member Boards to expect lower revenue shares as its next broadcasting deal for 2027-2031 could fall below the current USD 3 billion agreement. The global body has also begun cost-cutting measures amid concerns over declining media rights value."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-considers-lifetime-bans-players-quit-ipl-join-psl-mitchell-marsh-3062092-2026-12-15",
+      "headline": "BCCI may impose life-time bans for players quitting IPL to join rival leagues The BCCI is considering lifetime IPL bans for players who withdraw at the last minute to join rival leagues like the PSL. The proposed action could also shut them out of future coaching and commentary opportunities after retirement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virender-sehwag-son-vedant-off-spinner-31-wickets-cooch-behar-trophy-3062086-2026-12-15",
+      "headline": "Virender Sehwag once didn't rate off-spinners, his son is making him eat his words Virender Sehwag once famously claimed off-spinners did not trouble him. Now, his son Vedant is making a strong case for the art of off-spin, picking up 31 wickets in just three matches for Delhi in the Cooch Behar Trophy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/hockey-olympic-future-in-doubt-brisbane-2032-cricket-inclusion-ioc-3062062-2026-12-15",
+      "headline": "Hockey on notice for 2032 Brisbane Olympics, cricket could be included Hockey's future at the 2032 Brisbane Olympics remains uncertain after the IOC Executive Board called for further evaluation of the sport. Cricket, meanwhile, has received a recommendation for inclusion in the Olympic sports programme."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/commonwealth-games-2030-india-sports-volunteer-training-programme-3062027-2026-12-15",
+      "headline": "India looks to build sports volunteer pool ahead of Commonwealth Games 2030 India has launched a structured programme to train young volunteers for major national and international sporting events. The initiative will strengthen operational capacity before the 2030 Commonwealth Games and amid India's pursuit of the 2036 Olympics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-goa-date-player-list-team-purses-targets-rules-3061659-2026-12-15",
+      "headline": "IPL 2027 auction: Big trades done, but plenty left to play for in Goa The IPL 2027 mini-auction will take place in Goa on December 16, with 10 teams looking to fill 68 slots from 281 players. LSG have the biggest purse at INR 50.85 crore, followed by KKR and SRH. Ben Stokes, Trent Boult and Rachin Ravindra are among the big names up for grabs. Here's all you need to know."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-2nd-odi-bengaluru-optional-training-mohammed-siraj-3062005-2026-12-15",
+      "headline": "Mohammed Siraj told to stay ready, but no sign of pacer in Bengaluru training India trained for nearly three hours in their optional practice session in Bengaluru ahead of the 2nd ODI against Sri Lanka. Mohammed Siraj, who was asked to stay ready for a possible return, was not part of the session at the M Chinnaswamy Stadium."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-women-vs-south-africa-women-odi-jemimah-rodrigues-paarl-preview-head-to-head-3061227-2026-12-15",
+      "headline": "Jemimah Rodrigues in focus as India look to set the tone in South Africa ODIs SA vs IND, 1st Women's ODI preview: Jemimah Rodrigues will be in focus as India take on South Africa in a three-match ODI series, looking to rediscover her batting form after returning from a hamstring injury."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-mini-auction-2027-daryl-mitchell-michael-bracewell-withdraw-psl-mayank-conway-3061961-2026-12-15",
+      "headline": "3 more foreign stars pull out, Mayank Agarwal added on eve of IPL auction Three more overseas players, including Daryl Mitchell and Michael Bracewell, have withdrawn from the IPL mini-auction, with both New Zealanders joining the PSL. The IPL has added Mayank Agarwal, Devon Conway and Rahmanullah Gurbaz to the auction pool."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-tinted-car-window-exemption-maharashtra-review-3061940-2026-12-15",
+      "headline": "Maharashtra may revoke Rohit Sharma's special permission for tinted car windows Maharashtra's Assembly questioned the special tinted window permission granted to Rohit Sharma. The government may revoke the exemption and launch a statewide enforcement drive."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-pcb-chairman-second-term-until-2030-3061920-2026-12-15",
+      "headline": "Mohsin Naqvi to continue as Pakistan Cricket Board chief, gets 2nd term until 2030Mohsin Naqvi is set to continue as PCB chairman for a second term until 2030. His current terms ends in February 2027."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/world-girmitiya-games-2027-kolkata-12-countries-3061910-2026-12-15",
+      "headline": "India to host first World Girmitiya Games in Kolkata to celebrate shared heritageThe inaugural World Girmitiya Games will bring together 471 participants from 12 countries in Kolkata. The three-day event aims to reconnect descendants of Indian indentured labourers with their roots through sport and culture."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-attacks-mohsin-naqvi-pcb-chief-psl-controversy-3061909-2026-12-15",
+      "headline": "Betting money, brownie points: Lalit Modi's explosive attack on Mohsin NaqviLalit Modi has launched a scathing attack on PCB chief Mohsin Naqvi, accusing him of damaging Pakistan cricket and calling for him to be banned from global cricketing establishments. The former IPL chairman also questioned the PSL's funding."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-ms-dhoni-miss-goa-event-csk-plans-3061894-2026-12-15",
+      "headline": "IPL: MS Dhoni misses Goa trip despite involvement in pre-auction planningMS Dhoni will miss the IPL 2027 auction in Goa, but was closely involved in Chennai Super Kings' pre-auction planning, India Today has learnt."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-india-league-franchise-fee-model-ownership-restructuring-2027-3061858-2026-12-15",
+      "headline": "Hockey India League scraps franchise-fee model in major ownership overhaulHockey India League will scrap its traditional franchise-fee model from 2027, giving teams a greater role in its ownership and commercial framework. Hockey India will retain overall governance and operational control under the restructured model."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-mohammed-siraj-comeback-morne-morkel-second-odi-bengaluru-3061842-2026-12-15",
+      "headline": "Keep yourself ready: Morkel hints at Siraj's comeback in Bengaluru ODIMohammed Siraj could return to India's playing XI for the must-win second ODI against Sri Lanka after being left out of the series opener in Visakhapatnam. Bowling coach Morne Morkel insists Siraj remains in the plans, while backing Gurnoor Brar's selection as a chance to nurture young talent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/michael-clarke-questions-psl-big-money-spending-overseas-player-payments-3061768-2026-12-15",
+      "headline": "Make sure you're getting your money: Clarke questions PSL's big-money splurgeMichael Clarke has questioned the Pakistan Super League's big-money spending, warning overseas players to ensure they get paid. The former Australia captain also raised concerns over the PSL's financial sustainability and the pay gap between foreign and local stars."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-suspension-delhi-high-court-stay-haryana-wrestling-trials-3061625-2026-12-15",
+      "headline": "Vinesh Phogat suspension on hold till Jan 20 as Delhi High Court reaffirms stayThe Delhi High Court reaffirmed that Vinesh Phogat's six-month suspension remains in abeyance. Postponed Haryana trials have further delayed her attempt to qualify for the Senior Nationals."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-psl-deal-negotiations-hyderabad-kingsmen-ipl-retirement-3061718-2026-12-15",
+      "headline": "After IPL retirement, Marco Jansen is in talks with Pakistan Super League teamMarco Jansen is in talks with PSL franchise Hyderabad Kingsmen after retiring from the IPL. The South African could secure a multi-year deal worth more than his IPL earnings as PSL teams step up spending on overseas stars like Mitchell Marsh and others"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/praful-patel-aiff-president-unopposed-kalyan-chaubey-withdraws-indian-football-3061701-2026-12-15",
+      "headline": "Praful Patel set to return as AIFF chief as Kalyan Chaubey withdraws nominationPraful Patel is set to return as AIFF president after Kalyan Chaubey withdrew from the race, ending a contest that had raised questions over the federation's leadership. Chaubey will now become vice-president as the new administration takes shape."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-omission-saba-karim-india-sri-lanka-vizag-odi-3061657-2026-12-15",
+      "headline": "Siraj cannot be India's afterthought: Former selector questions team managementIND vs SL: Saba Karim has questioned India's continued sidelining of Mohammed Siraj, insisting the Hyderabad pacer is their first-choice fast bowler after Jasprit Bumrah and deserves a consistent run ahead of the World Cup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-gujarat-titans-middle-order-targets-dahiya-jacobs-stokes-3061534-2026-12-15",
+      "headline": "IPL 2027 auction preview: Gujarat Titans aim to solve their middle-order puzzleGujarat Titans will enter the IPL 2027 auction with Rs 8.75 crore and three slots to fill, with strengthening their middle order emerging as their biggest priority."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-gujarat-titans-middle-order-targets-dahiya-jacobs-stokes-3061534-2026-12-15",
+      "headline": "IPL 2027 auction preview: Gujarat Titans aim to solve their middle-order puzzleGujarat Titans will enter the IPL 2027 auction with Rs 8.75 crore and three slots to fill, with strengthening their middle order emerging as their biggest priority."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pathum-nissanka-karachi-kings-psl-deal-ipl-auction-3061512-2026-12-15",
+      "headline": "Pathum Nissanka signs Pakistan Super League deal but remains in IPL auction poolSri Lanka batter Pathum Nissanka has signed a three-year, USD 1.2 million deal with Karachi Kings but will remain in the IPL mini-auction pool, keeping open the possibility of playing in both leagues next year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-vs-psl-player-wage-rethink-auction-contracts-3061482-2026-12-15",
+      "headline": "PSL is no threat, but IPL needs to rethink how it values, pays and retains playersMitchell Marsh's move to the Pakistan Super League has exposed the choices now available to overseas players. The IPL remains cricket's richest T20 league, but must rethink player pay, workload and contracts to retain its stars."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-shark-irfan-pathan-reaction-dale-steyn-graeme-smith-cryptic-posts-3061484-2026-12-15",
+      "headline": "IPL is the shark: Pathan reacts after Steyn, Smith's cryptic posts on Indian leagueFormer India all-rounder Irfan Pathan has hit back amid cryptic posts from former South Africa cricketers Dale Steyn and Graeme Smith, declaring that the IPL is here to stay and will continue to grow bigger and stronger."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/england-cricket-board-rejects-harry-brook-multi-million-pakistan-super-league-move-3061418-2026-12-15",
+      "headline": "No PSL payday for Harry Brook as England board rejects multi-million deal requestThe ECB has rejected Harry Brook's request to explore a lucrative PSL deal after Multan Sultans offered the England captain a multi-year contract worth around $10 million (\u00a37.75 million)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/1-ipl-vs-psl-multan-sultans-owner-johar-shah-response-saudi-funding-rumours-3061402-2026-12-15",
+      "headline": "IPL vs PSL: Multan Sultans owner takes cheeky dig at Saudi funding rumoursMultan Sultans owner and CEO Gohar Shah has cheekily denied Saudi funding rumours surrounding the Pakistan Super League (PSL), joking that the country's sovereign wealth fund and the IMF should send him money to sign more players amid the league's growing battle with the IPL for overseas stars."
     },
     {
       "sentiment": "positive",
@@ -241,240 +473,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/system-wasnt-delivering-justice-ex-ias-officer-divya-mittal-quitting-service-politics-launching-political-party-up-poll-battle-3061129-2026-12-14",
-      "headline": "Ex-IAS officer Divya Mittal on quitting service, launching party and UP poll battleEx-IAS officer Divya Mittal has opened up about her decision to resign from the civil services after 13 years, her run-ins with political leaders and bureaucratic hurdles, and her plans to enter electoral politics with her newly launched party. She said Janneeti Bharat would pursue decentralised, transparent and accountable governance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-gambhir-siraj-shubman-gill-plan-3060729-2026-12-14",
-      "headline": "5 questions to Gambhir and Gill after Vizag lossIND vs SL, 1st ODI: India's defeat in Vizag exposed familiar flaws in its bowling attack, but also raised questions over selection. With Siraj sidelined, Jadeja struggling and Shreyas dropped, Gambhir and Gill need to explain their plan for the ODI World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/openai-launches-chatgpt-skydive-it-lets-you-talk-to-your-mac-at-speed-of-light-3061424-2026-12-15",
-      "headline": "OpenAI launches ChatGPT Skydive, it lets you talk to your Mac at speed of lightOpenAI has rolled out Skydive in the ChatGPT desktop app for macOS, letting Pro and Business Premium users run apps, click, and type simply by speaking."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-savage-reply-to-trolls-questioning-his-parenting-ibrahim-ali-khan-sara-ali-khan-amrita-singh-3061384-2026-12-15",
-      "headline": "Not everything is for Koffee couch: Saif's reply to trolls questioning his parentingSaif Ali Khan responded to Instagram users questioning his role in raising Sara and Ibrahim. His reply stressed that their family relationship need not unfold on national television."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-power-cuts-reduce-rural-electricity-supply-rises-grid-capacity-expansion-itspc-3060996-2026-12-15",
-      "headline": "From daily power cuts to 24x7 electricity: How India defeated darknessRemember planning household chores around power cuts? That is becoming less common as India reaches closer to providing 24x7 electricity. Data by the Ministry of Power, released in August and viral now, has brought the transformation back into the spotlight. Here's how India expanded generation capacity, built a stronger national grid and fixed last-mile power supply in its battle against darkness."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-record-pakistan-super-league-contract-hyderabad-kingsmen-3061336-2026-12-15",
-      "headline": "Rs 77.46 crore: Mitchell Marsh lands historic PSL deal, 659% more than IPL salaryMitchell Marsh has signed a record-breaking three-year deal worth USD 8.4 million (approximately Rs 77.46 crore) with Hyderabad Kingsmen in the Pakistan Super League, making him one of the highest-paid players in T20 league history."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-us-trade-deal-rahul-gandhi-five-questions-for-pm-modi-on-interim-pact-3061445-2026-12-15",
-      "headline": "Rahul Gandhi's 5 questions for PM Modi on India-US interim trade dealIn a post on X, the Congress leader questioned whether PM Modi was 'trading India's future for a photo-op at Trump's resort,' referring to the announcement of the substantial conclusion of negotiations for the first phase of the India-US trade pact."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/india-us-trade-deal-puts-30-billion-dollar-job-intensive-sectors-in-focus-educ-3061410-2026-12-15",
-      "headline": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focusIndia's 30-billion-dollar labour-intensive export sectors could gain from improved US market access under the trade deal. Textiles, jewellery, leather, footwear, and toys may see fresh business opportunities, potentially supporting employment and MSME growth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/did-sara-ali-khan-counter-saif-ali-khan-an-absent-father-chatter-with-new-post-3061397-2026-12-15",
-      "headline": "Did Sara Ali Khan counter 'Saif an absent father' chatter with new post?Sara Ali Khan shared unseen photographs capturing her bond with Saif Ali Khan. The post followed a candid discussion about her parents' separation and family relationships."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ramnath-goenka-awards-2025-india-today-journalists-win-ramnath-goenka-awards-for-civic-governance-reporting-3061254-2026-12-14",
-      "headline": "India Today Group's Ravish Pal Singh, Kartiki Arora win big at Ramnath Goenka AwardsTwo India Today Group journalists received Ramnath Goenka honours for civic ground reports. Ravish Pal Singh was recognised for his report on a Bhopal flyover with a 90-degree turn, while Kartiki Arora won for exposing the poor living conditions at Delhi's Swabhiman Apartments."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/what-did-beyonce-say-eu-chief-run-the-world-moment-with-meloni-japan-pm-at-g20-3061409-2026-12-15",
-      "headline": "What did Beyonce say? EU chief's 'Run the World' moment with Meloni, Japan PM at G20\"What did Beyonce say about running the world again?\" European Commission President Ursula von der Leyen captioned the photograph that she shared on Instagram, which showed the three leaders smiling for the cameras."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/donald-trump-endorses-narendra-modi-2029-lok-sabha-polls-india-us-trade-deal-3061375-2026-12-15",
-      "headline": "If you run, I'll endorse you: Trump backs PM Modi for 2029 electionsDonald Trump offered to endorse Narendra Modi if the Prime Minister contests the 2029 Lok Sabha elections. The exchange followed an interim trade pact and highlighted their longstanding political rapport."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/accenture-iit-hiring-row-institutes-push-for-proof-consider-action-over-malpractice-3061431-2026-12-15",
-      "headline": "IITs seek proof from Accenture over revoked campus placement offersSeveral IITs have sought evidence from Accenture over withdrawn campus placement offers following alleged recruitment malpractice. Affected students have been allowed to rejoin placements as institutes await the company's explanation and consider possible disciplinary action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-giorgia-meloni-melodi-selfie-miami-g20-summit-3061297-2026-12-14",
-      "headline": "Modi-Meloni selfie grabs attention at G20 as PM shares photos with world leadersAnother summit, another selfie, another round of 'Melodi' mania! PM Narendra Modi and Italian PM Giorgia Meloni are back with a fresh selfie from the G20, giving the internet another reason to swoon over its favourite political duo."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sikandar-raza-rejects-bcci-request-ipl-2027-auction-approach-lahore-qalandars-3061203-2026-12-14",
-      "headline": "Sikandar Raza declines BCCI request to join IPL auction, opts to play PSL insteadZimbabwe captain Sikandar Raza has turned down the BCCI's request to enter the IPL 2027 auction, choosing instead to honour his three-year commitment to Lahore Qalandars."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/archaeologist-kk-muhammed-hits-out-kerala-nalanda-event-protesters-calls-them-communist-talibans-3061115-2026-12-14",
-      "headline": "Communist Taliban: Archaeologist KK Muhammed hits out at Kerala protestersOrganisers of the Nalanda Literature Festival chose Kerala for this year's edition, linking it to Kandalur Shala. KK Muhammed said he learnt of CPI(M)-linked protests against his participation after arriving."
-    }
-  ],
-  "sports": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-cricket-board-rejects-harry-brook-multi-million-pakistan-super-league-move-3061418-2026-12-15",
-      "headline": "No PSL payday for Harry Brook as England board rejects multi-million deal request The ECB has rejected Harry Brook's request to explore a lucrative PSL deal after Multan Sultans offered the England captain a multi-year contract worth around $10 million (\u00a37.75 million)."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/1-ipl-vs-psl-multan-sultans-owner-johar-shah-response-saudi-funding-rumours-3061402-2026-12-15",
-      "headline": "IPL vs PSL: Multan Sultans owner takes cheeky dig at Saudi funding rumours Multan Sultans owner and CEO Gohar Shah has cheekily denied Saudi funding rumours surrounding the Pakistan Super League (PSL), joking that the country's sovereign wealth fund and the IMF should send him money to sign more players amid the league's growing battle with the IPL for overseas stars."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/mahesh-bhupathi-autobiography-infidelity-first-marriage-leander-paes-rift-3061392-2026-12-15",
-      "headline": "I spiralled into infidelity during first marriage: Bhupathi's shocking admission Former Indian tennis star Mahesh Bhupathi has admitted to having affairs during his first marriage to Shvetha Jaishankar, revealing in his autobiography The Journeyman that he \"spiralled into infidelity\" and felt little guilt about it at the time."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-srh-purse-players-target-3060854-2026-12-15",
-      "headline": "Armed with Rs 40.15 cr, SRH come to fill 3 spots in IPL auction 2027 SunRisers Hyderabad head into the IPL mini auction with Rs 40.15 crore in their purse and only a handful of gaps to address. With much of their playing XI already settled, here are five players who could strengthen Pat Cummins' side ahead of the new season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-record-pakistan-super-league-contract-hyderabad-kingsmen-3061336-2026-12-15",
-      "headline": "Rs 77.46 crore: Mitchell Marsh lands historic PSL deal, 659% more than IPL salary Mitchell Marsh has signed a record-breaking three-year deal worth USD 8.4 million (approximately Rs 77.46 crore) with Hyderabad Kingsmen in the Pakistan Super League, making him one of the highest-paid players in T20 league history."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/psl-targets-travis-head-marco-jansen-amid-ipl-overseas-talent-battle-3061312-2026-12-14",
-      "headline": "Travis Head, Marco Jansen attract interest from PSL teams after IPL withdrawal The Pakistan Super League is intensifying its battle with the IPL for overseas talent, with Travis Head and Marco Jansen emerging as potential targets after stepping away from the Indian league."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sikandar-raza-rejects-bcci-request-ipl-2027-auction-approach-lahore-qalandars-3061203-2026-12-14",
-      "headline": "Sikandar Raza declines BCCI request to join IPL auction, opts to play PSL instead Zimbabwe captain Sikandar Raza has turned down the BCCI's request to enter the IPL 2027 auction, choosing instead to honour his three-year commitment to Lahore Qalandars."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-zim-sikandar-raza-zimbabwe-captain-first-odi-series-india-since-2002-3061204-2026-12-14",
-      "headline": "Sikandar Raza to lead Zimbabwe in first bilateral ODI series in India since 2002 Zimbabwe will tour India for their first bilateral ODI series in the country since March 2002. Led by Sikandar Raza, the visitors will play three matches in Kolkata, Hyderabad and Mumbai from January 3 to 9."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-player-salaries-review-psl-mitchell-marsh-overseas-stars-3061169-2026-12-14",
-      "headline": "IPL chairman hints at player salary hike as PSL continues to poach overseas stars IPL chairman Arun Dhumal has hinted at a possible player salary hike as the league faces increasing competition from the PSL for overseas stars. The IPL Governing Council will consult franchises and players before deciding whether contracts need to be reviewed."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sunil-gavaskar-ipl-overseas-players-pull-outs-bcci-action-3061145-2026-12-14",
-      "headline": "IPL can survive without foreign stars: Gavaskar calls for tougher BCCI rules Sunil Gavaskar believes the IPL can thrive without overseas stars as he urges the BCCI to take tougher action against players who pull out after committing to franchises. He has proposed stricter penalties and changes to player payment structures."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-gambhir-siraj-shubman-gill-plan-3060729-2026-12-14",
-      "headline": "5 questions to Gambhir and Gill after Vizag loss IND vs SL, 1st ODI: India's defeat in Vizag exposed familiar flaws in its bowling attack, but also raised questions over selection. With Siraj sidelined, Jadeja struggling and Shreyas dropped, Gambhir and Gill need to explain their plan for the ODI World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/naavya-sharma-england-call-up-south-africa-odi-series-3061053-2026-12-14",
-      "headline": "Who is Naavya Sharma? Young pacer earns maiden England call-up for South Africa ODIsMiddlesex fast bowler Naavya Sharma has earned his maiden England senior call-up for the three-match ODI series against South Africa in January 2027. The 21-year-old has impressed in domestic cricket, taking 29 wickets in just 15 List A appearances."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/devajit-saikia-warning-gautam-gambhir-bcci-media-advisory-dos-donts-3061021-2026-12-14",
-      "headline": "Saikia's stern warning to Gambhir and players: Remember your dos and dont'sBCCI secretary Devajit Saikia has reminded Gautam Gambhir and Team India players to follow their contractual dos and don'ts during media interactions, explaining the board's decision to issue a 15-point advisory after the coach's Christchurch remarks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/kerala-blasters-al-fursan-takeover-deal-collapses-magnum-sports-3060993-2026-12-14",
-      "headline": "Kerala Blasters takeover collapses, deal with UAE-based group now called offKerala Blasters' proposed takeover by Al Fursan has collapsed, with Magnum Sports alleging missed payments and unmet commitments. The club will remain under its existing owners as the dispute heads towards legal action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-bcci-responds-mitchell-marsh-marco-jansen-late-withdrawals-3060981-2026-12-14",
-      "headline": "BCCI breaks silence on last-minute IPL withdrawals, vows action to prevent repetitionThe BCCI has expressed displeasure over last-minute Indian Premier League 2027 withdrawals by Mitchell Marsh and Marco Jansen, promising action to prevent similar incidents in the future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-puma-release-face-cap-shield-viral-deal-3060947-2026-12-14",
-      "headline": "Sooryavanshield: Puma release special Vaibhav-themed cap after mega dealPUMA has unveiled the 'Sooryavanshield', a face shield/cap inspired by Vaibhav Sooryavanshi's six-hitting prowess. The launch comes after the teenager signed a multi-year deal with the sportswear giant."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/psl-ipl-jake-fraser-mcgurk-jansen-marsh-3060922-2026-12-14",
-      "headline": "Australian Jake Fraser-McGurk 3rd overseas player to pull out of IPL; picks PSLJake Fraser-McGurk has withdrawn from the IPL auction and signed a deal with Multan Sultans for the 2027 Pakistan Super League. The Australian joins Mitchell Marsh and Marco Jansen in opting out of the IPL."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-102-sai-sudharsan-231-vijay-hazare-trophy-captaincy-debut-3060914-2026-12-14",
-      "headline": "Vaibhav Sooryavanshi 102, Sai Sudharsan 231: Captains go big at Vijay HazareSai Sudharsan and Vaibhav Sooryavanshi made stunning starts to their captaincy stints in the Vijay Hazare Trophy. Sai smashed 231 off 153 balls before Vaibhav responded with a blistering 102 off just 42 balls in Rajkot. But Sooryavanshi's knock went in vain as Bihar lost to Tamil Nadu by four runs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-delhi-capitals-captain-ipl-2027-axar-patel-auction-3060908-2026-12-14",
-      "headline": "Delhi Capitals announce KL Rahul as captain for IPL 2027, replaces Axar PatelDelhi Capitals have appointed KL Rahul as their new captain for IPL 2027, replacing Axar Patel after two seasons in charge. The leadership change comes amid a major overhaul at the franchise, with a revamped coaching staff featuring Sourav Ganguly and Yuvraj Singh."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/ferrari-boss-fred-vasseur-quits-hamilton-leclerc-3060894-2026-12-14",
-      "headline": "Ferrari boss Fred Vasseur quits after turbulent 2026 seasonFerrari have announced the departure of team principal Frederic Vasseur after a turbulent 2026 Formula 1. CEO Benedetto Vigna will take interim charge as the Italian team begins preparations for the 2027 campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-marco-jansen-bcci-restores-rs-7-crore-punjab-kings-auction-purse-3060852-2026-12-14",
-      "headline": "Marco Jansen's Rs 7 crore returned to Punjab Kings ahead of IPL auctionThe BCCI has restored Marco Jansen's Rs 7 crore to Punjab Kings' auction purse after the South African all-rounder's abrupt IPL retirement. The decision takes PBKS' available funds to Rs 25.6 crore, just ahead of the IPL 2027 mini-auction and a crucial meeting on late player withdrawals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-bcci-media-guidelines-public-reprimand-sanjay-manjrekar-3060846-2026-12-14",
-      "headline": "Gambhir a loose cannon, BCCI should've reprimanded him publicly: ManjrekarFormer India cricketer Sanjay Manjrekar has called Gautam Gambhir a \"loose cannon\" and said the BCCI should have publicly reprimanded the India head coach for his controversial remarks instead of introducing blanket restrictions on the team's media interactions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-psl-deal-ipl-retirement-hyderabad-kingsmen-contract-3060775-2026-12-14",
-      "headline": "Rs 13.5 crore per year: PSL breaks the bank to steal Mitchell Marsh from IPLMitchell Marsh has signed a reported three-year PSL contract with Hyderabad Kingsmen after retiring from the IPL. His move highlights competition for overseas players as the leagues' 2027 schedules overlap."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-sunil-gavaskar-middle-order-collapse-virat-kohli-rohit-sharma-3060754-2026-12-14",
-      "headline": "Gavaskar says India middle-order cannot depend on RoKo all the timeSunil Gavaskar has questioned India's batting depth after their middle-order collapse against Sri Lanka, insisting that the team cannot keep relying on Virat Kohli and Rohit Sharma. With the 2027 ODI World Cup approaching, India's search for dependable middle-order options has become increasingly urgent."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket-fest-2011/story/gautam-gambhir-booed-vizag-ind-vs-sl-3060718-2026-12-14",
-      "headline": "Go back Gambhir: Vizag crowd boos coach after 1st ODI loss vs SLThe Vizag crowd turned on Gautam Gambhir after India suffered a six-wicket defeat against Sri Lanka on Sunday. The 'Go back Gambhir' chants came amid growing scrutiny of his decisions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-relegation-fight-rooney-slams-players-crystal-palace-loss-3060701-2026-12-14",
-      "headline": "Just not good enough: Rooney tears into Man United players after Crystal Palace lossWayne Rooney has delivered a blunt verdict on Manchester United's players after their damaging defeat to Crystal Palace, insisting the club's problems run deeper than the manager. With relegation fears mounting, United face a defining run of fixtures."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-vs-psl-mitchell-marsh-kusal-mendis-shorter-schedule-money-poaching-3060669-2026-12-14",
-      "headline": "How Pakistan Super League is poaching players from the IPLThe Pakistan Super League (PSL) is increasingly challenging the Indian Premier League's dominance in attracting overseas players, with lucrative contracts and a shorter schedule emerging as major attractions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-ipl-2027-withdrawals-stricter-rules-meeting-mitchell-marsh-marco-jansen-exits-3060653-2026-12-14",
-      "headline": "BCCI likely to crack down on late IPL withdrawals after Jansen, Marsh exitsThe BCCI might consider stricter IPL withdrawal rules after Mitchell Marsh and Marco Jansen pulled out following the retention deadline, leaving their franchises scrambling. With likes of Lalit Modi and Ravichandran Ashwin demanding greater player accountability, the board will seek franchise feedback at a December 15 meeting in Goa."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-haryana-wrestling-trials-postponed-delhi-high-court-relief-3060630-2026-12-14",
-      "headline": "Vinesh Phogat fumes as Haryana body delays wrestling trialsVinesh Phogat's return to competitive wrestling has hit another roadblock after Haryana postponed its state selection trials, just hours after the Delhi High Court allowed her to compete. The wrestler has also questioned the reduction in weight allowance from 2kg to 1kg."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-lalit-modi-demands-penalties-jansen-marsh-withdrawals-3060620-2026-12-14",
-      "headline": "No player bigger than IPL: Lalit Modi has stern message to team ownersWith the IPL 2027 auction approaching, former chairman Lalit Modi has called for franchises to unite against late player withdrawals. He wants stricter contracts, financial penalties and greater accountability after Marco Jansen and Mitchell Marsh pulled out."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-virat-kohli-gary-kirsten-gautam-gambhir-century-celebration-vizag-3060609-2026-12-14",
-      "headline": "Kohli and the 2 coaches: Kirsten gets the smile, Gambhir gets the bat in VizagVirat Kohli's warm exchange with Gary Kirsten in Visakhapatnam offered a striking contrast to the speculation surrounding Gautam Gambhir. His bat gesture after a century only added to the intrigue, with cameras quickly turning towards India's head coach."
+      "headline": "Armed with Rs 40.15 cr, SRH come to fill 3 spots in IPL auction 2027SunRisers Hyderabad head into the IPL mini auction with Rs 40.15 crore in their purse and only a handful of gaps to address. With much of their playing XI already settled, here are five players who could strengthen Pat Cummins' side ahead of the new season."
     }
   ],
   "education": [
@@ -509,7 +509,7 @@
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/elections/lok-sabha/story/arvind-kejriwal-interview-on-succession-war-bjp-pm-modi-amit-shah-2543356-2024-05-24",
       "headline": "Exclusive: Arvind Kejriwal claims 'BJP succession war, PM backing Amit Shah'Speaking exclusively to India Today TV, Delhi Chief Minister Arvind Kejriwal claimed that there is a \"succession war\" within the BJP. He also claimed that the ruling party is \"not fighting the Lok Sabha elections as a team\"."
     },
