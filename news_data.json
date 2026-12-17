@@ -1,6 +1,51 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-eu-fta-expands-market-access-indian-exporters-services-msmes-the-mother-of-all-deals-3063187-2026-12-17",
+      "headline": "The mother of all deals: India's European openingThe India\u2013EU free trade agreement expands market access for Indian goods, services and professionals. Its success will depend on stronger competitiveness, effective implementation and compliance with European standards."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/ipo/story/carlsberg-india-ipo-subscribed-038-times-on-day-1-so-far-should-you-apply-3063133-2026-12-17",
+      "headline": "Carlsberg India IPO subscribed 0.38 times on Day 1 so far. Should you apply?The IPO will remain open for subscription until December 21, 2026. The allotment is expected to be finalised on December 22, while the shares are tentatively scheduled to list on the NSE and BSE on December 24."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/cognizant-salary-hikes-date-april-2027-employee-promotions-bonus-how-much-it-sector-3063123-2026-12-17",
+      "headline": "Cognizant salary hike: Employees to get pay increase, promotions from April 2027Cognizant will introduce merit-based salary increases for eligible employees from April 2027. The revision accompanies continuing promotions and follows full funding of its 2025 bonus programme."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/bima-sugam-goes-live-with-motor-insurance-how-is-it-different-from-existing-aggregators-3063076-2026-12-17",
+      "headline": "Bima Sugam goes live with motor insurance: How is it different from existing aggregators?Unlike existing insurance comparison platforms, Bima Sugam is designed as a common industry-backed marketplace that connects customers directly with insurers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/ipo/story/ipo-grey-market-premium-stop-sebi-curbs-unverified-listing-gain-predictions-why-3063022-2026-12-17",
+      "headline": "Sebi cracks down on IPO GMP: Why the regulator wants to stop listing gain predictionsThe Securities and Exchange Board of India (Sebi) is now stepping up its scrutiny of this unofficial market. The regulator has advised stock exchanges, registered intermediaries and other regulated entities not to publish or circulate IPO grey market premium figures, or associate themselves with platforms that do so."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/india-trade-deals-but-market-dalal-street-fall-why-strong-dollar-us-bond-yields-3062979-2026-12-17",
+      "headline": "India signs trade deals, but Dalal Street isn't buying. Here's whyIndian equities extended losses despite progress on major trade agreements. Global monetary pressures, technology weakness and expensive valuations are dominating investor sentiment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/opening-bell-trade-deal-fail-to-lift-market-sensex-opens-400-points-lower-nifty-below-25600-indigo-down-3-3062967-2026-12-17",
+      "headline": "Sensex, Nifty fall despite signing of India-EU trade deal; IT stocks bleedThe BSE Sensex was trading at 83,262.92, down 274.40 points or 0.33%, at around 9:24 am. The NSE Nifty 50 was trading at 25,568.15, down 98.55 points or 0.38%."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/sebi-demat-account-rules-debit-freeze-five-years-closure-seven-years-3062933-2026-12-17",
+      "headline": "Have an unused demat account? Sebi plans 5-year freeze, 7-year closureSebi has proposed debit freezes and selective closures for long-inactive demat accounts. The framework seeks uniform dormancy rules and stronger safeguards against fraud and misuse."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/sebi-gold-etf-electronic-gold-vault-rules-full-insurance-checkups-explainer-3062945-2026-12-17",
+      "headline": "Investing in gold ETFs? Sebi mandates full insurance for gold stored in vaultsSebi has tightened vaulting rules for bullion backing regulated gold investment products. The framework strengthens insurance, verification, security, traceability and investor grievance safeguards."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/india-eu-free-trade-agreement-giorgia-meloni-backs-strategic-partnership-growth-3062893-2026-12-17",
       "headline": "Meloni welcomes India-EU FTA, says Italy ready to play leading roleGiorgia Meloni welcomed the signing of the India-European Union Free Trade Agreement. Italy sees the pact as a major opportunity for strategic cooperation and shared growth."
@@ -54,54 +99,84 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/from-cab-rides-restaurant-bills-to-school-fees-grocery-electricity-bills-why-everyday-life-is-getting-costlier-inflation-3062461-2026-12-16",
       "headline": "From cab rides, restaurant bills to school fees: Why everyday life is getting costlierFood prices may dominate the inflation debate, but they are only part of the story. With other everyday costs also climbing, are households facing a bigger squeeze than they think?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-closing-bell-sensex-ends-930-points-lower-nifty-below-25700-sbi-down-4-it-stocks-down-3062459-2026-12-16",
-      "headline": "Sensex ends 930 points lower, Nifty below 25,700; SBI down 4%The BSE Sensex was at an indicative closing level of 83,584.78, down 875.13 points or 1.05%. During the session, the index touched a low of 83,449.81, extending its decline from the previous close of 84,459.91. The NSE Nifty 50 ended at 25,652.20, falling 248.40 points or 0.96%."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/crisis-hit-spicejet-loses-winter-schedule-slots-flights-to-be-redistributed-among-indigo-akasa-air-india-3062445-2026-12-16",
-      "headline": "SpiceJet's flight slots redistributed to rivals as airline remains grounded till Dec 31The redistribution has already taken place for its international flights, while the government has called a high-level meeting to discuss how its domestic schedule will be allocated among other operators."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/former-ceo-bharatpe-shark-tank-india-judge-ashneer-grover-takes-a-dig-at-indias-ai-push-questions-lack-of-foundational-models-3062355-2026-12-16",
-      "headline": "India does not have AI: Ashneer Grover's plainspeak on missing home-grown modelsAshneer Grover questioned India's ability to compete with the US in developing foundational AI models. He also criticised what he called the growing obsession with building Indian versions of global technology platforms."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-eu-trade-deal-european-car-wine-chocolate-duty-cuts-what-gets-cheaper-3062364-2026-12-16",
-      "headline": "India-EU trade deal: From luxury cars to chocolates, here's what could get cheaperIndia and the EU are scheduled to sign a trade agreement in Brussels on December 16. The pact expands two-way market access but requires further approvals before tariff benefits begin."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/so-little-has-changed-zerodha-nithin-kamath-on-nifty-sp-500s-2026-returns-stock-market-3062297-2026-12-16",
-      "headline": "So little has changed: Zerodha's Nithin Kamath on Nifty, S&P 500's 2026 returnsOne market climbed before falling, while the other slipped before making a comeback. So, where do the Nifty and S&P 500 stand as 2026 draws to a close?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-500-billion-mystery-american-goods-trump-modi-3062285-2026-12-16",
-      "headline": "The $500 billion question hanging over India-US trade dealA mismatch in wording has become a major sticking point a day after India and the US announced the conclusion of negotiations for an interim trade deal. At the centre of it is the proposed purchase of $500 billion worth of American goods. We break down the controversy for you."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-fall-despite-india-us-trade-deal-uncertainty-sensex-falls-500-points-it-stocks-slide-3062226-2026-12-16",
-      "headline": "Sensex plunges 900 points: Why is stock market falling today?The BSE Sensex was trading at 83,567.89, down 892 points or 1.06%, while the NSE Nifty 50 declined 238.60 points or 0.92% to 25,726.95. The Sensex touched an intraday low of 83,521.59, while the Nifty slipped to 25,649.55."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-nearly-300-points-lower-nifty-below-25900-it-stocks-slide-infosys-tcs-hcltech-3062204-2026-12-16",
-      "headline": "Sensex opens nearly 300 points lower, Nifty below 25,900; IT stocks slideThe BSE Sensex around 9:27 am was trading at 84,122.22, falling 337.69 points or 0.40%. The NSE Nifty 50 was trading at 25,824.70, down 75.90 points or 0.29%."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/infosys-work-time-office-raised-6-hours-rules-tighten-jobs-indian-it-3062200-2026-12-16",
-      "headline": "Infosys tightens work-from-office rules. Minimum office hours raised to 6 from 3.5While the 10-day mandatory office attendance rule remains unchanged, the minimum time employees must spend on campus for a day to count has been increased from 3.5 hours to 6 hours."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/chris-noth-responds-madeleine-frank-reeves-2012-affair-allegation-20-year-old-student-3063197-2026-12-17",
+      "headline": "Actor Chris Noth responds to reports of having an affair with a 20-year-old in 2012 Actor Chris Noth has responded to claims of an affair with a 20-year-old Harvard student in 2012. The controversy follows previous sexual assault accusations and has affected his career and public image significantly."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anil-kapoor-did-alpha-out-of-emotion-gratitude-despite-it-being-below-his-stature-3063111-2026-12-17",
+      "headline": "Anil Kapoor did Alpha out of 'emotion, gratitude' despite it being below his stature Actor Anil Kapoor says that personal sentiment sometimes shapes his film choices, including his decision to appear in Yash Raj Films' Alpha. The spy thriller, which opened in July 2026, flopped at the box office and drew widely negative reviews."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/who-is-jithu-madhavan-malayalam-filmmaker-prabhas-aavesham-romancham-3063131-2026-12-17",
+      "headline": "Who is Jithu Madhavan, the Malayalam filmmaker directing Prabhas next? UV Creations has announced Prabhas's untitled film with Malayalam director Jithu Madhavan. The collaboration marks Jithu's Telugu debut and may foreground performance-driven action comedy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/samuk-first-look-akshay-kumar-alien-creature-without-ai-vfx-3063135-2026-12-17",
+      "headline": "Akshay Kumar faces an otherworldly enemy in Samuk's eerie first look. Watch here The Samuk first look introduces Akshay Kumar's human mission against a towering alien threat. Its practical creature, created without AI or VFX, gives the sci-fi thriller its distinctive peg."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-turns-english-teacher-youtube-lessons-children-class-2-3063146-2026-12-17",
+      "headline": "Salman Khan turns English teacher with YouTube lessons up to Class 2 Salman Khan has launched basic English lessons for young children on his YouTube channel. The initiative also seeks to improve caregivers' language skills and employment prospects."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/justin-trudeau-says-romance-with-katy-perry-feels-liberating-reveals-how-they-met-3063103-2026-12-17",
+      "headline": "Justin Trudeau says romance with Katy Perry feels 'liberating', reveals how they met Justin Trudeau has revealed how a mutual friend and 10 days of conversation brought him and Katy Perry together. He said their later-life relationship feels liberating because neither tries to change the other."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-absent-father-tag-invites-sara-ibrahim-for-diwali-koffee-with-karan-3063106-2026-12-17",
+      "headline": "Next Diwali at ours: Saif's new comment on Sara-Ibrahim's post amid absent father tag After addressing comments calling him an 'absent father' following Sara and Ibrahim's candid conversation on Koffee With Karan, Saif Ali Khan has now warmly invited them to celebrate Diwali at his home next year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-ai-criticism-marvel-kevin-feige-denial-3063031-2026-12-17",
+      "headline": "Cheap, poorly done AI: Internet tears apart Avengers Doomsday over artifical visuals Early viewers have criticised Avengers: Doomsday over the visuals and writing they believe resemble AI output. Marvel Studios president Kevin Feige had earlier denied using generative AI in the film, but said he remained open to the possibility."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-twitter-x-reactions-robert-downey-jr-doctor-doom-rushed-story-3063051-2026-12-17",
+      "headline": "Avengers: Doomsday X reviews: Fans say 'RDJ chews every scene', slam rushed story Fans on X shared sharply divided reactions after Avengers: Doomsday opened in Indian cinemas. Robert Downey Jr earned praise, while rushed pacing and limited character development drew criticism."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
+      "headline": "Call Me Bae 2 review: Ananya Panday leads a stylish, silly return with heartRelease Date:Thu Dec 17, 2026 Call Me Bae 2 series review: Ananya Panday's Bae returns to navigate newsroom rivalries, tangled romance and changing friendships. The stylish sequel finds emotional strength in female camaraderie despite uneven writing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-ruth-prabhu-baby-dev-reaction-raj-sheetal-carnatic-swara-3063017-2026-12-17",
+      "headline": "Samantha films Raj, sister-in-law singing to baby Dev; his reaction cracks them up Raj Nidimoru and Sheetal Nidimoru sang a Carnatic swara to newborn Dev as Samantha Ruth Prabhu filmed them. The baby's unexpected response turned the intimate family performance into a shared laugh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/avengers-doomsday-review-marvel-crossover-feels-emotionally-hollow-3062962-2026-12-17",
+      "headline": "Avengers: Doomsday review: Marvel's colossal crossover feels curiously emptyRelease Date:Thu Dec 17, 2026 Avengers: Doomsday movie review: The Avengers, Fantastic Four and X-Men unite against Doctor Doom amid collapsing universes. The colossal crossover delivers spectacle and star power but lacks emotional depth."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/tara-sutaria-mocks-bollywood-accents-on-koffee-with-karan-season-9-kareena-kapoor-ananya-panday-3062956-2026-12-17",
+      "headline": "Kareena or Ananya? Tara Sutaria's accent mimicry on KWK has internet guessing Tara Sutaria mimicked affected Bollywood accents and offered pointed advice to Janhvi Kapoor and Ananya Panday. The rapid-fire exchanges revived earlier controversies and drew lively reactions across social media."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/neetu-kapoor-reveals-whose-side-shed-take-in-an-alia-bhatt-ranbir-kapoor-argument-3062935-2026-12-17",
+      "headline": "Neetu Kapoor reveals whose side she'd take in an Alia Bhatt-Ranbir Kapoor argument Would Ranbir Kapoor lose an argument against Alia Bhatt at home? Neetu Kapoor has already made it clear whose side she'd take. In a candid chat with Kareena Kapoor Khan, she also opened up about life and family dynamics in the Kapoors."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/bhai-apna-dekh-le-tara-sutaria-fires-back-at-janhvi-kapoors-never-take-her-to-a-concert-jibe-3062907-2026-12-17",
+      "headline": "Bhai, apna dekh le: Tara fires back at Janhvi's 'never take her to a concert' jibe Tara Sutaria offered a cheeky four-word response when Nora Fatehi raised Janhvi Kapoor's name on Koffee With Karan. The exchange revived attention around Janhvi's concert remark and Tara's denial of claims about AP Dhillon."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/king-trailer-hrithik-roshan-praises-shah-rukh-khan-suhana-ensemble-cast-3062899-2026-12-17",
@@ -121,93 +196,113 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/disha-patani-talwiinder-dating-rumours-tiger-shroff-friendship-3062695-2026-12-16",
       "headline": "Disha Patani addresses Talwiinder dating rumours, says Tiger remains a close friend Disha Patani addressed Talwiinder dating rumours and discussed her friendship with Tiger Shroff in the latest episode of Koffee With Karan Season 9. She said distance halted the prospective relationship while her affection for Tiger's family remains unchanged."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ananya-panday-suhana-khan-no-advice-king-theatrical-debut-3062666-2026-12-16",
-      "headline": "Ananya Panday on why Suhana Khan needs no advice ahead of King Ananya Panday said childhood friend Suhana Khan needed no advice before her theatrical debut in King. She also expressed her excitement and highlighted their childhood bond and how they treat each other like family beyond the film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/virat-kohli-anushka-sharma-revisit-lupa-restaurant-bengaluru-3062576-2026-12-16",
-      "headline": "Virat and Anushka return to their Bengaluru date spot; fans rejoice Virat Kohli and Anushka Sharma were seen at their favourite Bengaluru restaurant LUPA, delighting fans who missed seeing them in India. Despite rumours of their London base, the couple's casual outing sparked joy and nostalgia among their supporters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/rakhi-sawant-recalls-bollywood-criticism-over-appearance-education-speech-3062605-2026-12-16",
-      "headline": "I was called fat, uneducated: Rakhi Sawant recalls being mocked in Bollywood Rakhi Sawant has recalled being mocked over her appearance, education and speech when she entered Bollywood. Her account highlights how she taught herself industry skills and bought her own clothes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-rotten-tomatoes-score-worst-rated-avengers-film-3062516-2026-12-16",
-      "headline": "Doomsday is worst-rated Avengers film, gets 50 per cent on Rotten Tomatoes Avengers: Doomsday received mixed reviews after its world premiere in the US. Its 50 per cent rating makes it the lowest-scoring Avengers film so far."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/gondhal-actor-says-journey-has-just-begun-after-marathi-movie-missed-oscars-cut-3062511-2026-12-16",
-      "headline": "Gondhal misses Oscars cut, Ishita Deshmukh remains hopeful Gondhal actor Ishita Deshmukh has shared a lengthy note after the Marathi thriller missed the Best International Feature Film shortlist at the 99th Academy Awards, saying she feels grateful and hopeful about what lies ahead for her career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/trisha-krishnan-visits-siddhivinayak-temple-after-24-years-in-cinema-radikaa-sarathkumar-3062533-2026-12-16",
-      "headline": "Trisha visits Siddhivinayak temple with Radikaa after marking 24 years in cinema Actors Trisha Krishnan and Radikaa Sarathkumar visited Mumbai's Siddhivinayak Temple on December 15. The visit followed Trisha's completion of 24 years in the film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/plagued-me-for-24-years-actor-jamie-dornan-opens-up-about-body-dysmorphia-battle-3062528-2026-12-16",
-      "headline": "Plagued me for 24 years: Actor Jamie Dornan opens up about body dysmorphia battle Jamie Dornan discussed his long struggle with body dysmorphia on Fearne Cotton's podcast. He said ageing and his Lord of the Rings role helped change his perspective."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nagarjuna-slams-family-speculation-chiranjeevi-netflix-megaverse-3062469-2026-12-16",
-      "headline": "Who the hell are they to speculate? Nagarjuna discusses family scrutiny, divorce Actor Nagarjuna challenged speculation about his family during a conversation with Chiranjeevi. The exchange highlighted the scrutiny surrounding public figures and their relationships."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/chris-hemsworth-chris-evans-reunion-avengers-doomsday-3062307-2026-12-16",
-      "headline": "Chris Hemsworth gets emotional over Thor and Captain America reunion Actors Chris Hemsworth and Chris Evans are back together on screen as Thor and Captain America in Avengers: Doomsday. In an exclusive conversation with India Today, the former looked back on filming his first scene with Evans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-grand-finale-date-time-jiohotstar-colors-tv-3062415-2026-12-16",
-      "headline": "Bigg Boss 20 grand finale: When and where to watch the ultimate showdown? The makers of Bigg Boss 20 have announced that the grand finale will take place on December 20, 2026. The show, hosted by actor Salman Khan, has kept audiences entertained for weeks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/harry-potter-hbo-series-jk-rowling-reveals-why-she-backed-tv-adaptation-3062462-2026-12-16",
-      "headline": "JK Rowling reveals why she wanted a Harry Potter series after the films JK Rowling has explained why she backed HBO's new Harry Potter television adaptation. She says its longer format restores book details and enables deeper characterisation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prabhass-fauzi-release-date-delay-inside-telugu-cinemas-problem-with-scale-obsession-3062410-2026-12-16",
-      "headline": "Prabhas's Fauzi faces new delay: Inside Telugu cinema's problem with scale obsession Prabhas's Fauzi has shifted again, with its theatrical release now set for April 14, 2027. The postponement highlights scheduling and production pressures surrounding Telugu cinema's increasingly ambitious event films."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/oscars-2027-pranav-bhasin-ai-satire-we-were-here-shortlist-3062389-2026-12-16",
-      "headline": "Oscars 2027: Meet Pranav Bhasin, the filmmaker taking India's AI satire to Oscars Pranav Bhasin's We Were Here has entered the live action short film shortlist for the 99th Academy Awards. The Priyanka Chopra-backed satire examines artificial intelligence, employment and the human experience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/ladakhs-the-dragon-letter-makes-oscars-2027-shortlist-all-about-the-short-film-3062382-2026-12-16",
-      "headline": "Ladakh's The Dragon Letter makes Oscars 2027 shortlist. All about the short film Stanzin Jigmet's The Dragon Letter has entered the Oscars 2027 live action short film shortlist. The recognition takes his Ladakh-rooted childhood story to a global awards stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/of-tales-untold-simi-garewal-turns-60-years-of-private-diaries-into-autobiography-3062383-2026-12-16",
-      "headline": "Of Tales Untold: Simi Garewal turns 60 years of private diaries into autobiography Simi Garewal has released her autobiography, Of Tales Untold, based on diaries kept since childhood. The self-written book opens a private world she had largely kept away from public scrutiny."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/ten-big-takeaways-from-india-eu-free-trade-deal-zero-duty-on-90-percent-of-india-exports-cheaper-wines-3062886-2026-12-17",
-      "headline": "Zero duty on 90.7% Indian goods, cheaper wines: 10 big takeaways from EU FTAIndia and the EU just signed a landmark free trade agreement in Brussels, opening up massive market access and resetting the rules for tech, services, and cross-border investment. Here is what you need to know."
+      "url": "https://www.indiatoday.in/elections/assembly/story/our-doors-are-open-akhilesh-yadav-says-bjp-ally-sanjay-nishad-welcome-to-join-samajwadi-amid-quota-protest-3063174-2026-12-17",
+      "headline": "Our doors are open: Akhilesh Yadav to BJP ally Sanjay Nishad amid quota protestAkhilesh Yadav welcomed Uttar Pradesh minister and Nishad Party chief Sanjay Nishad to join the Samajwadi Party, saying his doors were open to him amid an escalating protest over reservation for riverine communities in the state."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/india-europe-trade-deal-fta-turkey-biggest-loser-pakistan-bangladesh-impact-3063068-2026-12-17",
+      "headline": "Not Pak or Bangladesh, but this country is biggest loser after India-EU FTAIndia and the EU are celebrating a landmark trade agreement. But in Turkey, the FTA is being viewed with alarm as it risks stripping its manufacturers of a decades-old advantage. Additionally, the EU's 'Made in Europe' initiative has come as a double whammy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
+      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logicVaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-does-mann-ki-baat-here-cant-speak-his-mind-before-trump-rahul-gandhis-big-attack-over-trade-deal-3063224-2026-12-17",
+      "headline": "Trump holds PM's janampatri: Rahul Gandhi questions trade deal 'secrecy'PM Modi does 'Mann ki Baat' here, can't speak his mind before Trump: Rahul Gandhi's big attack over trade deal"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-news-jhelum-punjab-raja-porus-monument-battle-hydaspes-alexander-pre-islamic-history-itspc-3063067-2026-12-17",
+      "headline": "Pakistan finds a hero in Porus, the Hindu king who fought Alexander 2,300 years agoMore than 2,300 years after Porus fought Alexander the Great on the banks of the Jhelum, Pakistan is preparing to honour the ancient Indian Hindu king with a monument. The move comes amid Islamabad's wider push to reclaim its pre-Islamic past, which it had long neglected."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/los-angeles-homelessness-crisis-indian-origin-nithya-raman-proposes-city-department-itspc-3063150-2026-12-17",
+      "headline": "Two days into office, LA's 1st Indian-origin Mayor takes on homelessness crisisIn Los Angeles, one of America's biggest cities, more than 45,000 people are homelessness. Now, days after taking office, the city's new Indian-origin mayor Nithya Raman, has jumped into action. She has proposed a dedicated department to bring homelessness programmes and hundreds of millions of dollars of funding under direct city control."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/ganga-water-treaty-non-renewal-who-is-responsible-india-bangladesh-hasina-tarique-rahman-itspc-3062708-2026-12-17",
+      "headline": "Who's responsible for the non-renewal of Ganga Water Treaty?Sheikh Hasina invested her entire political capital and inked the Ganga Water Treaty with India within six months of becoming the PM in 1996. Why couldn't Tarique Rahman-led Bangladesh renegotiate the treaty with India, a country that is on an agreement-signing spree?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/ibm-fires-230-employees-in-10-minute-meeting-work-reportedly-moving-to-india-tchc-3063072-2026-12-17",
+      "headline": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to IndiaIBM has laid off 230 employees after a brief 10-minute online meeting. The company is reportedly shifting their work to India, although it has not officially confirmed the move."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/california-los-altos-indian-origin-father-kills-wife-daughter-murder-suicide-pre-foreclosure-3062903-2026-12-17",
+      "headline": "Indian-origin investor shoots wife, daughter, then kills self at California homeA California man of Indian origin shot dead his wife and teenage daughter before dying by suicide at their multimillion-dollar home, with the family's financial troubles emerging as a key detail in the investigation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-exit-pakistan-super-league-move-blocked-cricket-south-africa-3062944-2026-12-17",
+      "headline": "Marco Jansen quits IPL, but Cricket South Africa blocks Pakistan Super League moveMarco Jansen's decision to quit the IPL has not yet resulted in a move to the Pakistan Super League, with Cricket South Africa reportedly refusing to grant the all-rounder an NOC."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/sanjay-nishad-protest-sp-office-nda-rift-uttar-pradesh-polls-3063048-2026-12-17",
+      "headline": "Rift in NDA before UP polls? Nishad party supporters take to Lucknow streetsThe party's primary demand is that the Nishad community be removed from the OBC category and be given reservation under the Scheduled Caste category. The demand stems from the party's stand that the Nishad community has historically been misclassified in reservation lists."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/bank-of-baroda-users-report-outage-say-netbanking-and-other-services-down-for-24-hours-3063105-2026-12-17",
+      "headline": "Bank of Baroda outage reported, netbanking and other services down for some usersBank of Baroda customers are reporting problems accessing net banking and mobile services, with some claiming the disruption has lasted up to three days. Downdetector has also recorded a spike in complaints."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-absent-father-tag-invites-sara-ibrahim-for-diwali-koffee-with-karan-3063106-2026-12-17",
+      "headline": "Next Diwali at ours: Saif's new comment on Sara-Ibrahim's post amid absent father tagAfter addressing comments calling him an 'absent father' following Sara and Ibrahim's candid conversation on Koffee With Karan, Saif Ali Khan has now warmly invited them to celebrate Diwali at his home next year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/jhansi-suv-auto-rickshaw-crash-three-killed-four-injured-khelar-village-3063190-2026-12-17",
+      "headline": "UP horror crash: SUV rams auto-rickshaw head-on, leaves it in pieces; 3 killedThree people were killed and four others injured after a speeding SUV rammed a passenger-laden auto-rickshaw in Jhansi, with police suspecting the driver may have dozed off at the wheel."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-mla-suv-scheme-vijay-to-distribute-123-vehicles-as-dmk-opts-out-3062750-2026-12-16",
+      "headline": "Red-hot exteriors, plush interiors: First glimpse of Tamil Nadu MLAs' new SUVsVijay distributed 123 Mahindra Scorpio diesel SUVs, procured at a cost of Rs 15.86 crore, to MLAs under his government's vehicle scheme, which was rejected by the DMK and Left parties."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/india-eu-fta-signed-pakistan-bangladesh-textile-garment-exports-competition-itspc-3062341-2026-12-17",
-      "headline": "How India-EU mega FTA has Pakistan, Bangladesh spookedIndia and the European Union have sealed a landmark trade agreement that will open up a market worth billions of dollars. But as Indian exporters prepare for better access to Europe, Pakistan and Bangladesh are worried about losing their competitive edge. Here's how."
+      "headline": "Why India-EU mega FTA has Pakistan, Bangladesh spookedIndia and the European Union have sealed a landmark trade agreement that will open up a market worth billions of dollars. But as Indian exporters prepare for better access to Europe, Pakistan and Bangladesh are worried about losing their competitive edge. Here's how."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/michelle-obama-reveals-vibrator-sex-toy-advice-from-daughters-malia-sasha-3063093-2026-12-17",
+      "headline": "When Michelle Obama had an unexpected conversation with daughters about vibratorsOn a recent podcast, Michelle Obama recalled a candid and a rather unexpected conversation with her daughters Malia and Sasha that left her taking notes. It was about vibrators."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/west-bengal/story/asansol-coal-mine-blast-live-updates-west-bengal-explosion-death-toll-rescue-operation-suvendu-adhikari-3062912-2026-12-17",
+      "headline": "Live: Bengal CM Suvendu Adikari visits Asansol mine as 29 remain trappedBengal Coal Mine Blast Live Updates: Bengal Coal Mine Explosion Live Updates: Intense rescue operations are underway at the Chinakuri coal mine in West Bengal's Asansol, with the Army and Australian tunnel rescue expert Arnold Dix joining the efforts to reach workers trapped deep underground, more than 86 hours after a massive explosion ripped through the mine on December 13. Rescue teams are battling damaged underground passages, accumulated debris, dangerously high concentrations of toxic gases and disrupted ventilation systems as they attempt to access the mine's inaccessible sections. The death toll has meanwhile climbed to 33, while nearly 29 workers are still trapped underground. Follow live coverage at IndiaToday.in for all the latest updates of the Asansol mine blast rescue operations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/mounjaro-tirzepatide-side-effects-rare-fatal-brain-disorder-wernickes-encephalopathy-3063160-2026-12-17",
+      "headline": "After blindness, weight-loss drugs linked to deadly brain disorderA 69-year-old man in the US developed severe neurological damage and died after tirzepatide treatment. The case highlights risks linked to prolonged vomiting, poor nutrition and thiamine deficiency."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/asansol-mine-blast-toll-rises-more-bodies-found-workers-trapped-rescue-ops-families-3063026-2026-12-17",
+      "headline": "Asansol mine blast toll rises to 33, rescuers race to reach 29 trapped workers UpdatesFifteen more bodies were found inside the blast-hit Asansol coal mine, taking the death toll to 33, an official said, adding that their retrieval from underground could take some time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/bhai-apna-dekh-le-tara-sutaria-fires-back-at-janhvi-kapoors-never-take-her-to-a-concert-jibe-3062907-2026-12-17",
+      "headline": "Bhai, apna dekh le: Tara fires back at Janhvi's 'never take her to a concert' jibeTara Sutaria offered a cheeky four-word response when Nora Fatehi raised Janhvi Kapoor's name on Koffee With Karan. The exchange revived attention around Janhvi's concert remark and Tara's denial of claims about AP Dhillon."
     },
     {
       "sentiment": "positive",
@@ -216,18 +311,100 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/chinakuri-coal-mine-blast-arnold-dix-joins-rescue-toll-rises-18-ptag-3062694-2026-12-16",
-      "headline": "Arnold Dix, who helped in Uttarakhand tunnel rescue, joins Asansol mine opsAustralian tunnelling expert Arnold Dix joined the Chinakuri mine rescue operation in West Bengal. His deployment brings global expertise as toxic gases and collapse risks threaten workers and rescuers."
+      "url": "https://www.indiatoday.in/sports/cricket/story/siddharth-joon-first-ball-duck-after-rs-19-75-crore-ipl-deal-3063153-2026-12-17",
+      "headline": "Day after Rs. 19.75 crore payday, Joon out for 1st-ball duck in U23 gameSiddharth Joon's IPL auction high was followed by an early setback as the Rs 19.75 crore signing was dismissed for a first-ball duck in Delhi's U-23 State A Trophy Elite T20 match against Mumbai in Thiruvananthapuram."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/chocolate-india-gate-delivered-pm-modi-bart-de-wever-brussels-belgium-3062885-2026-12-17",
-      "headline": "Belgian PM keeps promise, delivers chocolate replica of India Gate to PM ModiBelgian Prime Minister Bart De Wever has finally delivered a replica of India Gate made entirely of Belgian chocolate to PM Narendra Modi in Brussels. The gift's original version broke during transportation to India in September."
+      "url": "https://www.indiatoday.in/auto/cars/story/not-there-yet-tata-admits-service-shortcomings-says-transformation-will-take-1-2-years-3063001-2026-12-17",
+      "headline": "Tata Motors admits service centre woes, promises transformation in 1-2 yearsTata Motors has acknowledged shortcomings in its after-sales service, admitting that improving customer experience will take time, as it rolls out a multi-pronged strategy to address long-standing concerns."
+    }
+  ],
+  "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/siddharth-joon-first-ball-duck-after-rs-19-75-crore-ipl-deal-3063153-2026-12-17",
+      "headline": "Day after Rs. 19.75 crore payday, Joon out for 1st-ball duck in U23 game Siddharth Joon's IPL auction high was followed by an early setback as the Rs 19.75 crore signing was dismissed for a first-ball duck in Delhi's U-23 State A Trophy Elite T20 match against Mumbai in Thiruvananthapuram."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/north-india-weather-forecast-dense-fog-cold-day-december-imd-winter-up-bihar-3062502-2026-12-17",
-      "headline": "Dense fog shrouds Delhi-NCR, hits flight ops as visibility drops below 50 metresA thick blanket of fog swallowed Delhi-NCR on Thursday morning, shrouding neighbourhoods and sharply reducing visibility across the region. The wintry haze disrupted air travel too, throwing flight schedules into disarray, with 103 flights delayed and 33 cancelled at Delhi airport."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/maaya-rajeshwaran-revathi-indian-tennis-chennai-open-world-tennis-league-2026-3063121-2026-12-17",
+      "headline": "Maaya Rajeshwaran stays grounded after dream 2026: One step at a time Maaya Rajeshwaran Revathi reflects on a breakthrough 2026, which saw her reach the Chennai Open quarter-finals and win her maiden professional singles title. Ahead of the World Tennis League in Bengaluru, the 17-year-old talks about staying grounded, taking things one step at a time and learning from experienced international players."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-india-260-million-viewers-brisbane-2032-olympics-sreejesh-3063086-2026-12-17",
+      "headline": "HI makes Olympic case with viewership numbers amid Brisbane 2032 uncertainty Hockey India has cited over 260 million cumulative viewers across seven major properties to strengthen the sport's case for Brisbane 2032 inclusion. With hockey's Olympic future uncertain, PR Sreejesh has also expressed disappointment over its exclusion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-ipl-2027-auction-srikkanth-mi-rs-28-crore-buy-3063046-2026-12-17",
+      "headline": "Let's see if Pathirana can bowl 28 balls: Srikkanth slams MI's Rs 28 Crore buy Former India captain Kris Srikkanth has questioned Mumbai Indians' decision to spend Rs 28 crore on Matheesha Pathirana at the IPL 2027 auction, raising concerns over the Sri Lankan pacer's fitness, recent performances and ability to deliver."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-asia-cup-2027-bangladesh-tamim-iqbal-dismisses-mohsin-naqvi-doubts-3063045-2026-12-17",
+      "headline": "Tamim questions Mohsin Naqvi's doubts over India playing Asia Cup in Bangladesh Bangladesh Cricket Board (BCB) president Tamim Iqbal has brushed aside doubts over India's participation in next year's Asia Cup, insisting that Mohsin Naqvi's uncertainty should not be mistaken for a decision by the Indian team to skip the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-asia-cup-2027-bangladesh-tamim-iqbal-dismisses-mohsin-naqvi-doubts-3063045-2026-12-17",
+      "headline": "Tamim questions Mohsin Naqvi's doubts over India playing Asia Cup in Bangladesh Bangladesh Cricket Board (BCB) president Tamim Iqbal has brushed aside doubts over India's participation in next year's Asia Cup, insisting that Mohsin Naqvi's uncertainty should not be mistaken for a decision by the Indian team to skip the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
+      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logic Vaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-odi-comeback-proves-worth-india-win-vs-sri-lanka-bengaluru-3063002-2026-12-17",
+      "headline": "Thrown to the wolves, Siraj makes it out of Bengaluru without a single scratch Mohammed Siraj returned to India's ODI XI under challenging circumstances, with the fast bowler having to operate in batting-friendly conditions. However, he rose to the occasion, claiming three crucial wickets to help India secure a series-levelling victory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-akash-ambani-reaction-mi-matheesha-pathirana-rs-28-crore-bid-3062989-2026-12-17",
+      "headline": "Akash Ambani's reaction after MI Rs 28 crore bid for Pathirana goes viral Akash Ambani's expressions during Mumbai Indians' intense bidding battle for Matheesha Pathirana caught attention, but it was what followed the record-breaking Rs 28 crore deal that made for a heartwarming moment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-gautam-gambhir-handshake-video-viral-india-sri-lanka-odi-3062978-2026-12-17",
+      "headline": "Watch: Virat Kohli, Gautam Gambhir's post-match dressing room moment goes viral Virat Kohli and Gautam Gambhir's most-awaited handshake after India's win over Sri Lanka in the second ODI has gone viral. The video of the India batter and head coach exchanging pleasantries has sparked fresh interest amid recent chatter over their equation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/siddharth-joon-ipl-2027-deal-sanjiv-goenka-welcomes-lsg-record-buy-3062948-2026-12-17",
+      "headline": "Bang, bang, bang! Sanjiv Goenka welcomes Rs 19.75 crore LSG star Siddharth JoonSanjiv Goenka welcomed Lucknow Super Giants' new Rs 19.75 crore signing Siddharth Joon after the IPL 2027 auction. The LSG owner praised the youngster's six-hitting ability and expressed hope for a long association with the 20-year-old."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-exit-pakistan-super-league-move-blocked-cricket-south-africa-3062944-2026-12-17",
+      "headline": "Marco Jansen quits IPL, but Cricket South Africa blocks Pakistan Super League moveMarco Jansen's decision to quit the IPL has not yet resulted in a move to the Pakistan Super League, with Cricket South Africa reportedly refusing to grant the all-rounder an NOC."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/nahid-rana-ipl-2027-rajasthan-royals-rs-15-crore-bid-bangladesh-availability-3062914-2026-12-17",
+      "headline": "Rajasthan Royals' Rs 15 crore gamble: Will Nahid Rana even play IPL 2027?Nahid Rana's Rs 15 crore IPL 2027 deal with Rajasthan Royals comes amid improving cricketing ties between India and Bangladesh, but questions remain over whether the fast bowler will be available for the entire tournament, given his injury concerns and Bangladesh's international commitments during the IPL window."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-dc-co-owner-parth-jindal-backs-bcci-action-marsh-jansen-late-player-withdraw-3062906-2026-12-17",
+      "headline": "IPL bigger than everything else: DC co-owner backs BCCI's action over late pull-outsDelhi Capitals co-owner Parth Jindal believes players must be more responsible with their IPL commitments, backing the BCCI's action against late withdrawals and insisting that the league remains the biggest priority."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/2030-commonwealth-games-gujarat-launches-official-website-ahmedabad-3062901-2026-12-17",
+      "headline": "Gujarat gears up for 2030 Commonwealth Games; official website launchedGujarat has begun stepping up preparations for the 2030 Commonwealth Games, with Deputy Chief Minister Harsh Sanghavi announcing the launch of the event's official website after a meeting with Commonwealth officials."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-ipl-2027-auction-mumbai-indians-rs-28-crore-3062716-2026-12-17",
+      "headline": "How Mumbai Indians tracked Pathirana before making him costliest IPL cricketerMatheesha Pathirana made history when Mumbai Indians signed him for Rs 28 crore, making him the most expensive player in IPL auction history. But what went into MI's record-breaking bid? A closer look at the scouting, fitness checks and tactical planning behind their investment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-report-card-team-ratings-grades-3062881-2026-12-17",
+      "headline": "IPL 2027 auction report card: Who hit the jackpot and who missed the mark?The IPL 2027 auction saw record-breaking bids, big-money gambles and surprising bargains. We rate all 10 franchises on their signings, spending and squad balance to determine who got it right and who has work to do."
     },
     {
       "sentiment": "negative",
@@ -235,141 +412,29 @@
       "headline": "Pathirana's record Rs 28 crore deal, Rana's Rs 15 crore payday and other numbersThe IPL 2027 mini-auction in Goa saw all 10 franchises spend Rs 223.25 crore to sign 68 players, including 43 uncapped cricketers, ahead of the new season. The auction witnessed record-breaking deals, intense bidding wars and major squad overhauls, with several players and franchises creating new benchmarks."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/king-charles-iii-murder-plot-ilyas-akhtar-jailed-20-years-uk-terrorism-3062898-2026-12-17",
-      "headline": "Lone wolf who plotted to behead King Charles, his sons jailed for 20 yearsA UK court sentenced Ilyas Akhtar to 20 years for plotting attacks on the royal family and public sites. The judge said his arrest prevented a potentially deadly terrorist attack after his preparations escalated."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-akhand-bangla-map-victory-day-west-bengal-tripura-hasnat-abdullah-ncp-india-1971-history-itspc-3062441-2026-12-16",
-      "headline": "Akhand Bangla map on Victory Day: Bangladesh leaders try to rewrite history, geographyFifty-five years after India helped liberate Bangladesh, two Bangladeshi politicians marked Victory Day by issuing a controversial map that transgresses India's territory. The provocative Akhand Bangla map shared by the two anti-India leaders comes amid attempts to rewrite the history of 1971, further testing New Delhi's patience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jammu-srinagar-third-vande-bharat-kashmir-winter-tourism-christmas-new-year-ticket-waitlist-regret-itspc-3062561-2026-12-16",
-      "headline": "New Jammu-Srinagar Vande Bharat starts today. Your Kashmir holiday is sortedWith waiting lists touching 300 and ticket bookings hitting 'REGRET' on several dates, Kashmir is getting a third Vande Bharat Express just ahead of the Christmas holiday season. The two existing Vande Bharat services between Srinagar and Jammu Tawi are a hit among tourists and have already ferried over 17 lakh passengers."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-xi-jinping-iran-war-ai-chips-us-china-trade-truce-3062892-2026-12-17",
-      "headline": "Xi doesn't like them having a nuclear weapon: Trump on China leader's Iran stanceUS President Donald Trump said Chinese President Xi Jinping wants the Iran conflict to end and opposes Tehran acquiring nuclear weapons. Trump also discussed AI chips, trade and Nvidia founder Jensen Huang during his three-hour dinner with Xi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-movie-release-and-live-updates-robert-downey-jr-india-release-3062894-2026-12-17",
-      "headline": "Avengers Doomsday Movie Release and Review Live: RDJ's Doom divides criticsAvengers Doomsday Movie Release and Review Live: The countdown is over, the hype is real, and the Marvel universe is in for a shake-up! Doomsday has landed, and India is among the first to witness the madness. From the first reviews to the box office battle, we're tracking every twist, turn and talking point."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/ramthulla-shaik-rs-300-daily-wage-worker-nus-doctoral-researcher-3062491-2026-12-16",
-      "headline": "Andhra man earned Rs 300 a day. Today, he is pursuing a PhD at Singapore's NUSA young man from Andhra Pradesh, who once earned Rs 300 a day as a daily-wage worker, has made his way to Singapore's leading university, where he is now pursuing a doctoral degree. Andhra Pradesh Chief Minister N Chandrababu Naidu congratulated him on his achievement, bringing his journey to wider public attention."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-mla-suv-scheme-vijay-to-distribute-123-vehicles-as-dmk-opts-out-3062750-2026-12-16",
-      "headline": "Vijay to distribute 123 SUVs to MLAs as DMK rejects vehicle schemeChief Minister C Joseph Vijay will hand over SUVs to participating legislators in Chennai. The opposition says the scheme burdens Tamil Nadu's strained treasury."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nahid-rana-ipl-2027-rajasthan-royals-record-rs-15-crore-deal-3062865-2026-12-17",
       "headline": "BCCI opens up on Nahid Rana's IPL deal, urges not to drag Mustafizur Rahman rowBCCI secretary Devajit Saikia said India-Bangladesh relations have improved and urged against linking Nahid Rana's Rs 15 crore IPL 2027 deal with the Mustafizur Rahman controversy."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-eu-fta-duty-free-indian-exports-sensitive-sectors-protected-faq-3062813-2026-12-16",
-      "headline": "FAQs on India-EU FTA: What India gains, what stays protected and why it mattersThe India-EU free trade agreement removes duties on 90.7% of Indian exports from day one. It expands market access while retaining safeguards for sensitive sectors, workers and domestic producers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/disha-patani-talwiinder-dating-rumours-tiger-shroff-friendship-3062695-2026-12-16",
-      "headline": "Disha Patani addresses Talwiinder dating rumours, says Tiger remains a close friendDisha Patani addressed Talwiinder dating rumours and discussed her friendship with Tiger Shroff in the latest episode of Koffee With Karan Season 9. She said distance halted the prospective relationship while her affection for Tiger's family remains unchanged."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/west-bengal/story/asansol-coal-mine-blast-live-updates-west-bengal-death-toll-trapped-workers-rescue-operation-suvendu-adhikari-3061419-2026-12-15",
-      "headline": "Live: Army, tunnel expert join Asansol rescue ops as 44 miners remain trappedBengal Coal Mine Explosion Live Updates: Australian underground rescue expert Professor Arnold Dix has reached the blast-hit Chinakuri 3 coal mine in Asansol to assist rescue operations. After a briefing with the minister and technical team, he said he would assess ground realities before deciding the next course of action. Meanwhile, mine worker Gangadhar Chatterjee alleged serious safety violations, including unauthorised Sunday blasting, excessive explosives, inadequate roof support, methane leakage and ignored gas warnings. West Bengal Chief Minister Suvendu Adhikari said DNA tests would be conducted to identify 18 recovered bodies, with blood samples being collected from relatives. Around 55\u201360 people are feared missing. Three rescuers who fell ill are out of danger. The government will arrange transportation of bodies and announce compensation. Preliminary findings suggest human error and gas accumulation may have caused the explosion. Questions have also emerged over the mining contract awarded to BKB Transport and subsequent operations by Innovative Mining Projects. Follow indiatoday.in for live updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-eu-trade-deal-ursula-von-der-leyen-ramayana-bridge-3062764-2026-12-16",
-      "headline": "A bridge through the ocean: EU chief invokes Ramayana's Ram Setu to hail India tiesInvoking one of India's greatest epics, Ursula von der Leyen draws a striking parallel between the Ramayana and India-Europe ties, as the two sides seal a landmark trade agreement."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/india-eu-free-trade-agreement-giorgia-meloni-backs-strategic-partnership-growth-3062893-2026-12-17",
-      "headline": "Meloni welcomes India-EU FTA, says Italy ready to play leading roleGiorgia Meloni welcomed the signing of the India-European Union Free Trade Agreement. Italy sees the pact as a major opportunity for strategic cooperation and shared growth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/indian-microsoft-employee-says-colleagues-accepting-voluntary-exit-offers-questions-workload-3062438-2026-12-16",
-      "headline": "Indian Microsoft employee says co-workers accepting exit offer, flags rising workloadA Microsoft employee in Hyderabad says her Outlook inbox is filling up with emails from colleagues accepting the company's Voluntary Exit Offer (VEO). She raises concerns about who will take over their responsibilities and how teams will manage after experienced employees leave."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/chinakuri-mine-blast-west-bengal-chief-minister-suvendu-adhikari-open-to-cbi-probe-as-44-remain-trapped-3062887-2026-12-17",
-      "headline": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trappedThe Bengal government offered no objection to a CBI investigation into the Chinakuri mine blast. The decision came as rescuers battled toxic gases and damaged passages to reach trapped workers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-man-rapes-another-man-centre-response-criminal-law-gap-3062535-2026-12-16",
-      "headline": "What if man rapes a man? Supreme Court flags legal gap, seeks Centre replyThe Supreme Court said the BNS does not adequately address how to deal with cases where a man is sexually assaulted by another man. Section 377 of the erstwhile IPC has been omitted from the BNS."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/gaurav-srivastava-india-born-discredited-fbi-informant-positioned-himself-into-us-iran-peace-talks-3062877-2026-12-17",
-      "headline": "How India-born discredited FBI informant positioned himself into US-Iran talksGaurav Srivastava, a former confidential FBI informant and donor to the Trump-run Kennedy Center, has been operating as an informal channel between the United States and Iran since at least September, according to a report by the Financial Times."
-    }
-  ],
-  "sports": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-dc-co-owner-parth-jindal-backs-bcci-action-marsh-jansen-late-player-withdraw-3062906-2026-12-17",
-      "headline": "IPL bigger than everything else: DC co-owner backs BCCI's action over late pull-outs Delhi Capitals co-owner Parth Jindal believes players must be more responsible with their IPL commitments, backing the BCCI's action against late withdrawals and insisting that the league remains the biggest priority."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/2030-commonwealth-games-gujarat-launches-official-website-ahmedabad-3062901-2026-12-17",
-      "headline": "Gujarat gears up for 2030 Commonwealth Games; official website launched Gujarat has begun stepping up preparations for the 2030 Commonwealth Games, with Deputy Chief Minister Harsh Sanghavi announcing the launch of the event's official website after a meeting with Commonwealth officials."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-ipl-2027-auction-mumbai-indians-rs-28-crore-3062716-2026-12-17",
-      "headline": "Rs 28 crore: Why MI's Matheesha Pathirana gamble isn't as outrageous as it seems Matheesha Pathirana became the most expensive player in IPL auction history after Mumbai Indians signed him for Rs 28 crore. We look at the scouting, fitness assessment and tactical thinking behind MI's record-breaking investment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-report-card-team-ratings-grades-3062881-2026-12-17",
-      "headline": "IPL 2027 auction report card: Who hit the jackpot and who missed the mark? The IPL 2027 auction saw record-breaking bids, big-money gambles and surprising bargains. We rate all 10 franchises on their signings, spending and squad balance to determine who got it right and who has work to do."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-records-pathirana-costliest-player-siddharth-joon-uncapped-record-3062876-2026-12-17",
-      "headline": "Pathirana's record Rs 28 crore deal, Rana's Rs 15 crore payday and other numbers The IPL 2027 mini-auction in Goa saw all 10 franchises spend Rs 223.25 crore to sign 68 players, including 43 uncapped cricketers, ahead of the new season. The auction witnessed record-breaking deals, intense bidding wars and major squad overhauls, with several players and franchises creating new benchmarks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/nahid-rana-ipl-2027-rajasthan-royals-record-rs-15-crore-deal-3062865-2026-12-17",
-      "headline": "BCCI opens up on Nahid Rana's IPL deal, urges not to drag Mustafizur Rahman row BCCI secretary Devajit Saikia said India-Bangladesh relations have improved and urged against linking Nahid Rana's Rs 15 crore IPL 2027 deal with the Mustafizur Rahman controversy."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-uncapped-indian-players-sold-list-price-siddharth-joon-3062857-2026-12-16",
-      "headline": "Uncapped, unheralded and rich: IPL auction belongs to India's emerging talent The IPL 2027 auction saw franchises invest Rs 74.35 crore in 41 uncapped Indian players. Siddharth Joon led the list with a record Rs 19.75 crore deal, as emerging domestic talent commanded big money."
+      "headline": "Uncapped, unheralded and rich: IPL auction belongs to India's emerging talentThe IPL 2027 auction saw franchises invest Rs 74.35 crore in 41 uncapped Indian players. Siddharth Joon led the list with a record Rs 19.75 crore deal, as emerging domestic talent commanded big money."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-comeback-ishan-kishan-india-sri-lanka-second-odi-3062852-2026-12-16",
-      "headline": "Mohammed Siraj has worked very hard, we all feel for him: Ishan Kishan Ishan Kishan praised Mohammed Siraj's hard work and said the Indian team was rooting for the pacer after his impressive comeback in the second ODI against Sri Lanka. Siraj claimed three wickets to help India register a 96-run victory in Bengaluru and level the series 1-1."
+      "headline": "Mohammed Siraj has worked very hard, we all feel for him: Ishan KishanIshan Kishan praised Mohammed Siraj's hard work and said the Indian team was rooting for the pacer after his impressive comeback in the second ODI against Sri Lanka. Siraj claimed three wickets to help India register a 96-run victory in Bengaluru and level the series 1-1."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-icc-odi-ranking-16-points-behind-shubman-gill-3062609-2026-12-16",
-      "headline": "Virat Kohli closes in on No.1 ODI ranking after Vizag ODI century Virat Kohli has moved to joint second in the ICC Men's ODI batting rankings after his 56th ODI century against Sri Lanka in Visakhapatnam, closing the gap on No.1 Shubman Gill to just 16 rating points."
+      "headline": "Virat Kohli closes in on No.1 ODI ranking after Vizag ODI centuryVirat Kohli has moved to joint second in the ICC Men's ODI batting rankings after his 56th ODI century against Sri Lanka in Visakhapatnam, closing the gap on No.1 Shubman Gill to just 16 rating points."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-enjoying-life-after-india-captaincy-not-thinking-odi-world-cup-ind-vs-sl-3062823-2026-12-16",
-      "headline": "Rohit Sharma enjoying life post-India captaincy, not thinking about final hurdle Rohit Sharma opened up on life after losing India's captaincy, saying he has been enjoying his cricket and spending more time at home. The veteran batter also revealed why he is not looking too far ahead, hinting at the ODI World Cup in 2027."
+      "headline": "Rohit Sharma enjoying life post-India captaincy, not thinking about final hurdleRohit Sharma opened up on life after losing India's captaincy, saying he has been enjoying his cricket and spending more time at home. The veteran batter also revealed why he is not looking too far ahead, hinting at the ODI World Cup in 2027."
     },
     {
       "sentiment": "positive",
@@ -400,71 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-harmanpreet-kaur-centuries-india-cricket-bengaluru-paarl-ind-vs-sl-3062644-2026-12-16",
       "headline": "Rohit Sharma, Harmanpreet Kaur prove doubters wrong with back-to-back centuriesRohit Sharma and Harmanpreet Kaur silenced their doubters with back-to-back international centuries on Wednesday, December 16. While Rohit smashed 179 against Sri Lanka in Bengaluru, Harmanpreet scored 110 against South Africa in the first ODI at Paarl."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/siddharth-joon-ipl-deal-rs-19-75-crore-lsg-twin-siddhant-3062626-2026-12-16",
-      "headline": "Siddharth Joon bags record Rs 19 crore IPL deal. His twin brother awaits his chanceAs Siddharth Joon became the most expensive uncapped player at the IPL 2027 auction, the celebrations in his family in Delhi were led by his twin brother Siddhant. Their father introduced them to cricket, their coach nurtured their ambitions and now one brother has made it to the IPL. The family is hoping the other will follow."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/nahid-rana-ipl-2027-auction-rajasthan-royals-record-rs-15-crore-deal-3062588-2026-12-16",
-      "headline": "Bangladesh flavour back in the IPL, pacer Nahid Rana bags record Rs 15 crore dealRajasthan Royals signed Nahid Rana for Rs 15 crore after an intense IPL 2027 auction battle. The deal made him the most expensive Bangladeshi cricketer in IPL history."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-kolkata-knight-rider-ipl-2027-auction-captaincy-r-ashwin-3062531-2026-12-16",
-      "headline": "Have KKR bought their captain in Ben Stokes for Rs 14 crore? R Ashwin weighs inKolkata Knight Riders have signed Ben Stokes for Rs 14 crore at the IPL 2027 auction, raising the possibility of the former England captain taking over the franchise's leadership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-2nd-odi-rohit-sharma-stamps-authority-century-chinnaswamy-bengaluru-3062489-2026-12-16",
-      "headline": "2 ODIs, 2 hundreds: Rohit Sharma stamps his authority in Virat Kohli's backyardRohit Sharma continued his sensational run with a second consecutive ODI hundred, reaching the landmark in just 72 balls, followed by his 150 in 107 balls in Bengaluru. With his latest knock, the former India captain strengthened his case for a place in India's 2027 ODI World Cup plans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bailapudi-yeswanth-ipl-2027-auction-srh-15-25-crore-leg-spinner-3062470-2026-12-16",
-      "headline": "Who is Bailapudi Yeshwanth, Andhra SMAT hero who landed big payday with SRH?Bailapudi Yeswanth's unconventional leg-spin earned him a Rs 15.25 crore deal with Sunrisers Hyderabad at the IPL 2027 auction. The Andhra spinner impressed with 12 wickets in the Syed Mushtaq Ali Trophy and a unique bowling style."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/siddharth-joon-ipl-costliest-uncapped-player-lsg-rs-19-75-crore-3062449-2026-12-16",
-      "headline": "Who is Siddharth Joon, the costliest uncapped player in IPL history?Siddharth Joon became the most expensive uncapped player in IPL history after Lucknow Super Giants signed the 20-year-old Delhi wicketkeeper-batter for Rs 19.75 crore, beating Delhi Capitals in a fierce bidding war at the IPL 2027 auction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-devajit-saikia-warning-late-withdrawal-overseas-players-3062437-2026-12-16",
-      "headline": "IPL ban, legal action: BCCI confirms crackdown on players who withdrew lateBCCI secretary Devajit Saikia has warned overseas players who withdraw from the IPL at the last minute that they will be barred from returning. He also dismissed the PSL as a threat to the league's dominance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/prashant-veer-csk-return-ipl-auction-98-per-cent-pay-cut-3062408-2026-12-16",
-      "headline": "Prashant Veer returns to CSK after 98 per cent pay cut: Rs 14.2 crore to Rs 30 lakhPrashant Veer returned to Chennai Super Kings for just Rs 30 lakh at the IPL 2027 auction, taking a 98 per cent pay cut after being bought for Rs 14.20 crore at the previous auction. The Uttar Pradesh all-rounder earned another chance with CSK after impressing in domestic cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-ipl-2027-28-crore-bid-salary-cap-mumbai-indians-3062407-2026-12-16",
-      "headline": "Will Matheesha Pathirana, IPL's costliest player, get Rs 28 crore salary in full?Matheesha Pathirana became the most expensive player in IPL history after Mumbai Indians paid Rs 28 crore for the Sri Lankan pacer. However, an overseas-player salary rule means he will take home Rs 18 crore, with Akash Ambani explaining why the record price should not become a burden."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vikalp-tiwari-ipl-2027-auction-rajasthan-royals-rs-2-6-crore-3062403-2026-12-16",
-      "headline": "Teenagers club at RR: After Sooryavanshi, Rajasthan spend big on 17-year-oldRajasthan Royals have invested Rs 2.6 crore in 17-year-old Vikalp Tiwari, the youngest player at the IPL 2027 auction. Following Vaibhav Sooryavanshi's rise, RR have added another teenage prospect after his impressive domestic performances."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/uday-saharan-lsg-rs-6-4-crore-ipl-2027-mini-auction-3062392-2026-12-16",
-      "headline": "Who is Uday Saharan, former India U19 captain fetches Rs 6.4 crore at IPL auction?Uday Saharan earned a Rs 6.4 crore IPL contract as Lucknow Super Giants beat Punjab Kings and Gujarat Titans in a bidding battle at the 2027 mini-auction. The former India U19 captain's domestic performances have earned him a major payday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-haryana-state-trials-wrestling-defeat-3062335-2026-12-16",
-      "headline": "Vinesh Phogat loses Haryana trials, fails to qualify for Wrestling NationalsVinesh Phogat's comeback bid ended in disappointment after she lost to Kajal in the Haryana trials. The defeat rules her out of contention for the upcoming National Wrestling Championships in Varanasi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-matheesha-pathirana-most-expensive-mumbai-3062320-2026-12-16",
-      "headline": "A message to PSL? IPL makes Sri Lanka's Pathirana costliest player at Rs 28 croreIPL 2027 Auction: Sri Lanka's Matheesha Pathirana became the costliest player in the history of the T20 league. Pathirana broke Cameron Green's record of Rs 26 crore, selling to Mumbai Indians for Rs 28 crore in Goa on Wednesday."
     }
   ],
   "education": [
@@ -559,7 +559,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
