@@ -201,6 +201,11 @@
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-senate-overrides-trump-veto-legislation-on-epstein-files-becomes-law-3063696-2026-12-18",
+      "headline": "US Senate votes 98-1 to override Trump veto, making Epstein files bill lawThe Senate voted 98-1 to overturn Trump's veto, while the House of Representatives with a 415-5 vote. Both results comfortably crossed the two-thirds majority required under the US Constitution, reflecting rare bipartisan unity among Republicans and Democrats on the issue."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/story/rajasthan-panchayat-election-results-congress-surge-bjp-phase-two-defeat-3063274-2026-12-17",
       "headline": "Rajasthan Panchayat Polls: Congress sweeps 3 districts as BJP suffers rural routThe results have provided a major boost to the Congress, which has strengthened its position in rural Rajasthan after the party's comparatively weaker performance in the urban local body elections."
     },
@@ -208,11 +213,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-gangster-tihar-jail-life-salman-khan-money-gucci-jacket-3063322-2026-12-17",
       "headline": "Gave lakhs to jail officials, lavish life: Ex-inmate's bombshell on Lawrence BishnoiWhat kind of life does Lawrence Bishnoi, one of India's most notorious gangsters, lead behind bars? What is his daily routine? Why does he want to kill Salman Khan? A former inmate who was lodged with Bishnoi in Tihar Jail has revealed several details in an exclusive interview with India Today."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/asansol-chinakuri-mine-explosion-arnold-dix-second-blast-warning-3063448-2026-12-17",
-      "headline": "Another blast could be catastrophic: Tunnel expert as Asansol mine op continues  Live UpdatesArnold Dix warned of another explosion as teams continued the Chinakuri mine rescue. Damaged ventilation, toxic gases and possible underground fire have made caution essential."
     },
     {
       "sentiment": "positive",
@@ -231,8 +231,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/adani-group-in-talks-with-indigo-founder-for-its-planned-entry-into-airline-industry-reports-reuters-3063532-2026-12-17",
-      "headline": "Adani Group in talks with IndiGo founder for airline foray: ReportThe Adani Group is considering launching an airline and has opened discussions with IndiGo co-founder Rakesh Gangwal. The talks are still at an early stage, says report."
+      "url": "https://www.indiatoday.in/india/story/lalu-prasad-yadav-patna-vip-bungalow-z-plus-security-upgrade-3063626-2026-12-17",
+      "headline": "Bihar govt may allot new VIP bungalow to Lalu Yadav days after Z+ security upgradeAmid the fallout of the RJD cross-voting controversy, the Bihar government may allot a new VIP bungalow to party chief Lalu Prasad Yadav, days after upgrading his and Rabri Devi's security cover to Z+. The developments come as the RJD faces internal dissent and strained ties with the Congress."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-sci-building-fire-one-killed-six-injured-electoral-records-safe-ptag-3063283-2026-12-17",
+      "headline": "Mamata vs Suvendu Adhikari over Kolkata fire, row erupts over safety of SIR documentsFormer West Bengal Chief Minister Mamata Banerjee alleged SIR-related documents were burnt in a massive Kolkata fire, triggering a political face-off with Chief Minister Suvendu Adhikari, who maintained that all Election Commission records were safe and digitally secured."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-review-gautam-ghattamaneni-calls-marvel-film-mid-movie-3063579-2026-12-17",
+      "headline": "I woke up at 6 am for this? Mahesh Babu's son reviews Avengers: DoomsdayMahesh Babu's son Gautam Ghattamaneni rated Avengers: Doomsday two-and-a-half stars and called it a mid movie. His criticism of its predictable storytelling contrasts with Joe Russo's defence of the film's creative risks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/benjamin-netanyahu-condemns-anti-arab-violence-urges-tel-aviv-protest-3063609-2026-12-17",
+      "headline": "In a first, Netanyahu condemns anti-Arab violence, calls for new anti-Eisenkot stirFormer Israeli PM Benjamin Netanyahu condemned violence by right-wing protesters for the first time since demonstrations against Gadi Eisenkot's government began. However, he stopped short of specifically addressing attacks on Israeli-Arab citizens, arguing instead that the violence was damaging the opposition movement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-fires-tammy-bruce-as-deputy-un-envoy-amid-reports-of-internal-clashes-3063698-2026-12-18",
+      "headline": "Trump fires deputy UN envoy Tammy Bruce amid reports of internal clashesDonald Trump dismissed Tammy Bruce as deputy US ambassador to the United Nations. Her removal follows reports of internal clashes and leadership changes within the mission."
     },
     {
       "sentiment": "positive",
@@ -241,18 +261,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-review-gautam-ghattamaneni-calls-marvel-film-mid-movie-3063579-2026-12-17",
-      "headline": "I woke up at 6 am for this? Mahesh Babu's son reviews Avengers: DoomsdayMahesh Babu's son Gautam Ghattamaneni rated Avengers: Doomsday two-and-a-half stars and called it a mid movie. His criticism of its predictable storytelling contrasts with Joe Russo's defence of the film's creative risks."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-slams-bjp-dalit-leader-rajendra-pal-gautam-jinnah-remark-lk-advani-praise-spared-3063279-2026-12-17",
-      "headline": "Rahul Gandhi cites Advani, accuses BJP of double standards on Jinnah remark rowCongress MP Rahul Gandhi accused the BJP of targeting Dalit leader Rajendra Pal Gautam over his Jinnah remark despite his apology, while citing BJP veteran LK Advani's praise of Pakistan's founder to counter the party's repeated attacks."
+      "url": "https://www.indiatoday.in/elections/assembly/story/varanasi-sir-enumeration-forms-used-to-make-disposable-paper-plates-kachori-jalebi-voter-data-security-concerns-3063603-2026-12-17",
+      "headline": "SIR forms turned into disposable plates in UP, used to serve kachoris and jalebisSIR enumeration forms containing voters' personal details were found being used to make disposable plates and leaf bowls in UP's Varanasi, with kachori and jalebi served on them."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
-      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logicVaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/gwalior-army-training-drone-network-loss-emergency-rooftop-landing-3063552-2026-12-17",
+      "headline": "Army's training drone loses network, makes emergency landing on Gwalior home rooftopThe incident took place in the Hurawali area, which falls under the jurisdiction of the Sirol police station. Residents were taken by surprise when they spotted the unusual aircraft descending from the sky and settling on the rooftop."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/adani-group-in-talks-with-indigo-founder-for-its-planned-entry-into-airline-industry-reports-reuters-3063532-2026-12-17",
+      "headline": "Adani Group in talks with IndiGo founder for airline foray: ReportThe Adani Group is considering launching an airline and has opened discussions with IndiGo co-founder Rakesh Gangwal. The talks are still at an early stage, says report."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/after-iit-bombay-amazon-and-microsoft-this-tech-professional-returned-to-teaching-3063515-2026-12-17",
+      "headline": "He studied at IIT Bombay, worked at Amazon and Microsoft, but chose to teach insteadHe studied computer science at IIT Bombay, earned his PhD there and worked at Amazon and Microsoft. After nearly a decade in the technology industry, Pratik Jawanpuria returned to his alma mater as an Associate Professor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mahesh-bhupathi-reveals-how-romance-with-lara-began-admits-he-cheated-on-1st-wife-3063399-2026-12-17",
+      "headline": "Mahesh Bhupathi reveals how romance with Lara began, admits he cheated on 1st wifeMahesh Bhupathi opens up about dating Lara Dutta while his first divorce was underway, and admits to infidelity in his marriage to Shvetha Jaishankar. He also recalls the complicated beginnings of his relationship with Lara."
     },
     {
       "sentiment": "positive",
@@ -261,8 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vikalp-tiwari-rajasthan-royals-rs-2-6-crore-teenage-signing-ipl-2027-3063537-2026-12-17",
-      "headline": "Meet Vikalp Tiwari, Rajasthan's next teenage bet after Sooryavanshi's successAt 17, Vikalp Tiwari is set to join 15-year-old Vaibhav Sooryavanshi at Rajasthan Royals after earning a Rs 2.6 crore IPL deal. Behind his rise is a father whose tears of joy came with a reminder: this is not enough yet."
+      "url": "https://www.indiatoday.in/india/story/winter-session-2026-six-bills-gst-anti-doping-public-sector-bank-reforms-ptag-3063562-2026-12-17",
+      "headline": "GST, banking reforms among 6 Bills set to be introduced in Winter SessionThe government will table six reform Bills during Parliament's Winter Session. The agenda signals tighter sports regulation, tax changes and modernised public bank governance."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-slams-bjp-dalit-leader-rajendra-pal-gautam-jinnah-remark-lk-advani-praise-spared-3063279-2026-12-17",
+      "headline": "Rahul Gandhi cites Advani, accuses BJP of double standards on Jinnah remark rowCongress MP Rahul Gandhi accused the BJP of targeting Dalit leader Rajendra Pal Gautam over his Jinnah remark despite his apology, while citing BJP veteran LK Advani's praise of Pakistan's founder to counter the party's repeated attacks."
     },
     {
       "sentiment": "positive",
@@ -271,56 +306,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/dj-snake-indian-citizenship-joke-pm-modi-magenta-riddim-india-eu-post-3063480-2026-12-17",
-      "headline": "Waiting for Indian citizenship: DJ Snake jokes as PM uses his song in Brussels postPrime Minister Narendra Modi used DJ Snake's Magenta Riddim in a post with European leaders. The record producer's citizenship joke drew amusing reactions as the post highlighted stronger India-EU ties."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
+      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logicVaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/indians-abroad/story/california-los-altos-indian-origin-father-kills-wife-daughter-murder-suicide-pre-foreclosure-3062903-2026-12-17",
-      "headline": "Indian-origin investor shoots wife, daughter, then kills self at California homeA California man of Indian origin shot dead his wife and teenage daughter before dying by suicide at their multimillion-dollar home, with the family's financial troubles emerging as a key detail in the investigation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mahesh-bhupathi-reveals-how-romance-with-lara-began-admits-he-cheated-on-1st-wife-3063399-2026-12-17",
-      "headline": "Mahesh Bhupathi reveals how romance with Lara began, admits he cheated on 1st wifeMahesh Bhupathi opens up about dating Lara Dutta while his first divorce was underway, and admits to infidelity in his marriage to Shvetha Jaishankar. He also recalls the complicated beginnings of his relationship with Lara."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-mla-suv-scheme-vijay-to-distribute-123-vehicles-as-dmk-opts-out-3062750-2026-12-16",
-      "headline": "Red-hot exteriors, plush interiors: First glimpse of Tamil Nadu MLAs' new SUVsVijay distributed 123 Mahindra Scorpio diesel SUVs, procured at a cost of Rs 15.86 crore, to MLAs under his government's vehicle scheme, which was rejected by the DMK and Left parties."
+      "url": "https://www.indiatoday.in/india/story/ganga-water-treaty-non-renewal-who-is-responsible-india-bangladesh-hasina-tarique-rahman-itspc-3062708-2026-12-17",
+      "headline": "Who's responsible for the non-renewal of Ganga Water Treaty?Sheikh Hasina invested her entire political capital and inked the Ganga Water Treaty with India within six months of becoming the PM in 1996. Why couldn't Tarique Rahman-led Bangladesh renegotiate the treaty with India, a country that is on an agreement-signing spree?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/jobs/story/ibm-fires-230-employees-in-10-minute-meeting-work-reportedly-moving-to-india-tchc-3063072-2026-12-17",
       "headline": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to IndiaIBM has laid off 230 employees after a brief 10-minute online meeting. The company is reportedly shifting their work to India, although it has not officially confirmed the move."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cosmo-ai-phone-pararth-shah-socratic-agentic-smartphone-3063395-2026-12-17",
-      "headline": "Beyond the iPhone: IIT-ian with Rank 4 wants to build smartphone personalised for youPararth Shah, an IITian with Rank 4, is building Cosmo, an AI-first phone designed to act across applications. The project seeks to shift smartphones from command-based devices to proactive personal assistants."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-father-catches-13-month-old-son-second-floor-fall-cctv-3062880-2026-12-17",
-      "headline": "Father catches toddler after fall from 2nd floor, video captures nail-biting momentA father in Nepal's Rautahat district saved his 13-month-old son by catching him mid-air after he fell from the second floor. The incident, captured on CCTV, went viral, with the child escaping without injuries."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/3-year-old-up-girl-cries-runs-back-to-aunt-as-hc-orders-handover-to-biological-mother-3063134-2026-12-17",
-      "headline": "3-year-old UP girl cries, runs back to aunt as HC orders handover to biological motherManvi had been living with her maternal uncle, Sanjay Sharma, and his wife since she was just 20 days old. The couple, who did not have children, had taken her in and raised her as their own. Over the years, she developed a deep bond with her aunt and began calling her 'mother'."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-europe-trade-deal-fta-turkey-biggest-loser-pakistan-bangladesh-impact-3063068-2026-12-17",
-      "headline": "Not Pak or Bangladesh, but this country is biggest loser after India-EU FTAIndia and the EU are celebrating a landmark trade agreement. But in Turkey, the FTA is being viewed with alarm as it risks stripping its manufacturers of a decades-old advantage. Additionally, the EU's 'Made in Europe' initiative has come as a double whammy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/microsoft-365-hit-by-another-outage-users-face-login-issues-investigation-underway-3063241-2026-12-17",
-      "headline": "Microsoft 365 hit by another outage, users face login issues, investigation onMicrosoft 365 users are facing sign-in issues and HTTP 503 errors across multiple applications. Reports have emerged from several Indian cities as Microsoft investigates the outage."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/royal-challengers-bengaluru-aryaman-birla-chairman-3063667-2026-12-17",
+      "headline": "Aryaman Birla named new chairman of Royal Challengers Bengaluru IPL and WPL teams Aryaman Birla has been named RCB chairman, with Satyan Gajwani appointed vice-chairman as the new ownership group takes charge, promising to preserve the franchise's identity and legacy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/bcci-ipl-contract-breaches-franchises-devajit-saikia-interview-3063661-2026-12-17",
+      "headline": "BCCI can't act legally on IPL contract breaches, franchises must step in: Devajit Saikia Speaking to India Today, BCCI secretary Devajit Saikia clarified that the board cannot take legal action against players who violate their IPL contracts, as the agreements are directly between players and franchises. He said the onus is on the affected franchises to pursue legal action against players who fail to honour their commitments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/anrich-nortje-six-wicket-haul-south-africa-fightback-england-day-1-johannesburg-3063639-2026-12-17",
+      "headline": "Anrich Nortje breathes fire as South Africa fight back on Day 1 of Jo'burg Test SA vs ENG, 1st Test: Anrich Nortje claimed a sensational six-wicket haul to script South Africa's fightback after England dominated the opening two sessions of the Johannesburg Test. England slipped from 244 for 2 to 342 for 9 at Stumps, with Nortje's fiery spell turning the contest on its head."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/psl-overseas-player-funding-alex-hartley-kate-cross-question-pcb-priorities-3063593-2026-12-17",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/josh-inglis-unprofessional-pbks-late-availability-update-ness-wadia-ipl-2027-3063316-2026-12-17",
-      "headline": "Josh Inglis was unprofessional, PBKS respect him even if he doesn't: Ness Wadia Ness Wadia has revisited Punjab Kings' Josh Inglis episode from last year, calling the Australian's conduct unprofessional. The PBKS co-owner also addressed Marco Jansen's exit and dismissed concerns about competition from other leagues."
+      "headline": "Josh Inglis was unprofessional, PBKS respect him even if he doesn't: Ness WadiaNess Wadia has revisited Punjab Kings' Josh Inglis episode from last year, calling the Australian's conduct unprofessional. The PBKS co-owner also addressed Marco Jansen's exit and dismissed concerns about competition from other leagues."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ira-aery-australia-u19-womens-t20-world-cup-2027-squad-aya-stafford-3063317-2026-12-17",
-      "headline": "India origin pacer named in Australia squad for U19 Women's T20 World Cup India-origin fast bowler Ira Aery has been named in Australia's 15-member squad for the 2027 ICC Under-19 Women's T20 World Cup. Australia will be led by Emily Powell as they look to reach their first-ever final after making the semi-finals in the previous two editions."
+      "headline": "India origin pacer named in Australia squad for U19 Women's T20 World CupIndia-origin fast bowler Ira Aery has been named in Australia's 15-member squad for the 2027 ICC Under-19 Women's T20 World Cup. Australia will be led by Emily Powell as they look to reach their first-ever final after making the semi-finals in the previous two editions."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-new-zealand-2nd-test-day-1-starc-fightback-adelaide-3063292-2026-12-17",
-      "headline": "Mitchell Starc blitz brings Australia back after New Zealand cruise early Mitchell Starc led Australia's fightback with three crucial wickets as New Zealand reached 240/4 on Day 1 of the second Test at Adelaide Oval. Tom Latham and Devon Conway shared a century stand before Australia struck back late."
+      "headline": "Mitchell Starc blitz brings Australia back after New Zealand cruise earlyMitchell Starc led Australia's fightback with three crucial wickets as New Zealand reached 240/4 on Day 1 of the second Test at Adelaide Oval. Tom Latham and Devon Conway shared a century stand before Australia struck back late."
     },
     {
       "sentiment": "positive",
@@ -455,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-dc-co-owner-parth-jindal-backs-bcci-action-marsh-jansen-late-player-withdraw-3062906-2026-12-17",
       "headline": "IPL bigger than everything else: DC co-owner backs BCCI's action over late pull-outsDelhi Capitals co-owner Parth Jindal believes players must be more responsible with their IPL commitments, backing the BCCI's action against late withdrawals and insisting that the league remains the biggest priority."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/2030-commonwealth-games-gujarat-launches-official-website-ahmedabad-3062901-2026-12-17",
-      "headline": "Gujarat gears up for 2030 Commonwealth Games; official website launchedGujarat has begun stepping up preparations for the 2030 Commonwealth Games, with Deputy Chief Minister Harsh Sanghavi announcing the launch of the event's official website after a meeting with Commonwealth officials."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-ipl-2027-auction-mumbai-indians-rs-28-crore-3062716-2026-12-17",
-      "headline": "How Mumbai Indians tracked Pathirana before making him costliest IPL cricketerMatheesha Pathirana made history when Mumbai Indians signed him for Rs 28 crore, making him the most expensive player in IPL auction history. But what went into MI's record-breaking bid? A closer look at the scouting, fitness checks and tactical planning behind their investment."
     }
   ],
   "education": [
