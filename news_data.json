@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/unaccustomed-earth-review-freida-pinto-siddharth-show-is-pretty-but-lacks-passion-3063705-2026-12-18",
+      "headline": "Unaccustomed Earth review: Freida Pinto, Siddharth's show is pretty but lacks passionRelease Date:Thu Dec 17, 2026 Actors Freida Pinto and Siddharth reunite as former lovers in Netflix's Unaccustomed Earth. The handsome adaptation struggles to turn buried emotions into convincing passion."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-review-gautam-ghattamaneni-calls-marvel-film-mid-movie-3063579-2026-12-17",
       "headline": "I woke up at 6 am for this? Mahesh Babu's son reviews Avengers: Doomsday Mahesh Babu's son Gautam Ghattamaneni rated Avengers: Doomsday two-and-a-half stars and called it a mid movie. His criticism of its predictable storytelling contrasts with Joe Russo's defence of the film's creative risks."
     },
@@ -191,18 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/samuk-first-look-akshay-kumar-alien-creature-without-ai-vfx-3063135-2026-12-17",
       "headline": "Akshay Kumar faces an otherworldly enemy in Samuk's eerie first look. Watch here The Samuk first look introduces Akshay Kumar's human mission against a towering alien threat. Its practical creature, created without AI or VFX, gives the sci-fi thriller its distinctive peg."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-turns-english-teacher-youtube-lessons-children-class-2-3063146-2026-12-17",
-      "headline": "Salman Khan turns English teacher with YouTube lessons up to Class 2 Salman Khan has launched basic English lessons for young children on his YouTube channel. The initiative also seeks to improve caregivers' language skills and employment prospects."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/varanasi-sir-enumeration-forms-used-to-make-disposable-paper-plates-kachori-jalebi-voter-data-security-concerns-3063603-2026-12-17",
+      "headline": "SIR forms turned into disposable plates in UP, used to serve kachoris and jalebisSIR enumeration forms containing voters' personal details were found being used to make disposable plates and leaf bowls in UP's Varanasi, with kachori and jalebi served on them."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-senate-overrides-trump-veto-legislation-on-epstein-files-becomes-law-3063696-2026-12-18",
-      "headline": "US Senate votes 98-1 to override Trump veto, making Epstein files bill lawThe Senate voted 98-1 to overturn Trump's veto, while the House of Representatives with a 415-5 vote. Both results comfortably crossed the two-thirds majority required under the US Constitution, reflecting rare bipartisan unity among Republicans and Democrats on the issue."
+      "headline": "Epstein files bill becomes law after 98-1 Senate vote, Trump says nothing to hideThe Senate voted 98-1 to overturn Trump's veto, while the House of Representatives with a 415-5 vote. Both results comfortably crossed the two-thirds majority required under the US Constitution, reflecting rare bipartisan unity among Republicans and Democrats on the issue."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/congress-sp-alliance-2027-up-assembly-elections-seat-sharing-talks-ptag-3063674-2026-12-17",
+      "headline": "Congress confirms SP alliance for 2027 UP polls, seat-sharing talks onCongress confirmed that its alliance with the Samajwadi Party will continue for the 2027 Uttar Pradesh Assembly elections. Unresolved seat-sharing negotiations will determine the pact's shape and timing."
     },
     {
       "sentiment": "positive",
@@ -211,23 +221,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-gangster-tihar-jail-life-salman-khan-money-gucci-jacket-3063322-2026-12-17",
-      "headline": "Gave lakhs to jail officials, lavish life: Ex-inmate's bombshell on Lawrence BishnoiWhat kind of life does Lawrence Bishnoi, one of India's most notorious gangsters, lead behind bars? What is his daily routine? Why does he want to kill Salman Khan? A former inmate who was lodged with Bishnoi in Tihar Jail has revealed several details in an exclusive interview with India Today."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-news-tarique-rahman-visit-to-india-ganga-water-treaty-1996-expiry-sheikh-hasina-itspc-3063390-2026-12-17",
-      "headline": "Bangladesh PM Tarique Rahman could visit India, says Dhaka amid strained tiesA possible India visit by Bangladesh Prime Minister Tarique Rahman is back on the cards, with Dhaka confirming that discussions with New Delhi are under way. Ties have been strained over Tarique's long-delayed visit and the expiry of the Ganga Water Treaty."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-news-jhelum-punjab-raja-porus-monument-battle-hydaspes-alexander-pre-islamic-history-itspc-3063067-2026-12-17",
-      "headline": "Pakistan finds a hero in Porus, the Hindu king who fought Alexander 2,300 years agoMore than 2,300 years after Porus fought Alexander the Great on the banks of the Jhelum, Pakistan is preparing to honour the ancient Indian Hindu king with a monument. The move comes amid Islamabad's wider push to reclaim its pre-Islamic past, which it had long neglected."
+      "url": "https://www.indiatoday.in/history-of-it/story/india-pakistan-war-1971-soviet-union-veto-un-security-council-bhutto-walkout-bangladesh-liberation-itspc-3063542-2026-12-18",
+      "headline": "Tears flowing, Pak's Bhutto rushed out of UN after Soviet veto, India's offensiveAs Indian troops marched towards Dhaka in December 1971, a parallel battle played out at the UN between Cold War rivals. Three Soviet vetoes bought India precious time, foiled the strategy of the US and Pakistan's Zulfikar Ali Bhutto, and helped pave the way for Bangladesh's liberation."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/kirti-azad-mahua-moitra-feud-delimitation-vote-cash-for-query-3063527-2026-12-17",
       "headline": "Mortgaged Parliament for lipstick: Kirti Azad turns 'gaddar' jibe on MahuaTrinamool MP Kirti Azad has hit back at Mahua Moitra's 'gaddar' jibe, accusing her of trading national security for \"lipstick and powder\" in the cash-for-query case. The feud has escalated, with Azad initiating defamation proceedings after Moitra sought his disqualification over his vote on the delimitation Bills."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-troop-relocation-iran-gulf-civilians-amnesty-report-3063702-2026-12-18",
+      "headline": "US troops in Gulf hotels, homes? Iran cites Amnesty report on civilian risksIran accused the United States of relocating military personnel into civilian buildings across Gulf countries. The allegation has raised questions over civilian safety, legal obligations and regional complicity."
     },
     {
       "sentiment": "positive",
@@ -236,68 +241,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-sci-building-fire-one-killed-six-injured-electoral-records-safe-ptag-3063283-2026-12-17",
-      "headline": "Mamata vs Suvendu Adhikari over Kolkata fire, row erupts over safety of SIR documentsFormer West Bengal Chief Minister Mamata Banerjee alleged SIR-related documents were burnt in a massive Kolkata fire, triggering a political face-off with Chief Minister Suvendu Adhikari, who maintained that all Election Commission records were safe and digitally secured."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-india-box-office-day-1-marvel-delivers-a-historic-opening-3063707-2026-12-18",
+      "headline": "Avengers Doomsday India box office Day 1: Marvel delivers a historic openingAvengers: Doomsday opened at Rs 131.50 crore nett in India on December 17. The record start came despite its theatrical clash with Dune: Part Three."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-review-gautam-ghattamaneni-calls-marvel-film-mid-movie-3063579-2026-12-17",
-      "headline": "I woke up at 6 am for this? Mahesh Babu's son reviews Avengers: DoomsdayMahesh Babu's son Gautam Ghattamaneni rated Avengers: Doomsday two-and-a-half stars and called it a mid movie. His criticism of its predictable storytelling contrasts with Joe Russo's defence of the film's creative risks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/benjamin-netanyahu-condemns-anti-arab-violence-urges-tel-aviv-protest-3063609-2026-12-17",
-      "headline": "In a first, Netanyahu condemns anti-Arab violence, calls for new anti-Eisenkot stirFormer Israeli PM Benjamin Netanyahu condemned violence by right-wing protesters for the first time since demonstrations against Gadi Eisenkot's government began. However, he stopped short of specifically addressing attacks on Israeli-Arab citizens, arguing instead that the violence was damaging the opposition movement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-fires-tammy-bruce-as-deputy-un-envoy-amid-reports-of-internal-clashes-3063698-2026-12-18",
-      "headline": "Trump fires deputy UN envoy Tammy Bruce amid reports of internal clashesDonald Trump dismissed Tammy Bruce as deputy US ambassador to the United Nations. Her removal follows reports of internal clashes and leadership changes within the mission."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-legal-action-marco-jansen-ipl-2027-withdrawal-3063596-2026-12-17",
-      "headline": "Punjab to take legal action against 'good boy' Marco Jansen over IPL withdrawalPunjab Kings co-owner Ness Wadia has confirmed plans to take legal action against Marco Jansen after his late IPL withdrawal, backing the BCCI's proposed lifetime ban on players who walk out after committing to franchises."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/varanasi-sir-enumeration-forms-used-to-make-disposable-paper-plates-kachori-jalebi-voter-data-security-concerns-3063603-2026-12-17",
-      "headline": "SIR forms turned into disposable plates in UP, used to serve kachoris and jalebisSIR enumeration forms containing voters' personal details were found being used to make disposable plates and leaf bowls in UP's Varanasi, with kachori and jalebi served on them."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/gwalior-army-training-drone-network-loss-emergency-rooftop-landing-3063552-2026-12-17",
-      "headline": "Army's training drone loses network, makes emergency landing on Gwalior home rooftopThe incident took place in the Hurawali area, which falls under the jurisdiction of the Sirol police station. Residents were taken by surprise when they spotted the unusual aircraft descending from the sky and settling on the rooftop."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/adani-group-in-talks-with-indigo-founder-for-its-planned-entry-into-airline-industry-reports-reuters-3063532-2026-12-17",
-      "headline": "Adani Group in talks with IndiGo founder for airline foray: ReportThe Adani Group is considering launching an airline and has opened discussions with IndiGo co-founder Rakesh Gangwal. The talks are still at an early stage, says report."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/after-iit-bombay-amazon-and-microsoft-this-tech-professional-returned-to-teaching-3063515-2026-12-17",
-      "headline": "He studied at IIT Bombay, worked at Amazon and Microsoft, but chose to teach insteadHe studied computer science at IIT Bombay, earned his PhD there and worked at Amazon and Microsoft. After nearly a decade in the technology industry, Pratik Jawanpuria returned to his alma mater as an Associate Professor."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mahesh-bhupathi-reveals-how-romance-with-lara-began-admits-he-cheated-on-1st-wife-3063399-2026-12-17",
-      "headline": "Mahesh Bhupathi reveals how romance with Lara began, admits he cheated on 1st wifeMahesh Bhupathi opens up about dating Lara Dutta while his first divorce was underway, and admits to infidelity in his marriage to Shvetha Jaishankar. He also recalls the complicated beginnings of his relationship with Lara."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/uttar-pradesh-sanjay-nishad-party-protest-sc-reservation-bjp-yogi-adityanath-caste-2027-assembly-election-itspc-3063091-2026-12-17",
-      "headline": "Why BJP's boatman ally rowed against NDA's tide in UPDays after breaking down in the UP Assembly, BJP ally and Cabinet minister Sanjay Nishad led a street protest in Lucknow, only to call it off after talks with BJP leaders. What was behind the high drama? Was it only about securing a bigger share of seats in the 2027 UP polls, or was there a decades-old caste battle at play?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/winter-session-2026-six-bills-gst-anti-doping-public-sector-bank-reforms-ptag-3063562-2026-12-17",
-      "headline": "GST, banking reforms among 6 Bills set to be introduced in Winter SessionThe government will table six reform Bills during Parliament's Winter Session. The agenda signals tighter sports regulation, tax changes and modernised public bank governance."
+      "url": "https://www.indiatoday.in/world/story/pakistan-news-jhelum-punjab-raja-porus-monument-battle-hydaspes-alexander-pre-islamic-history-itspc-3063067-2026-12-17",
+      "headline": "Pakistan finds a hero in Porus, the Hindu king who fought Alexander 2,300 years agoMore than 2,300 years after Porus fought Alexander the Great on the banks of the Jhelum, Pakistan is preparing to honour the ancient Indian Hindu king with a monument. The move comes amid Islamabad's wider push to reclaim its pre-Islamic past, which it had long neglected."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-slams-bjp-dalit-leader-rajendra-pal-gautam-jinnah-remark-lk-advani-praise-spared-3063279-2026-12-17",
-      "headline": "Rahul Gandhi cites Advani, accuses BJP of double standards on Jinnah remark rowCongress MP Rahul Gandhi accused the BJP of targeting Dalit leader Rajendra Pal Gautam over his Jinnah remark despite his apology, while citing BJP veteran LK Advani's praise of Pakistan's founder to counter the party's repeated attacks."
+      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-hospital-scam-probe-medical-superintendent-balaji-phalke-death-ptag-3063624-2026-12-18",
+      "headline": "Mumbai hospital chief found dead, note alleges multi-crore tender scamDr Balaji Phalke was found dead in a Nagpur guesthouse with a note alleging hospital corruption. The Maharashtra government has ordered a task force inquiry into his death and disputed contracts."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/north-india-weather-dense-fog-delhi-december-18-western-disturbance-forecast-3063253-2026-12-18",
+      "headline": "Fog, chilly mornings to persist today as new western disturbance arrivesA new western disturbance is approaching the northwest Himalayas, with rainfall and snowfall expected in parts of the region over the coming days. Here's the weather forecast for Friday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/unaccustomed-earth-review-freida-pinto-siddharth-show-is-pretty-but-lacks-passion-3063705-2026-12-18",
+      "headline": "Unaccustomed Earth review: Freida Pinto, Siddharth's show is pretty but lacks passionRelease Date:Thu Dec 17, 2026Actors Freida Pinto and Siddharth reunite as former lovers in Netflix's Unaccustomed Earth. The handsome adaptation struggles to turn buried emotions into convincing passion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/netflix-fifa-world-cup-us-rights-2030-2034-3063704-2026-12-18",
+      "headline": "Netflix takes FIFA World Cup rights for 2030, 2034, puts US fans behind paywallNetflix has secured English and Spanish rights in the United States for the 2030 and 2034 World Cups. The agreement moves every match behind a subscription paywall while allowing free partnered watch parties."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-news-tarique-rahman-visit-to-india-ganga-water-treaty-1996-expiry-sheikh-hasina-itspc-3063390-2026-12-17",
+      "headline": "Bangladesh PM Tarique Rahman could visit India, says Dhaka amid strained tiesA possible India visit by Bangladesh Prime Minister Tarique Rahman is back on the cards, with Dhaka confirming that discussions with New Delhi are under way. Ties have been strained over Tarique's long-delayed visit and the expiry of the Ganga Water Treaty."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-sci-building-fire-one-killed-six-injured-electoral-records-safe-ptag-3063283-2026-12-17",
+      "headline": "Mamata vs Suvendu Adhikari over Kolkata fire, row erupts over safety of SIR documentsFormer West Bengal Chief Minister Mamata Banerjee alleged SIR-related documents were burnt in a massive Kolkata fire, triggering a political face-off with Chief Minister Suvendu Adhikari, who maintained that all Election Commission records were safe and digitally secured."
     },
     {
       "sentiment": "positive",
@@ -306,21 +286,46 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
-      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logicVaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ganga-water-treaty-non-renewal-who-is-responsible-india-bangladesh-hasina-tarique-rahman-itspc-3062708-2026-12-17",
-      "headline": "Who's responsible for the non-renewal of Ganga Water Treaty?Sheikh Hasina invested her entire political capital and inked the Ganga Water Treaty with India within six months of becoming the PM in 1996. Why couldn't Tarique Rahman-led Bangladesh renegotiate the treaty with India, a country that is on an agreement-signing spree?"
+      "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-gangster-tihar-jail-life-salman-khan-money-gucci-jacket-3063322-2026-12-17",
+      "headline": "Gave lakhs to jail officials, lavish life: Ex-inmate's bombshell on Lawrence BishnoiWhat kind of life does Lawrence Bishnoi, one of India's most notorious gangsters, lead behind bars? What is his daily routine? Why does he want to kill Salman Khan? A former inmate who was lodged with Bishnoi in Tihar Jail has revealed several details in an exclusive interview with India Today."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/jobs/story/ibm-fires-230-employees-in-10-minute-meeting-work-reportedly-moving-to-india-tchc-3063072-2026-12-17",
       "headline": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to IndiaIBM has laid off 230 employees after a brief 10-minute online meeting. The company is reportedly shifting their work to India, although it has not officially confirmed the move."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/west-bengal/story/asansol-coal-mine-blast-live-updates-west-bengal-explosion-death-toll-rescue-operation-suvendu-adhikari-3062912-2026-12-17",
+      "headline": "Live: 3 more bodies found from blast-hit Asansol mine, toll rises to 36Bengal Coal Mine Blast Live Updates: The death toll in the December 13 explosion at Chinakuri No. 3 underground coal mine in West Bengal's Asansol has risen to 36, as intensive rescue operations continue. However, none of the bodies have been identified, prompting authorities to conduct DNA tests with the help of the Central Forensic Science Laboratory (CFSL). Reports are expected within four days, and the bodies could be handed over to families from Sunday, Chief Minister Suvendu Adhikari said. Union Coal Minister G Kishan Reddy said 20-25 per cent of the rescue operation was still pending, with hazardous gases making the final stretch difficult to access. The state government has announced Rs 99 lakh compensation and a job for one member of each deceased worker's family. Follow indiatoday.in for all live updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mahesh-bhupathi-reveals-how-romance-with-lara-began-admits-he-cheated-on-1st-wife-3063399-2026-12-17",
+      "headline": "Mahesh Bhupathi reveals how romance with Lara began, admits he cheated on 1st wifeMahesh Bhupathi opens up about dating Lara Dutta while his first divorce was underway, and admits to infidelity in his marriage to Shvetha Jaishankar. He also recalls the complicated beginnings of his relationship with Lara."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/india-europe-trade-deal-fta-turkey-biggest-loser-pakistan-bangladesh-impact-3063068-2026-12-17",
+      "headline": "Not Pak or Bangladesh, but this country is biggest loser after India-EU FTAIndia and the EU are celebrating a landmark trade agreement. But in Turkey, the FTA is being viewed with alarm as it risks stripping its manufacturers of a decades-old advantage. Additionally, the EU's 'Made in Europe' initiative has come as a double whammy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/9026-kg-illegal-beef-8666-hens-seized-in-3-months-amid-mumbai-airport-bird-strike-concerns-3063706-2026-12-18",
+      "headline": "Mumbai airport bird-strike risk: BMC seizes 9,026 kg beef, 8,666 hens in 3 monthsThe BMC informed the Bombay High Court about extensive seizures from unauthorised meat sellers near Mumbai airport. The enforcement drive addresses bird-strike concerns while a permanent licensing framework awaits approval."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-vaibhav-sooryavanshi-siddharth-joon-price-difference-3062995-2026-12-17",
+      "headline": "Sooryavanshi at Rs 1 cr, Joon at Rs 19 cr: Why IPL auction defies logicVaibhav Sooryavanshi became an IPL sensation on a Rs 1.1 crore contract, while uncapped Delhi batter Siddharth Joon fetched Rs 19.75 crore in Goa on Wednesday. What explains the staggering price difference? It's all about IPL auction dynamics."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/netflix-fifa-world-cup-us-rights-2030-2034-3063704-2026-12-18",
+      "headline": "Netflix takes FIFA World Cup rights for 2030, 2034, puts US fans behind paywall Netflix has secured English and Spanish rights in the United States for the 2030 and 2034 World Cups. The agreement moves every match behind a subscription paywall while allowing free partnered watch parties."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/royal-challengers-bengaluru-aryaman-birla-chairman-3063667-2026-12-17",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/ahmedabad-commonwealth-games-2030-amit-shah-ministerial-panel-3063346-2026-12-17",
-      "headline": "Amit Shah to lead ministerial panel for Commonwealth Games 2030 Amit Shah will head the Group of Ministers overseeing preparations for the 2030 Commonwealth Games in Ahmedabad. The high-profile panel includes Mansukh Mandaviya, S Jaishankar and Nirmala Sitharaman, with Gujarat CM Bhupender Patel as a special invitee."
+      "headline": "Amit Shah to lead ministerial panel for Commonwealth Games 2030Amit Shah will head the Group of Ministers overseeing preparations for the 2030 Commonwealth Games in Ahmedabad. The high-profile panel includes Mansukh Mandaviya, S Jaishankar and Nirmala Sitharaman, with Gujarat CM Bhupender Patel as a special invitee."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nahid-rana-ipl-2027-rajasthan-royals-rs-15-crore-bid-bangladesh-availability-3062914-2026-12-17",
       "headline": "Rajasthan Royals' Rs 15 crore gamble: Will Nahid Rana even play IPL 2027?Nahid Rana's Rs 15 crore IPL 2027 deal with Rajasthan Royals comes amid improving cricketing ties between India and Bangladesh, but questions remain over whether the fast bowler will be available for the entire tournament, given his injury concerns and Bangladesh's international commitments during the IPL window."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-dc-co-owner-parth-jindal-backs-bcci-action-marsh-jansen-late-player-withdraw-3062906-2026-12-17",
-      "headline": "IPL bigger than everything else: DC co-owner backs BCCI's action over late pull-outsDelhi Capitals co-owner Parth Jindal believes players must be more responsible with their IPL commitments, backing the BCCI's action against late withdrawals and insisting that the league remains the biggest priority."
     }
   ],
   "education": [
@@ -499,12 +499,12 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/lok-sabha/story/arvind-kejriwal-interview-on-succession-war-bjp-pm-modi-amit-shah-2543356-2024-05-24",
       "headline": "Exclusive: Arvind Kejriwal claims 'BJP succession war, PM backing Amit Shah'Speaking exclusively to India Today TV, Delhi Chief Minister Arvind Kejriwal claimed that there is a \"succession war\" within the BJP. He also claimed that the ruling party is \"not fighting the Lok Sabha elections as a team\"."
     },
@@ -544,7 +544,7 @@
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     },
@@ -564,7 +564,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
