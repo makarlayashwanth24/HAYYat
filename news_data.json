@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/jaan-hai-tu-meri-title-track-vedang-raina-naomika-saran-find-love-in-little-moments-3064625-2026-12-19",
+      "headline": "Jaan Hai Tu Meri title track: Vedang, Naomika find love in little moments Actors Vedang Raina and Naomika Saran share screen space in the title track of Jaan Hai Tu Meri. Sung and composed by Vishal Mishra, the song follows their romance through the streets of Mumbai."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/harry-potter-series-first-reactions-paapa-essiedu-young-cast-3064022-2026-12-18",
       "headline": "Harry Potter series first reviews say it is a fans' delight HBO screened the first two Harry Potter episodes at the series' London premiere. Early reactions praised the young leads and the faithful adaptation of the book."
     },
@@ -191,33 +196,63 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/what-comes-from-heart-saras-first-reaction-to-teri-chachi-koffee-with-karan-remark-going-viral-3064025-2026-12-18",
       "headline": "Watch Sara Ali Khan's first reaction to 'teri chachi thodi hai' remark going viral Actor Sara Ali Khan has addressed the wave of praise for her 'big sister' moment on Koffee With Karan 9. She said her words about younger brother and actor Ibrahim came straight from the heart."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/golmaal-5-trailer-brings-fun-magic-mystery-and-a-zubaan-kesari-dig-watch-ajay-devgn-akshay-kumar-3064016-2026-12-18",
-      "headline": "Golmaal 5 trailer brings fun, magic, mystery and a zubaan kesari dig. Watch The Golmaal 5 trailer reunites Rohit Shetty's original cast and brings Akshay Kumar into a magical mystery. Ajay Devgn's Gopu adds a meta 'zubaan kesari' dig as the film heads for a January 8 release."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-operation-sindoor-india-us-israel-border-deterrence-3064564-2026-12-19",
-      "headline": "World now knows not to touch India's borders: Amit Shah draws US, Israel parallelUnion Home Minister Amit Shah said surgical strikes and Operation Sindoor had established India as a country whose borders and armed forces the world would think twice before challenging, like the US and Israel. He also called the Modi government's 2014-2026 tenure a 'golden chapter' and claimed India had no armed Naxals left."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo-3064585-2026-12-19",
-      "headline": "Luigi Mangione gets 35 years in prison for killing UnitedHealthcare CEOWhile public officials and media commentators condemned Mangione's use of violence to advance a political cause, the killing resonated with some Americans who have long criticised health insurance companies for putting profits ahead of patients' access to medical care."
+      "url": "https://www.indiatoday.in/india/story/sharad-pawar-congress-row-sapkal-pm-ambitions-1999-exit-ptag-3064278-2026-12-18",
+      "headline": "Pawar quit Congress in 1999 over PM ambitions, claims Maharashtra Congress chiefMaharashtra Congress chief Harshwardhan Sapkal has claimed that Sharad Pawar quit the Congress in 1999 over his prime ministerial ambitions, while defending Rahul Gandhi's recent criticism of the NCP-SP chief."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tejas-mk1a-deliveries-cleared-iaf-hal-acceptance-process-3064435-2026-12-18",
-      "headline": "Air Force clears HAL for Tejas Mk1A deliveries, first squadron by March 2027The IAF has cleared HAL to proceed with Tejas Mk1A deliveries. The move advances induction while pending radar requirements await completion."
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-50-million-psl-offer-fawad-sarwar-hyderabad-kingsmen-ipl-3064589-2026-12-19",
+      "headline": "Kohli in PSL? Team owner makes audacious USD 50 million offer for India starHyderabad Kingsmen owner Fawad Sarwar has offered Virat Kohli a staggering $50 million for a three-year PSL deal, promising the entire amount upfront. Sarwar insists it is a serious offer as Pakistan's T20 league targets IPL stars."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/yogi-adityanath-urges-youth-focus-space-technology-science-over-reels-3064499-2026-12-18",
-      "headline": "Instead of making reels, explore space tech, AI content creation: Yogi AdityanathThe Uttar Pradesh Chief Minister inaugurated the state's largest 3D dome theatre and a knowledge and science park at the renovated Veer Bahadur Singh Planetarium in Gorakhpur."
+      "url": "https://www.indiatoday.in/world/story/us-planning-for-possible-military-operation-in-cuba-high-level-meeting-held-report-3064595-2026-12-19",
+      "headline": "US planning possible military operation in Cuba, high-level meeting held: ReportThe possibility of military action against Cuba, located about 90 miles south of Florida, was discussed at a high-level meeting chaired earlier this week by Ricky Buria, chief of staff to US Defense Secretary Pete Hegseth, CNN reported."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/pak-actor-mahira-khan-on-indias-ban-on-her-netflix-show-jo-bachay-hain-sang-samait-lo-3063848-2026-12-18",
+      "headline": "Audiences are crossing borders: Pak actor Mahira Khan on India's ban on her showPakistani actor Mahira Khan has shared her views on India's decision to block Jo Bachay Hain Sang Samait Lo. The series, which also features Fawad Khan and Sanam Saeed, is streaming on Netflix outside India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tamil-nadu-tvk-cm-vijay-government-new-mahindra-suvs-welfare-schemes-governance-itspc-3063064-2026-12-19",
+      "headline": "New SUVs, but old schemes: Is Vijay govt all about spectacle?The distribution of 123 brand-new Mahindra SUVs to MLAs has put Tamil Nadu CM C Joseph Vijay's government under the spotlight, with the DMK rejecting the vehicles over concerns about public expenditure. The episode has raised questions about whether the TVK government is focussing more on political spectacle than on actual governance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/bagdadi-restaurant-crystal-among-43-eateries-shut-in-mumbai-after-raids-by-tukaram-mundhe-led-maharashtra-fda-3064624-2026-12-19",
+      "headline": "Mumbai's 100-year-old Bagdadi, iconic Crystal among 43 eateries shut after FDA raidsLocated near The Taj Mahal Palace hotel, Bagdadi Restaurant is known for serving affordable Mughlai food and has been a popular dining destination in Colaba for nearly 100 years."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/newlywed-husband-murdered-10-days-after-wedding-wife-lover-allegedly-plotted-killing-in-bihar-3064584-2026-12-19",
+      "headline": "Bihar woman, married 10 days ago, gets husband killed by teenage boyfriendThe police said that Soni Kumari was unhappy in her marriage and remained in touch with her boyfriend of nearly two years even after the wedding on December 6. She had met her teenage boyfriend while going to coaching classes on an e-rickshaw that he rides."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bjp-national-executive-ravi-shankar-prasad-tejasvi-surya-new-members-3064279-2026-12-18",
+      "headline": "Tejasvi Surya, Ravi Shankar Prasad inducted into BJP's new national executiveThe leaders' inclusion comes after the BJP announced its 95-member National Executive on December 12, along with 35 special invitees, taking the total strength of the expanded organisational body to 130."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/uk-house-of-lords-abolition-andy-burnham-senate-india-rajya-sabha-constituent-assembly-itspc-3063971-2026-12-19",
+      "headline": "Britain gave India Westminster system, its House of Lords now going Rajya Sabha wayBritain, whose Westminster model inspired India's parliamentary democracy, is looking to replace its 700-year-old House of Lords with an elected Senate. Unlike Britain, whose Upper House remains entirely unelected, India gave its Upper House an electoral mandate 74 years ago."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nvidia-consulted-us-security-officials-before-clearing-jensen-huang-return-company-letter-reveals-3064612-2026-12-19",
+      "headline": "Nvidia consulted US security officials before clearing Jensen Huang's returnNvidia reinstated Jensen Huang after Trump administration officials gave national security assurances. The reversal has triggered congressional scrutiny over the administration's role and Huang's return."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-wasim-akram-psl-transparency-audited-accounts-row-3064606-2026-12-19",
+      "headline": "Your turn, PSL: Lalit Modi hits back at Wasim Akram over IPL transparency remarkLalit Modi has hit back at Wasim Akram after the Pakistan great questioned IPL's financial transparency. Modi shared BCCI's audited accounts and challenged the Pakistan Super League to disclose its finances and match the IPL's transparency."
     },
     {
       "sentiment": "positive",
@@ -226,101 +261,86 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/congress-sp-alliance-2027-up-assembly-elections-seat-sharing-talks-ptag-3063674-2026-12-17",
-      "headline": "Congress confirms SP alliance for 2027 UP polls, seat-sharing talks onCongress confirmed that its alliance with the Samajwadi Party will continue for the 2027 Uttar Pradesh Assembly elections. Unresolved seat-sharing negotiations will determine the pact's shape and timing."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/gujarat-rajkot-all-seasons-golden-collection-reserve-whisky-seizure-408-bottles-hidden-modified-brezza-doors-3064593-2026-12-19",
+      "headline": "Video: Cops bust smuggling bid, find whisky bottles hidden inside SUV doorsRajkot police seized 408 whisky bottles concealed inside modified compartments in a Brezza's doors. The operation formed part of a pre-New Year crackdown on illegal liquor and unlawful activities."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-canada-cepa-usd-250-billion-fdi-commitment-over-15-years-3064487-2026-12-18",
-      "headline": "UPI linkage with Canada in works after talks with Mark Carney: Piyush GoyalIndia and Canada are set to take forward discussions on linking India's UPI with Canada's payment system, a proposal that Commerce Minister Piyush Goyal said was discussed with the Canadian Prime Minister."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-player-exodus-ben-stokes-mark-wood-psl-big-bash-rival-leagues-3064332-2026-12-18",
+      "headline": "Ben Stokes understands IPL owners' frustration but says players have reasons to quitThe IPL faces growing competition from shorter T20 leagues as players weigh money, family time and workload. KKR's new buy Ben Stokes understands franchise owners' frustration over withdrawals, while Mark Wood believes rival tournaments are changing the choices available to cricketers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-national-executive-ravi-shankar-prasad-tejasvi-surya-new-members-3064279-2026-12-18",
-      "headline": "Tejasvi Surya, Ravi Shankar Prasad inducted into BJP's new national executiveTheir inclusion comes days after the BJP announced its 95-member National Executive on December 12, along with 35 special invitees, taking the overall strength of the expanded organisational body to 130 leaders."
+      "url": "https://www.indiatoday.in/world/story/belgium-mons-jailbreak-two-prisoners-french-albanian-drug-convicts-escape-bed-sheets-rope-windows-saw-3064608-2026-12-19",
+      "headline": "2 inmates escape from Belgium prison using bedsheets as makeshift ropeThe two prisoners, identified as a 28-year-old French man and a 43-year-old Albanian national, escaped from Mons jail after sawing through window bars and using tied bedsheets as makeshift rope. Earlier this month, convicted murderer Jessica Lancini escaped from a Brussels facility by swapping clothes with her daughter during an unsupervised family visit."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kashmir-trishakti-shiv-mandir-reopens-after-36-years-pandits-return-itspc-3064345-2026-12-18",
-      "headline": "Watch: Anantnag temple bells ring again after 36 years. Pandits return to prayAfter nearly four decades, puja has resumed at the Trishakti Shiv temple in South Kashmir's Anantnag with Kashmiri Pandits offering prayers. The reopening is the latest in a series of temples revived across the Valley amid renewed efforts to restore its religious heritage."
+      "url": "https://www.indiatoday.in/science/story/north-india-weather-western-disturbance-himalayan-snowfall-dense-fog-imd-3064118-2026-12-19",
+      "headline": "Western disturbance brings snow to hills as fog returns across North todayMinimum temperatures across northwest India are expected to rise by 2-4 degrees Celsius between December 19 and 21 after a recent cold spell."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-expensive-italian-shoes-calfskin-us-visit-rahul-gandhi-rss-chief-3064058-2026-12-18",
-      "headline": "Waiting for your reply: Rahul Gandhi has a question for RSS chief on PM's US tourRahul Gandhi claimed that the luxury shoes allegedly worn by Prime Minister Narendra Modi during his visit to the US for the G20 Summit were worth Rs 1.65 lakh and made of calfskin."
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
+      "headline": "Companies are paying big money to stop AI from going rogue. Is this your next job?As AI systems take on more independent decisions, companies are hiring professionals to prevent data leaks, bias, security failures and regulatory trouble. From AI safety engineers to governance specialists, explore emerging job roles, salaries in India and abroad, qualifications, courses, colleges and skills needed to enter this growing career field."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/uk-grooming-gangs-inquiry-jade-nurse-alleges-rape-by-over-100-pakistani-men-itspc-3064006-2026-12-18",
-      "headline": "Raped by over 100 men as a child, all Pakistanis: UK grooming gang survivorUK grooming gang survivor Jade Nurse has revealed being raped by more than 100 Pakistani men when she was between 14 and 16. Testifying before a UK inquiry, she recounted how she was passed between groups of abusers, threatened and assaulted, and highlighted how the police and social services failed to protect her."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/sharad-pawar-congress-row-sapkal-pm-ambitions-1999-exit-ptag-3064278-2026-12-18",
-      "headline": "Pawar quit Congress in 1999 over PM ambitions, claims Maharashtra Congress chiefMaharashtra Congress chief Harshwardhan Sapkal has claimed that Sharad Pawar quit the Congress in 1999 over his prime ministerial ambitions, while defending Rahul Gandhi's recent criticism of the NCP (SP) chief."
+      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-654-18-12-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/ec-george-sudarshan-kerala-physicist-who-shaped-nobel-winning-physics-but-never-won-the-prize-3063967-2026-12-18",
-      "headline": "9 Nobel nominations, no win: Keralam's forgotten physicist EC George SudarshanBorn in a village near Kottayam, Keralam scientist EC George Sudarshan went on to shape modern physics. Richard Feynman acknowledged his work, and his mathematical ideas influenced Nobel-winning research, earning nine nominations. Yet the Indian physicist never received the Nobel Prize. His remarkable journey remains an important chapter in science history."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-3rd-odi-ahmedabad-preview-pitch-report-predicted-11-3064493-2026-12-19",
+      "headline": "3rd ODI Preview: Ahmedabad awaits as India look to avert unwanted historyIND vs SL 3rd ODI Preview: India face a stern test in Ahmedabad as Sri Lanka chase their first-ever bilateral ODI series win on Indian soil. With the series locked at 1-1, middle-order concerns, World Cup combinations and a familiar venue add to the pressure ahead of the decider."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/india-pakistan-war-1971-soviet-union-veto-un-security-council-bhutto-walkout-bangladesh-liberation-itspc-3063542-2026-12-18",
-      "headline": "When India's military blitz, three Soviet vetoes made Bhutto leave UN in tearsAs Indian troops marched towards Dhaka in December 1971, a parallel battle played out at the UN between Cold War rivals. Three Soviet vetoes bought India precious time, foiled the strategy of the US and Pakistan's Zulfikar Ali Bhutto, and helped pave the way for Bangladesh's liberation."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/chinakuri-mine-explosion-father-dies-families-await-missing-workers-3064358-2026-12-18",
-      "headline": "Man missing in Asansol mine, father dies of heart attack after 5-day waitFive days into the rescue operation at Asansol's Chinakuri No. 3 mine, a missing worker's father has died amid the distress of waiting for his son. Meanwhile, prolonged anxiety and uncertainty have taken a toll on the health of several missing workers' wives and mothers."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/maharashtra-nanded-child-sexual-assault-father-arrested-for-sexually-assaulting-3-year-old-daughter-after-mothers-complaint-3064613-2026-12-19",
+      "headline": "Maharashtra woman gets husband arrested for sexually assaulting 3-year-old daughterA Nanded woman's complaint led police to arrest her husband over the sexual assault of their three-year-old daughter. The case was registered under IPC and POCSO provisions, with further investigation under way."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nvidia-wants-ai-cloud-firms-to-track-downstream-users-of-its-chips-documents-show-3064582-2026-12-19",
-      "headline": "Nvidia asks AI cloud firms to track end users amid China chip curbsNvidia has asked AI cloud providers to scrutinise customers further down the computing supply chain. The expanded checks could delay chip shipments and lengthen procurement timelines."
+      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-school-bus-attack-men-black-thar-stone-pelting-driver-injured-3064507-2026-12-18",
+      "headline": "Men in Thar argue with driver, attack school bus carrying 35 kids in GurugramTwo men in a black Mahindra Thar allegedly pelted a Gurugram school bus with stones. The attack injured its driver, frightened dozens of children and prompted a police investigation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/pak-actor-mahira-khan-on-indias-ban-on-her-netflix-show-jo-bachay-hain-sang-samait-lo-3063848-2026-12-18",
-      "headline": "Audiences are crossing borders: Pak actor Mahira Khan on India's ban on her showActor Mahira Khan addressed India's decision to block her Pakistani Netflix series Jo Bachay Hain Sang Samait Lo. She said audiences continue to cross borders despite official restrictions."
+      "url": "https://www.indiatoday.in/india/story/asansol-coal-mine-blast-rescue-operation-live-updates-west-bengal-undergound-explosion-death-toll-suvendu-adhikari-3064592-2026-12-19",
+      "headline": "Live: Rescuers reach spot where 20 workers feared trapped; 34 of 42 bodies recoveredAsansol Mine Blast Live Updates: The rescue operation at the blast-hit underground coal mine in West Bengal's Asansol entered Day 7 on Saturday, after facing temporary setback a day earlier when a ventilation fan malfunction brought the search for the remaining 20 miners to a halt for 12 hours. The death toll from the explosion has, so far, climbed to 42. On Friday, Prime Minister Narendra Modi, shortly after returning from his four-nation tour, chaired a high-level meeting at Delhi airport to take stock of the rescue and recovery efforts at the mine. He also assured the victims' families of the government's full support. \"Repair and maintenance work on the mine's ventilation system has been completed, and the fan has been restarted. The rescue operation has been resumed. Two rescue teams have now entered the mine. The 12-hour halt is a big setback for the ongoing rescue operation,\" an Eastern Coalfields Ltd (ECL) official was quoted as saying by news agency PTI. The death toll from Sunday's blast increased to 42 after rescue teams found six more bodies. Of these, 23 bodies have so far been retrieved and brought to the surface, officials said. Follow IndiaToday.in for latest updates on the Asansol coal mine rescue operation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-psl-deal-fawad-sarwar-healthcare-wealth-tom-morris-3064095-2026-12-18",
-      "headline": "PSL team owner using healthcare wealth to fund Mitchell Marsh's deal: JournalistHyderabad Kingsmen owner Fawad Sarwar told Australian journalist Tom Morris that his personal wealth, made in healthcare, was funding Mitchell Marsh's lucrative PSL deal. Morris also says the IPL-PSL tussle has not strained India-Australia ties."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/jaan-hai-tu-meri-title-track-vedang-raina-naomika-saran-find-love-in-little-moments-3064625-2026-12-19",
+      "headline": "Jaan Hai Tu Meri title track: Vedang, Naomika find love in little momentsActors Vedang Raina and Naomika Saran share screen space in the title track of Jaan Hai Tu Meri. Sung and composed by Vishal Mishra, the song follows their romance through the streets of Mumbai."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-sheikh-hasina-death-sentence-president-mercy-un-appeal-law-minister-asaduzzaman-itspc-3064350-2026-12-18",
-      "headline": "Hasina will have to beg president for mercy: Bangladesh minister on reprieve channelAfter ousted PM Sheikh Hasina approached UN experts seeking intervention against her death sentence, Bangladesh's law minister said presidential clemency was her only legal recourse. Amid talks of broadcasting her execution, this is the first time that a minister has spoken about a window of reprieve."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mohan-bhagwat-three-children-good-for-womens-health-rss-chief-backs-three-children-per-family-demographic-crisis-declining-birth-rate-3064281-2026-12-18",
-      "headline": "3 children good for women's health: Mohan Bhagwat warns of demographic crisisRSS chief Mohan Bhagwat advocated three children per family at the World Hindu Congress 2026. He warned that declining birth rates could weaken society and create an ageing population."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-family-photos-ibrahim-taimur-jeh-absent-father-row-3064406-2026-12-18",
-      "headline": "Saif shares rare photo with sons Ibrahim, Taimur and Jeh amid 'absent father' tagSaif Ali Khan shared photos of a moonlit family evening with Ibrahim, Taimur and Jeh. The post followed online criticism over his relationship with his older children."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/omar-abdullah-government-toppling-claim-bjp-sunil-sharma-operation-lotus-3064553-2026-12-18",
-      "headline": "BJP leader claims Omar Abdullah's government can be toppled in just 10 minutesSunil Sharma claimed the BJP could topple Omar Abdullah's government within minutes but would not do so. He predicted internal divisions and alleged misgovernance would eventually bring down the administration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-meets-sharad-pawar-mumbai-ncp-sp-nda-join-speculation-3064329-2026-12-18",
-      "headline": "Amit Shah meets Sharad Pawar in Mumbai amid buzz over NCP (SP) joining NDAUnion Home Minister Amit Shah's meeting with Sharad Pawar comes amid speculation over the NCP (SP)'s possible NDA entry, days after the party backed the Centre's Delimitation Act despite opposition from INDIA bloc allies."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/california-murder-suicide-fundraiser-daughter-los-altos-burglary-arrests-itspc-3064364-2026-12-18",
-      "headline": "After Indian investor's murder-suicide in California, fundraiser for lone survivorDays after the killings shocked a California neighbourhood, the family's surviving daughter is receiving support from friends and community members. But the tragedy took another turn when three people were arrested over an alleged burglary at the home where the family was found dead."
+      "url": "https://www.indiatoday.in/world/story/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo-3064585-2026-12-19",
+      "headline": "Luigi Mangione gets 35 years in prison for killing UnitedHealthcare CEOWhile public officials and media commentators condemned Mangione's use of violence to advance a political cause, the killing resonated with some Americans who have long criticised health insurance companies for putting profits ahead of patients' access to medical care."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-test-cricket-advice-india-coaches-wasim-akram-3064640-2026-12-19",
+      "headline": "Don't change Sooryavanshi's game even in Tests: Akram's advice to India coaches Wasim Akram has urged India coaches not to change Vaibhav Sooryavanshi's fearless batting approach, even in Test cricket. The Pakistan legend believes the teenage Rajasthan Royals star is a rare talent who should be allowed to play his natural game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sonny-baker-ipl-2027-auction-rs-24-crore-delhi-capitals-ashes-3064619-2026-12-19",
+      "headline": "Dodgy YouTube stream to see Rs 24 Cr jackpot: How Baker followed IPL bidding Sonny Baker watched his Rs 24 crore IPL 2027 auction jackpot unfold on a dodgy YouTube stream in Johannesburg. The England pacer explains why his Delhi Capitals stint could boost his preparations for the 2027 Ashes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-wasim-akram-psl-transparency-audited-accounts-row-3064606-2026-12-19",
+      "headline": "Your turn, PSL: Lalit Modi hits back at Wasim Akram over IPL transparency remark Lalit Modi has hit back at Wasim Akram after the Pakistan great questioned IPL's financial transparency. Modi shared BCCI's audited accounts and challenged the Pakistan Super League to disclose its finances and match the IPL's transparency."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-50-million-psl-offer-fawad-sarwar-hyderabad-kingsmen-ipl-3064589-2026-12-19",
+      "headline": "Kohli in PSL? Team owner makes audacious USD 50 million offer for India star Hyderabad Kingsmen owner Fawad Sarwar has offered Virat Kohli a staggering $50 million for a three-year PSL deal, promising the entire amount upfront. Sarwar insists it is a serious offer as Pakistan's T20 league targets IPL stars."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-3rd-odi-ahmedabad-preview-pitch-report-predicted-11-3064493-2026-12-19",
@@ -354,27 +374,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/2027-odi-world-cup-south-africa-tourism-pitch-indian-cricket-fans-3064353-2026-12-18",
-      "headline": "Come for cricket, stay for South Africa: The big 2027 invitation to Indian fans South Africa is rolling out the welcome mat for Indian fans ahead of the 2027 ODI World Cup, hoping to turn cricket tourism into a bigger opportunity despite challenges around flights, costs and connectivity."
+      "headline": "Come for cricket, stay for South Africa: The big 2027 invitation to Indian fansSouth Africa is rolling out the welcome mat for Indian fans ahead of the 2027 ODI World Cup, hoping to turn cricket tourism into a bigger opportunity despite challenges around flights, costs and connectivity."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/psl-vs-ipl-mohsin-naqvi-rejects-political-angle-overseas-player-tussle-3064401-2026-12-18",
-      "headline": "No other angle: Mohsin Naqvi responds to PSL vs IPL player tug of war Pakistan Cricket Board chief Mohsin Naqvi has played down the PSL-IPL tussle for overseas players, insisting that there is no political angle to the situation."
+      "headline": "No other angle: Mohsin Naqvi responds to PSL vs IPL player tug of warPakistan Cricket Board chief Mohsin Naqvi has played down the PSL-IPL tussle for overseas players, insisting that there is no political angle to the situation."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/jeppe-tinna-ludvigsen-to-coach-pv-sindhu-ayush-shetty-bengaluru-3x15-format-la-olympics-3064387-2026-12-18",
-      "headline": "World title-winning duo to lead PV Sindhu, Ayush Shetty's LA Olympics bid Jeppe and Tinna Ludvigsen, coaches of France's mixed doubles world champions, will train P V Sindhu, Ayush Shetty and other shuttlers in Bengaluru ahead of the new 3x15 format and the 2028 LA Olympics."
+      "headline": "World title-winning duo to lead PV Sindhu, Ayush Shetty's LA Olympics bidJeppe and Tinna Ludvigsen, coaches of France's mixed doubles world champions, will train P V Sindhu, Ayush Shetty and other shuttlers in Bengaluru ahead of the new 3x15 format and the 2028 LA Olympics."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-player-exodus-ben-stokes-mark-wood-psl-big-bash-rival-leagues-3064332-2026-12-18",
-      "headline": "Ben Stokes understands IPL owners' frustration but says players have reasons to quit The IPL faces growing competition from shorter T20 leagues as players weigh money, family time and workload. Ben Stokes understands franchise owners' frustration over withdrawals, while Mark Wood believes rival tournaments are changing the choices available to cricketers."
+      "headline": "Ben Stokes understands IPL owners' frustration but says players have reasons to quitThe IPL faces growing competition from shorter T20 leagues as players weigh money, family time and workload. KKR's new buy Ben Stokes understands franchise owners' frustration over withdrawals, while Mark Wood believes rival tournaments are changing the choices available to cricketers."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/u19-womens-asia-cup-india-beat-bangladesh-semifina-face-sri-lanka-final-3064301-2026-12-18",
-      "headline": "India blow away Bangladesh, set up U19 Women's Asia Cup final against Sri Lanka Defending champions India hammered Bangladesh by 55 runs to storm into the U19 Women's Asia Cup final, where they will face Sri Lanka. Pakistan's six-wicket defeat against Sri Lanka earlier in the day ruled out an India-Pakistan final."
+      "headline": "India blow away Bangladesh, set up U19 Women's Asia Cup final against Sri LankaDefending champions India hammered Bangladesh by 55 runs to storm into the U19 Women's Asia Cup final, where they will face Sri Lanka. Pakistan's six-wicket defeat against Sri Lanka earlier in the day ruled out an India-Pakistan final."
     },
     {
       "sentiment": "positive",
@@ -445,26 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-101-international-centuries-test-retirement-sachin-tendulkar-shoaib-akhtar-3063887-2026-12-18",
       "headline": "Don't do injustice to Virat Kohli, he deserves to hit 101 centuries: Shoaib AkhtarShoaib Akhtar has urged Virat Kohli to reconsider his Test retirement and target 101 international centuries. The Pakistan great believes Kohli deserves to match Sachin Tendulkar's record and go one better with another hundred."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/fawad-sarwar-ipl-napoleon-complex-chihuahua-energy-psl-3063800-2026-12-18",
-      "headline": "Will fight for players' freedom: PSL owner mocks IPL's Napoleon complexFawad Sarwar attacked IPL-linked restrictions as the PSL intensified its overseas recruitment drive. His intervention sharpened the dispute over institutional power and cricketers' freedom of choice."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-body-shaming-steward-short-and-fat-remark-al-nassr-3063778-2026-12-18",
-      "headline": "Cristiano Ronaldo in body shaming row after steward alleges short and fat jibeA stadium steward accused Cristiano Ronaldo of calling him short and fat before Al-Nassr faced Al-Fayha. The allegation overshadowed Ronaldo's two-goal display and prompted demands for an apology."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/tushar-deshpande-csk-return-ms-dhoni-zaheer-khan-ipl-2027-exclusive-3063753-2026-12-18",
-      "headline": "Back in CSK yellow, Deshpande feels at home and is eager for Dhoni reunionTushar Deshpande is delighted to return to Chennai Super Kings for IPL 2027. The pacer opens up on his CSK homecoming, reunion with mentor MS Dhoni, learning from Zaheer Khan and his ambition to lead the franchise's bowling attack."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/d-gukesh-kata-karacsonyi-instagram-post-relationship-rumours-3063717-2026-12-18",
-      "headline": "Gukesh sparks dating buzz with 3 am post; brilliant move, quips social mediaGukesh's first photograph with Hungarian chess player Kata Karacsonyi, captioned 'Calm through the storm', has set the chess community abuzz. Chess player Bibisara Assaubayeva was among those who reacted to Gukesh's Instagram post."
     }
   ],
   "education": [
@@ -559,7 +559,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
