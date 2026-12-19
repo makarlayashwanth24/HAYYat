@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
+      "headline": "Bank of Maharashtra hit by cyber attack, full impact assessment underwayBank of Maharashtra reported a cyber security incident in filings to the BSE and NSE. Preliminary findings indicate no material operational impact, while a detailed assessment and remedial action continue."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/whatsapp-ai-restrictions-uk-meta-action-lessons-india-3064442-2026-12-18",
       "headline": "UK vs Meta over WhatsApp AI restrictions: Why the dispute matters for IndiaThe UK's competition watchdog has directed Meta to allow rival AI agents on WhatsApp, challenging its restrictions on competing services. The intervention raises questions about platform dominance, consumer choice and what India's competition regulators could learn from the dispute."
     },
@@ -94,14 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/why-are-indias-banks-facing-their-biggest-cash-crunch-in-nearly-21-months-3063524-2026-12-17",
       "headline": "Why are India's banks facing their biggest cash crunch in nearly 21 months?The banking system's liquidity deficit stood at Rs 2.5 lakh crore ($27 billion) as of December 16, according to a Bloomberg Economics index. This is the largest shortfall since March 2025."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/sebi-stock-exchanges-tightens-noose-on-companies-with-unverifiable-assets-ownership-21-days-to-respond-3063287-2026-12-17",
-      "headline": "Sebi tightens noose on companies with unverifiable assets; 21 days to respondThe criteria include cases where a company's registered office is unknown, unverifiable or non-functional. Trading can also be suspended if the identities, addresses or contact details of promoters, directors, key managerial personnel or compliance officers cannot be verified."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/upasana-konidela-parenting-ram-charan-children-first-3064951-2026-12-19",
+      "headline": "Teaching them empathy, kindness: Upasana on raising 3 children with Ram Charan Upasana Konidela explained how she and Ram Charan divide parenting duties according to their professional priorities. She stressed that children must come first while empathy and kindness should be taught early."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/adivi-sesh-karna-dream-prabhas-kalki-dhurandhar-goodachari-2-3064932-2026-12-19",
+      "headline": "Actor Adivi Sesh on Dhurandhar's impact, dream role that Prabhas may have taken away Actor Adivi Sesh revealed that playing Karna was his dream, but Prabhas' Kalki performance made him feel the door had shut. The actor also discussed Dhurandhar, outsider struggles, women's representation and his forthcoming Goodachari 2."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/justin-timberlake-wasnt-happy-with-final-cut-of-apple-tv-docuseries-says-director-3064901-2026-12-19",
+      "headline": "Justin Timberlake wasn't happy with final cut of Apple TV docuseries, says director Director Fisher Stevens refused Justin Timberlake's requests to remove portions of the Apple TV docuseries. The final cut examines his career, controversies and deeply personal childhood trauma."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-marks-one-month-of-son-devs-birth-thanks-her-support-system-3064875-2026-12-19",
+      "headline": "Samantha marks one month of son Dev's birth, thanks her support system Actor Samantha Ruth Prabhu marked one month of motherhood with a post thanking the people who supported her through pregnancy and childbirth. She also shared advice for women preparing for motherhood."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/dalai-lama-row-hits-dune-part-three-china-cancels-premiere-and-screenings-3064841-2026-12-19",
+      "headline": "Dalai Lama row hits Dune: Part Three, China cancels premiere and screenings China has cancelled the premiere and advance screenings of Denis Villeneuve's Dune: Part Three. The decision has raised questions about the film's scheduled theatrical release in China on December 31."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-to-resume-work-in-january-months-after-welcoming-second-child-3064830-2026-12-19",
+      "headline": "Deepika Padukone to resume work in January, months after welcoming second child Actor Deepika Padukone is expected to return to work in January 2027 after her maternity break. She has two major projects lined up, Shah Rukh Khan's King and Allu Arjun's Raaka."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/abram-plays-little-raj-in-sweet-ddlj-tribute-to-father-shah-rukh-khan-at-school-event-3064799-2026-12-19",
+      "headline": "AbRam plays little Raj in sweet DDLJ tribute to father SRK at school event. Video AbRam, the younger son of Shah Rukh Khan and Gauri Khan, played Raj from Dilwale Dulhania Le Jayenge at his school annual day. Shah Rukh later joined the students for a dance."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/singer-guru-randhawa-says-firing-outside-his-village-home-cannot-shake-his-love-for-punjab-and-india-3064771-2026-12-19",
@@ -161,68 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/justin-timberlake-childhood-sexual-abuse-family-trauma-apple-tv-docuseries-3064363-2026-12-18",
       "headline": "Justin Timberlake reveals he was sexually abused at 3 in new docuseries Justin Timberlake has revealed in his Apple TV docuseries that he was sexually abused at the age of three. The disclosure details lasting trauma, his mother's remorse and the strain experienced by his family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-family-photos-ibrahim-taimur-jeh-absent-father-row-3064406-2026-12-18",
-      "headline": "Saif shares rare photo with sons Ibrahim, Taimur and Jeh amid 'absent father' tag Saif Ali Khan shared photos of a moonlit family evening with Ibrahim, Taimur and Jeh. The post followed online criticism over his relationship with his older children."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bani-j-roadies-return-online-trolling-sexism-private-life-3064319-2026-12-18",
-      "headline": "My last name is Judge, just call me misjudged: Bani J on Roadies, online trolling Bani J has returned to Roadies as a gang leader two decades after her debut. She says sexism and online trolling seek to silence outspoken women while she keeps her private life guarded."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/shah-rukh-khan-praises-anil-kapoor-bald-look-king-trailer-3064365-2026-12-18",
-      "headline": "No one more beautiful than Anil sir: SRK praises his King co-star's bald look Shah Rukh Khan praised Anil Kapoor's bald appearance in King during an AskSRK exchange. The compliment amplified interest in the trailer transformation ahead of the film's 2026 release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/srk-solving-fans-wife-girlfriend-dilemma-with-one-reply-is-peak-king-energy-3064268-2026-12-18",
-      "headline": "SRK solving fan's wife-girlfriend dilemma with one reply is peak King energy Shah Rukh Khan fielded fan questions with playful replies during a fresh #AskSRK session. The interaction accompanied King's advance bookings while addressing its delayed trailer and his action-film future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/bhuvan-bam-dhindora-2-director-sneha-shetty-bollywood-leading-man-3064302-2026-12-18",
-      "headline": "Dhindora 2 director says Bhuvan Bam is better than most leading men today Filmmaker Sneha Shetty praised actor Bhuvan Bam's discipline, emotional range and command over nine characters. She believes his dramatic potential remains untapped as Dhindora moves from YouTube to Netflix."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/love-bite-review-santhanam-zombie-comedy-pop-culture-gags-3064238-2026-12-18",
-      "headline": "Love Bite review: Santhanam's zombie comedy bites in bits and piecesRelease Date:Fri Dec 18, 2026 Love Bite movie review: Directed by Selvin Raj Xavier, Love Bite, starring Santhanam, Aparna Das and Muthukumar, is a zombie comedy packed with hilarious pop-culture references. Its madcap humour lands in fits and starts, but when the jokes click, the film manages to evoke genuine laughter."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/richa-chadha-delhi-2021-covid-trauma-remdesivir-nurse-role-3064234-2026-12-18",
-      "headline": "You have to hurt to heal: Richa Chadha on revisiting Covid trauma for Delhi 2021 Richa Chadha revisited her second-wave experiences to play nurse Manjot in Delhi 2021. She believes confronting pandemic grief and painful memories is essential for healing."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/court-allows-fir-against-sonia-gandhi-in-voter-id-case-over-alleged-enrolment-before-indian-citizenship-3064749-2026-12-19",
-      "headline": "Court orders FIR against Sonia Gandhi over voter list 'entry' before citizenshipDelhi's Rouse Avenue Court has directed the filing of an FIR against Congress leader Sonia Gandhi in connection with a complaint where it has been alleged that her name was included in voter rolls even before she acquired Indian citizenship."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-3rd-odi-live-score-ind-vs-sl-match-3064685-2026-12-19",
-      "headline": "IND vs SL 3rd ODI Live: India leaking runs after Jasprit Bumrah's double-blowIndia vs Sri Lanka 3rd ODI Live Updates: Sri Lanka (139/3 in 27 ov), Jasprit Bumrah turns up at the Narendra Modi Stadium. He gets rid of both Pathum Nissanka and Pavan Rathnayake right after the drinks break to put India back in control."
+      "headline": "3rd ODI Live: Kohli nears century as India in control of 312 chaseIndia vs Sri Lanka 3rd ODI Live Updates: IND (279/1 in 42 ovs), Virat Kohli is nearing yet another century as India are closing in on chasing down 312 in Ahmedabad."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/im-not-part-of-india-bloc-because-ill-never-compromise-my-dignity-says-owaisi-takes-swipe-at-rahul-gandhi-3064696-2026-12-19",
-      "headline": "I'm more intellectually honest than LoP: Owaisi jabs Rahul on delimitation dissentAIMIM chief Asaduddin Owaisi launched an all-out attack on Congress MP Rahul Gandhi amid growing tension in the INDIA bloc and its allies on delimitation. Speaking at the India Today's Telangana Roundtable in Hyderabad, he said that Gandhi does not know who is with him and not and adding that he will never be part of the INDIA alliance because he cannot ever compromise on his dignity."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/umar-khalid-interim-bail-mother-heart-procedure-delhi-court-ptag-3064788-2026-12-19",
-      "headline": "Umar Khalid gets 4-day interim bail to attend to mother ahead of heart procedureA Delhi court has granted Umar Khalid four days of interim bail from December 22 to 26 to attend to his mother, who is scheduled to undergo a heart procedure. His regular bail plea remains pending before the Supreme Court."
+      "url": "https://www.indiatoday.in/india/story/uddhav-thackeray-sharad-pawar-ncp-sp-mva-maharashtra-split-delimitation-bill-3064944-2026-12-19",
+      "headline": "Day after Amit Shah meets Pawar, Uddhav hints at ending ties with NCP (SP)Uddhav Thackeray said there was strong resentment within the Shiv Sena (UBT) over Sharad Pawar's support for the delimitation legislation and urged the Congress to decide the NCP (SP)'s future in the Maha Vikas Aghadi."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tamil-nadu-tvk-cm-vijay-government-new-mahindra-suvs-welfare-schemes-governance-itspc-3063064-2026-12-19",
-      "headline": "New SUVs, but old schemes: Is Vijay govt all about spectacle?The distribution of 123 brand-new Mahindra SUVs to MLAs has put Tamil Nadu CM C Joseph Vijay's government under the spotlight, with the DMK rejecting the vehicles over concerns about public expenditure. The episode has raised questions about whether the TVK government is focussing more on political spectacle than on actual governance."
+      "url": "https://www.indiatoday.in/india/story/sonia-gandhi-1980-voter-roll-case-priyanka-calls-fir-order-political-bjp-congress-3064882-2026-12-19",
+      "headline": "40-year-old imaginary mistake: Congress says FIR against Sonia politically motivatedCongress accused the BJP of political vendetta after a Delhi court ordered an FIR against Sonia Gandhi over the alleged fraudulent inclusion of her name in the 1980 electoral roll, with Pawan Khera calling it an \"imaginary mistake from 40 years ago\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-rohit-sharma-21000-international-runs-fourth-indian-3064952-2026-12-19",
+      "headline": "Rohit Sharma becomes 4th Indian batter to complete 21,000 international runsRohit Sharma became the fourth Indian batter to cross 21,000 international runs during the third ODI against Sri Lanka. However, the opener missed out on a third consecutive century after falling for 25 in India's chase of 312."
     },
     {
       "sentiment": "positive",
@@ -231,13 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/gujarat-ats-jaish-e-mohammed-linked-terror-plot-religious-places-railway-tracks-3064700-2026-12-19",
-      "headline": "Keep explosion material ready: Chats expose Jaish plot on temples, railwaysGujarat ATS recovered chats detailing a Jaish-e-Mohammed-linked conspiracy from arrested suspects. The exchanges point to targets, recruitment plans of like-minded people and methods intended to evade detection."
+      "url": "https://www.indiatoday.in/elections/assembly/story/ex-ips-prem-prakash-joins-samajwadi-party-with-gauhar-iqbal-in-akhilesh-yadavs-presence-after-quitting-azad-samaj-party-3064764-2026-12-19",
+      "headline": "Ex-IPS Prem Prakash, Gauhar Iqbal join Samajwadi Party after quitting Azad SamajFormer IPS officer Prem Prakash and Gauhar Iqbal joined the Samajwadi Party in Akhilesh Yadav's presence. Their induction comes amid Azam Khan's efforts to expand the party's political reach."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/singer-guru-randhawa-says-firing-outside-his-village-home-cannot-shake-his-love-for-punjab-and-india-3064771-2026-12-19",
-      "headline": "Guru Randhawa refuses to be shaken by gunfire outside his Punjab homePunjabi singer Guru Randhawa has reacted after unidentified men fired shots outside his home in Punjab's Gurdaspur district. He said the incident would not weaken his love for Punjab and India and urged people not to politicise his patriotism."
+      "url": "https://www.indiatoday.in/india/story/black-sea-drone-attack-two-indian-seafarers-evacuated-mt-oris-sofi-3064996-2026-12-19",
+      "headline": "2 Indian seafarers evacuated to Romania after drone attack on tanker in Black SeaA drone attack forced the Panama-flagged MT ORIS SOFI to be abandoned in the Black Sea. Two Indian seafarers were evacuated unharmed to Romania as the government coordinated assistance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/im-not-part-of-india-bloc-because-ill-never-compromise-my-dignity-says-owaisi-takes-swipe-at-rahul-gandhi-3064696-2026-12-19",
+      "headline": "I'm more intellectually honest than LoP: Owaisi jabs Rahul on delimitation dissentAIMIM chief Asaduddin Owaisi launched an all-out attack on Congress MP Rahul Gandhi amid growing tension in the INDIA bloc and its allies on delimitation. Speaking at the India Today's Telangana Roundtable in Hyderabad, he said that Gandhi does not know who is with him and not and adding that he will never be part of the INDIA alliance because he cannot ever compromise on his dignity."
     },
     {
       "sentiment": "positive",
@@ -246,18 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/caught-on-cctv-trichy-government-veterinary-doctor-forty-four-dies-after-gym-collapse-3064720-2026-12-19",
-      "headline": "Caught on CCTV: 44-year-old vet collapses on treadmill in Trichy gym, diesA 44-year-old government veterinary doctor died after collapsing during a workout at a gymin Tamil Nadu's Trichy. Police are investigating the death, which was captured on CCTV."
+      "url": "https://www.indiatoday.in/india/story/delhi-police-registers-fir-against-congress-mp-sonia-gandhi-in-voter-list-case-after-court-order-3064946-2026-12-19",
+      "headline": "Delhi Police files FIR against Sonia Gandhi in voter list case after court orderThe order was passed by Judicial Magistrate First Class Vinod Joshi of the Rouse Avenue Court. The court had directed the Station House Officer (SHO) of Tughlak Road police station to register an FIR and submit a compliance report by December 22."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/clat-2027-results-rank-discrepancies-answer-key-errors-ai-generated-paper-pil-protest-3064780-2026-12-19",
-      "headline": "CLAT 2027 Result: Aspirants question answer key, ranks; allege AI-generated paperCLAT 2027 aspirants have questioned rank discrepancies, the final answer key and alleged AI-generated content. The concerns have intensified uncertainty over admissions as counselling registrations continue."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bhokardan-beef-seizure-police-recover-150-kg-from-car-in-jalna-3064241-2026-12-18",
-      "headline": "150 kgs of beef seized after police intercept car in Maharashtra's JalnaThe operation was carried out by Bhokardan police following a tip-off about the illegal transportation of beef. The police intercepted the car and found sacks of beef inside it."
+      "url": "https://www.indiatoday.in/cities/patna/story/patna-guest-house-death-ex-dsp-son-dentist-tariq-anwar-property-police-post-mortem-3064917-2026-12-19",
+      "headline": "Ex-cop's son found dead at Congress MP Tariq Anwar's Patna guest houseThe son of a retired DSP was found hanging at Congress MP Tariq Anwar's Patna guest house after being reported missing. Police said the victim was depressed over his studies, though police are investigating the circumstances leading to his death."
     },
     {
       "sentiment": "positive",
@@ -265,19 +260,24 @@
       "headline": "She was like a daughter: Nagarjuna on Naga Chaitanya-Samantha Ruth Prabhu divorceActor Nagarjuna Akkineni opened up about the emotional impact of his son Naga Chaitanya's divorce from actor Samantha Ruth Prabhu. He also criticised the media coverage of their separation during a conversation with actor Chiranjeevi on Megaverse."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tamil-nadu-tvk-cm-vijay-government-new-mahindra-suvs-welfare-schemes-governance-itspc-3063064-2026-12-19",
+      "headline": "New SUVs, but old schemes: Is Vijay govt all about spectacle?The distribution of 123 brand-new Mahindra SUVs to MLAs has put Tamil Nadu CM C Joseph Vijay's government under the spotlight, with the DMK rejecting the vehicles over concerns about public expenditure. The episode has raised questions about whether the TVK government is focussing more on political spectacle than on actual governance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/alipurduar-wedding-alcohol-deaths-six-killed-suspected-methanol-poisoning-3064983-2026-12-19",
+      "headline": "6 killed after drinking alcohol at Bengal wedding, methanol poisoning suspectedSix people, including two women, died after consuming alcohol at a wedding in West Bengal's Alipurduar, while several others were hospitalised. Doctors suspect methanol poisoning, and have sent alcohol samples for testing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-farmer-loses-land-rs-2-5-lakh-wedding-loan-four-booked-3064997-2026-12-19",
+      "headline": "Maharashtra farmer harassed over daughter's wedding loan, lenders recover Rs 1 croreA Latur farmer claimed that lenders sold his mortgaged land after a Rs 2.5 lakh wedding loan. The complaint has led to four bookings and an inquiry into the interest and sale."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-girl-killed-mother-walk-man-slams-head-ground-road-cctv-drunk-movements-before-crime-ptag-3064657-2026-12-19",
-      "headline": "Man grabs 8-year-old girl out with her mother, slams her head on road in GurugramA man in Gurugram brutally killed an 8-year-old child by allegedly grabbing her while she was out on a walk with her mother and slamming her head on the ground. Her death prompted police to examine CCTV footage, the accused's mental condition and the motive."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/drinking-more-than-3-cups-of-tea-daily-here-is-how-it-could-affect-your-health-3064203-2026-12-19",
-      "headline": "Drinking more than 3 cups of tea daily? Here is how it could affect your healthMultiple cups of tea during winter may offer warmth and a temporary energy boost, but excessive caffeine intake can affect sleep quality and digestive health. Doctor recommend moderating tea consumption, avoiding caffeinated beverages close to bedtime and paying attention to individual caffeine sensitivity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/brazil-aiff-payment-dispute-fifa-action-kolkata-friendly-dues-3064734-2026-12-19",
-      "headline": "Brazil threatens FIFA action over unpaid AIFF dues for Kolkata friendlyBrazil have confirmed that they are yet to receive payment for the Kolkata friendly against India and are considering approaching FIFA alongside Uruguay. The dispute has intensified scrutiny of the AIFF's finances and Kalyan Chaubey's leadership."
+      "headline": "Man grabs 8-year-old girl out with her mother, slams her head on road in GurugramA man in Gurugram killed an 8-year-old child by grabbing her while she was out on a walk with her mother and slamming her head on the ground. Her death prompted police to examine CCTV footage, the accused's mental condition and the motive."
     },
     {
       "sentiment": "negative",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/uk-house-of-lords-abolition-andy-burnham-senate-india-rajya-sabha-constituent-assembly-itspc-3063971-2026-12-19",
-      "headline": "Britain's House of Lords is going Rajya Sabha way. Here's why and howBritain, whose Westminster model inspired India's parliamentary democracy, is looking to replace its 700-year-old House of Lords with an elected Senate. Unlike Britain, whose Upper House remains entirely unelected, India gave its Upper House an electoral mandate 74 years ago."
+      "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
+      "headline": "Bank of Maharashtra hit by cyber attack, full impact assessment underwayBank of Maharashtra reported a cyber security incident in filings to the BSE and NSE. Preliminary findings indicate no material operational impact, while a detailed assessment and remedial action continue."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/from-gujarat-to-harvard-indian-origin-entrepreneur-left-rs-2-crore-facebook-job-for-ai-startup-3058459-2026-12-19",
-      "headline": "He left Facebook, Harvard to build AI tutor: Indian-origin man says act now, not laterHandcrafted ByOur Editors From earning nearly Rs 2 crore at Facebook to securing a place at Harvard Business School, Gujarat-born Vraj Shroff had a career many aspire to. But he chose to step away from corporate success and his MBA to build How To Student, an AI-powered platform bringing personalised learning to students."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-net-migration-negative-first-time-72-years-population-growth-slows-3064978-2026-12-19",
+      "headline": "More people leave US than enter for first time in 72 yearsImmigration has long helped offset declining fertility rates, but President Donald Trump's crackdown over the past two years has driven up deportations and deterred would-be immigrants from coming to the US."
     },
     {
       "sentiment": "positive",
@@ -306,8 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/mumbai-man-falls-unconscious-on-busy-road-four-traffic-cops-revive-him-with-cpr-3064715-2026-12-19",
-      "headline": "Mumbai man falls unconscious on busy road, four traffic cops revive him with CPRFour Mumbai traffic police personnel administered CPR to a man who collapsed at Vinoli Junction. Their swift intervention revived him before he was taken to hospital for further treatment."
+      "url": "https://www.indiatoday.in/india/story/umar-khalid-delhi-court-electric-kettle-plastic-chair-medical-issues-ptag-3064370-2026-12-18",
+      "headline": "Delhi court orders kettle and chair for Umar Khalid over medical issuesA Delhi court directed prison authorities to provide Umar Khalid an electric kettle and plastic chair. The items are intended to ease his sinusitis and custody-related neck and shoulder pain."
     },
     {
       "sentiment": "positive",
@@ -316,60 +316,115 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-wasim-akram-psl-transparency-audited-accounts-row-3064606-2026-12-19",
-      "headline": "Your turn, PSL: Lalit Modi hits back at Wasim Akram over IPL transparency remarkLalit Modi has hit back at Wasim Akram after the Pakistan great questioned IPL's financial transparency. Modi shared BCCI's audited accounts and challenged the Pakistan Super League to disclose its finances and match the IPL's transparency."
+      "url": "https://www.indiatoday.in/education-today/news/story/india-education-system-research-stronger-universities-responsible-ai-telangana-roundtable-sushma-boppana-3064862-2026-12-19",
+      "headline": "India has 25 crore school students. Here's what its education system needsSushma Boppana outlined reforms needed to serve India's 25 crore school children at the India Today Telangana Roundtable. She emphasised research, institutional collaboration, critical thinking and responsible technology use."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-rules-out-psl-2027-after-ipl-exit-confirms-bbl-return-3064998-2026-12-19",
+      "headline": "Travis Head rules out PSL switch in 2027, keeps door open for future Australia opener Travis Head ruled out playing in the Pakistan Super League in 2027 when addressing rumours linking him to the PSL. Head withdrew from IPL 2027, citing workload and work-life balance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-fan-drinks-water-one8-shoe-ind-vs-sl-ahmedabad-odi-3064987-2026-12-19",
+      "headline": "Virat Kohli fan drinks water from One8 shoe in bizarre Ahmedabad ODI tribute Virat Kohli's popularity took an unusual turn during the third ODI against Sri Lanka as a fan performed a shoey with a One8 shoe in the Ahmedabad stands. The bizarre tribute drew loud cheers, although Kohli did not notice it."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/josh-hazlewood-virat-kohli-rcb-rivalry-india-test-series-3064979-2026-12-19",
+      "headline": "Virat Kohli rivalry takes back seat, Hazlewood cherishes memories together at RCB Josh Hazlewood opens up on how Virat Kohli went from a formidable international rival to an RCB teammate, while sharing his thoughts on Australia's challenge in India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-odis-ishan-kishan-tilak-verma-captaincy-race-3064973-2026-12-19",
+      "headline": "Ishan Kishan or Tilak Varma could captain India in ODI series vs Zimbabwe Ishan Kishan and Tilak Verma are among the contenders to lead India in the three-match Zimbabwe ODI series in January 2027. The captaincy question has emerged because Shubman Gill and several senior players will attend a red-ball camp before the Border-Gavaskar Trophy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-adelaide-century-australia-new-zealand-second-test-3064868-2026-12-19",
+      "headline": "Travis Head's 151 keeps Australia fighting in Adelaide Test Travis Head struck a record fifth consecutive Test century at the Adelaide Oval, but Australia were bowled out for 363 in reply to New Zealand's 384. The visitors carried a 46-run overall lead into Day 4."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/jwala-gutta-telangana-roundtable-badmiton-3064962-2026-12-19",
+      "headline": "All Indian federations should learn from BCCI on how to market sport: Jwala Gutta Speaking at India Today's Telangana Roundtable in Hyderabad on Saturday, world championship medallist Jwala Gutta said other sports federations in India could learn from the BCCI's approach to promoting sport."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-rohit-sharma-21000-international-runs-fourth-indian-3064952-2026-12-19",
+      "headline": "Rohit Sharma becomes 4th Indian batter to complete 21,000 international runs Rohit Sharma became the fourth Indian batter to cross 21,000 international runs during the third ODI against Sri Lanka. However, the opener missed out on a third consecutive century after falling for 25 in India's chase of 312."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-retirement-ricky-ponting-punjab-kings-no-contact-3064906-2026-12-19",
+      "headline": "Haven't heard from Marco Jansen since his IPL retirement: PBKS coach Ricky Ponting Ricky Ponting has revealed he has not heard directly from Marco Jansen since his IPL withdrawal, saying the South African's late decision left Punjab Kings scrambling to reshape their bowling attack."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/mohammed-azharuddin-telangana-roundtable-gautam-gambhir-3064869-2026-12-19",
+      "headline": "Azharuddin at Telangana Roundtable: Gautam Gambhir must learn to take criticism Speaking at India Today's Telangana Roundtable in Hyderabad on Saturday, former India captain Mohammad Azharuddin criticised Gautam Gambhir's veiled digs at former cricketers, saying he needs to learn to take criticism in his stride. Azharuddin also spoke about the lack of consistent opportunities for Vaibhav Sooryavanshi in the senior national team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-2nd-womens-odi-live-score-cape-town-smriti-mandhana-3064844-2026-12-19",
+      "headline": "2nd WODI Live: Harmanpreet Kaur out for 98, Richa hits 35-ball fifty IND vs SA, 2nd Women's ODI Live Score: After winning the series opener in Paarl, Smriti Mandhana and Co. will look to seal the series as women's ODI cricket returns to Newlands in Cape Town after 17 years."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-comeback-jay-shah-hails-hard-work-odi-revival-3064829-2026-12-19",
+      "headline": "Hard work means Rohit Sharma: Jay Shah hails India star's comeback as an example Jay Shah praised Rohit Sharma's perseverance during his address at a university convocation in Ahmedabad. The ICC chairman presented the batter's resurgence as an example of overcoming setbacks through sustained effort."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-2027-odi-world-cup-mohammed-azharuddin-3064769-2026-12-19",
-      "headline": "Vaibhav Sooryavanshi should play 2027 ODI World Cup, says Mohammad Azharuddin Mohammed Azharuddin urged India to give Vaibhav Sooryavanshi consistent opportunities across white-ball formats. He said sustained backing could put the teenager in contention for the 2027 ODI World Cup."
+      "headline": "Vaibhav Sooryavanshi should play 2027 ODI World Cup, says Mohammad AzharuddinMohammed Azharuddin urged India to give Vaibhav Sooryavanshi consistent opportunities across white-ball formats. He said sustained backing could put the teenager in contention for the 2027 ODI World Cup."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-mohammad-azharuddin-telangana-roundtable-3064768-2026-12-19",
-      "headline": "Many don't want Gautam Gambhir as India's head coach: Mohammad Azharuddin Speaking at India Today's Telangana Roundtable on Saturday, Mohammad Azharuddin questioned Gautam Gambhir's handling of criticism, calling his remarks about Sunil Gavaskar uncalled for."
+      "headline": "Many don't want Gautam Gambhir as India's head coach: Mohammad AzharuddinSpeaking at India Today's Telangana Roundtable on Saturday, Mohammad Azharuddin questioned Gautam Gambhir's handling of criticism, calling his remarks about Sunil Gavaskar uncalled for."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-bcci-fan-experience-upgrade-13-venues-3064745-2026-12-19",
-      "headline": "BCCI promises major fan experience upgrade across all 13 IPL 2027 venues The BCCI will upgrade spectator facilities across all 13 venues hosting IPL 2027. The initiative prioritises general-stand fans while supporting the league's twentieth-anniversary celebrations."
+      "headline": "BCCI promises major fan experience upgrade across all 13 IPL 2027 venuesThe BCCI will upgrade spectator facilities across all 13 venues hosting IPL 2027. The initiative prioritises general-stand fans while supporting the league's twentieth-anniversary celebrations."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-century-india-zimbabwe-odi-selection-vijay-hazare-trophy-3064741-2026-12-19",
-      "headline": "Rishabh Pant smashes 79-ball century, sends selection reminder before Zimbabwe ODIs Rishabh Pant bounced back from two low scores with a commanding 112 against Rajasthan in the Vijay Hazare Trophy, making a timely statement as selectors prepare to pick India's squad for the Zimbabwe ODI series."
+      "headline": "Rishabh Pant smashes 79-ball century, sends selection reminder before Zimbabwe ODIsRishabh Pant bounced back from two low scores with a commanding 112 against Rajasthan in the Vijay Hazare Trophy, making a timely statement as selectors prepare to pick India's squad for the Zimbabwe ODI series."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/brazil-aiff-payment-dispute-fifa-action-kolkata-friendly-dues-3064734-2026-12-19",
-      "headline": "Brazil threatens FIFA action over unpaid AIFF dues for Kolkata friendly Brazil have confirmed that they are yet to receive payment for the Kolkata friendly against India and are considering approaching FIFA alongside Uruguay. The dispute has intensified scrutiny of the AIFF's finances and Kalyan Chaubey's leadership."
+      "headline": "Brazil threatens FIFA action over unpaid AIFF dues for Kolkata friendlyBrazil have confirmed that they are yet to receive payment for the Kolkata friendly against India and are considering approaching FIFA alongside Uruguay. The dispute has intensified scrutiny of the AIFF's finances and Kalyan Chaubey's leadership."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/khelo-india-youth-games-2026-athul-100m-gold-sanju-samson-support-3064708-2026-12-19",
-      "headline": "How Sanju Samson helped Kerala fisherman's son Athul win Khelo India 100m gold Kerala teenager Athul TM overcame a hamstring injury to win the 100m gold at the Khelo India Youth Games 2026 in Telangana. The fisherman's son has also benefited from the support of India cricketer Sanju Samson's Foundation."
+      "headline": "How Sanju Samson helped Kerala fisherman's son Athul win Khelo India 100m goldKerala teenager Athul TM overcame a hamstring injury to win the 100m gold at the Khelo India Youth Games 2026 in Telangana. The fisherman's son has also benefited from the support of India cricketer Sanju Samson's Foundation."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-tv-ratings-tiger-woods-comparison-kumar-sangakkara-3064686-2026-12-19",
-      "headline": "Vaibhav Sooryavanshi like Tiger Woods, TRPs double when he plays: Kumar Sangakkara Kumar Sangakkara compared 15-year-old Vaibhav Sooryavanshi's sporting influence to Tiger Woods and said television ratings double whenever he plays. The teenager's record-breaking IPL rise could significantly reshape cricket's popularity and economic landscape, according to the Rajasthan Royals head coach."
+      "headline": "Vaibhav Sooryavanshi like Tiger Woods, TRPs double when he plays: Kumar SangakkaraKumar Sangakkara compared 15-year-old Vaibhav Sooryavanshi's sporting influence to Tiger Woods and said television ratings double whenever he plays. The teenager's record-breaking IPL rise could significantly reshape cricket's popularity and economic landscape, according to the Rajasthan Royals head coach."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-3rd-odi-live-score-ind-vs-sl-match-3064685-2026-12-19",
-      "headline": "IND vs SL 3rd ODI Live: Jasprit Bumrah's double-whammy puts India in front India vs Sri Lanka 3rd ODI Live Updates: Sri Lanka (124/3 in 25 ov), Jasprit Bumrah turns up at the Narendra Modi Stadium. He gets rid of both Pathum Nissanka and Pavan Rathnayake right after the drinks break to put India back in control."
+      "headline": "3rd ODI Live: Kohli nears century as India in control of 312 chaseIndia vs Sri Lanka 3rd ODI Live Updates: IND (279/1 in 42 ovs), Virat Kohli is nearing yet another century as India are closing in on chasing down 312 in Ahmedabad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-fifth-consecutive-test-century-adelaide-oval-kisses-turf-3064651-2026-12-19",
-      "headline": "Watch: Head kisses Adelaide turf after hitting 5th straight hundred at venue Travis Head celebrated his fifth consecutive Test century at Adelaide Oval by kissing the turf of his home ground during the 2nd Test against New Zealand. The Australia batter joined Kane Williamson in an elite list and continued his remarkable run at his home ground with a 151-run knock."
+      "headline": "Watch: Head kisses Adelaide turf after hitting 5th straight hundred at venueTravis Head celebrated his fifth consecutive Test century at Adelaide Oval by kissing the turf of his home ground during the 2nd Test against New Zealand. The Australia batter joined Kane Williamson in an elite list and continued his remarkable run at his home ground with a 151-run knock."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/harmanpreet-kaur-batting-himanshu-chawla-exclusive-interview-india-3064524-2026-12-19",
-      "headline": "Himanshu bhaiya: The man helping Harmanpreet Kaur rediscover her magic Speaking to India Today, former Punjab cricketer Himanshu Chawla opened up about his three-year association with Harmanpreet Kaur and how he helped the Indian batter rediscover her natural attacking instincts and become the best version of herself."
+      "headline": "Himanshu bhaiya: The man helping Harmanpreet Kaur rediscover her magicSpeaking to India Today, former Punjab cricketer Himanshu Chawla opened up about his three-year association with Harmanpreet Kaur and how he helped the Indian batter rediscover her natural attacking instincts and become the best version of herself."
     },
     {
       "sentiment": "positive",
@@ -410,61 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/ocean-gold-yacht-race-2027-nethra-kumanan-indian-sailing-calendar-3064455-2026-12-18",
       "headline": "Nethra Kumanan backs Ocean Gold Yacht Race to boost India's sailing ecosystemNethra Kumanan believes the Ocean Gold Yacht Race can help strengthen India's sailing ecosystem by encouraging wider participation, creating more domestic racing opportunities and showcasing the country's coastline."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/ferrari-matteo-togninalli-exit-fred-vasseur-departure-2027-f1-season-3064433-2026-12-18",
-      "headline": "Ferrari's 2026 exodus continues as track engineering chief Togninalli exitsFerrari's off-track reshuffle continues as head of track engineering Matteo Togninalli exits after nearly 20 years with the team, days after Fred Vasseur's departure, leaving the Italian outfit facing major changes ahead of the 2027 F1 season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-eyes-odi-century-sixes-india-sri-lanka-decider-ahmedabad-3064427-2026-12-18",
-      "headline": "Rohit Sharma eyes unique ODI record that no Indian cricketer has ever achievedIND vs SL, 3rd ODI: Rohit Sharma is chasing three major milestones in the final ODI against Sri Lanka, including becoming the first Indian batter to score centuries in all three matches of a bilateral ODI series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/2027-odi-world-cup-south-africa-tourism-pitch-indian-cricket-fans-3064353-2026-12-18",
-      "headline": "Come for cricket, stay for South Africa: The big 2027 invitation to Indian fansSouth Africa is rolling out the welcome mat for Indian fans ahead of the 2027 ODI World Cup, hoping to turn cricket tourism into a bigger opportunity despite challenges around flights, costs and connectivity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/psl-vs-ipl-mohsin-naqvi-rejects-political-angle-overseas-player-tussle-3064401-2026-12-18",
-      "headline": "No other angle: Mohsin Naqvi responds to PSL vs IPL player tug of warPakistan Cricket Board chief Mohsin Naqvi has played down the PSL-IPL tussle for overseas players, insisting that there is no political angle to the situation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/jeppe-tinna-ludvigsen-to-coach-pv-sindhu-ayush-shetty-bengaluru-3x15-format-la-olympics-3064387-2026-12-18",
-      "headline": "World title-winning duo to lead PV Sindhu, Ayush Shetty's LA Olympics bidJeppe and Tinna Ludvigsen, coaches of France's mixed doubles world champions, will train P V Sindhu, Ayush Shetty and other shuttlers in Bengaluru ahead of the new 3x15 format and the 2028 LA Olympics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-player-exodus-ben-stokes-mark-wood-psl-big-bash-rival-leagues-3064332-2026-12-18",
-      "headline": "Ben Stokes understands IPL owners' frustration but says players have reasons to quitThe IPL faces growing competition from shorter T20 leagues as players weigh money, family time and workload. KKR's new buy Ben Stokes understands franchise owners' frustration over withdrawals, while Mark Wood believes rival tournaments are changing the choices available to cricketers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/u19-womens-asia-cup-india-beat-bangladesh-semifina-face-sri-lanka-final-3064301-2026-12-18",
-      "headline": "India blow away Bangladesh, set up U19 Women's Asia Cup final against Sri LankaDefending champions India hammered Bangladesh by 55 runs to storm into the U19 Women's Asia Cup final, where they will face Sri Lanka. Pakistan's six-wicket defeat against Sri Lanka earlier in the day ruled out an India-Pakistan final."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-india-2027-odi-world-cup-plans-bumrah-bahutule-3064269-2026-12-18",
-      "headline": "Mohammed Siraj firmly in World Cup plans as India keep bowling options openIND vs SL: Mohammed Siraj remains firmly in India's plans for the 2027 ODI World Cup, with bowling coach Sairaj Bahutule backing the experienced pacer as the team continues to assess options and combinations ahead of the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-ruturaj-gaikwad-ind-vs-sl-3rd-odi-ahmedabad-press-conference-3064264-2026-12-18",
-      "headline": "Doors still open for Shreyas Iyer, Ruturaj Gaikwad in India's ODI plansShreyas Iyer and Ruturaj Gaikwad remain in India's ODI plans, with coach Sairaj Bahutule confirming both will get opportunities in the Zimbabwe series and upcoming assignments as India assess combinations ahead of the 2027 World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/ind-vs-sl-3rd-odi-ahmedabad-press-conference-sairaj-bahutule-3064248-2026-12-18",
-      "headline": "Both Jadeja and Axar are in ODI World Cup plans: Spin-bowling coach BahutuleIndia vs Sri Lanka, 3rd ODI: Speaking to the press on the eve of the series finale in Ahmedabad, spin-bowling coach Sairaj Bahutule said both Ravindra Jadeja and Axar Patel are in India's scheme of things in the lead-up to the World Cup next year. He also said the door is not closed on Shreyas Iyer, who lost his No. 4 spot to Ishan Kishan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/monkey-gatecrashes-track-asia-cup-delhi-igi-stadium-cycling-3064184-2026-12-18",
-      "headline": "Monkey gatecrashes Track Asia Cup cycling event at Delhi's IGI Stadium: WatchA rhesus macaque gatecrashed the Track Asia Cup cycling event at Delhi's Indira Gandhi Indoor Stadium, making its way into the spectator stands where school students were seated. Security personnel escorted the monkey away. No one was harmed."
     }
   ],
   "education": [
@@ -559,7 +559,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
