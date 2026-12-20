@@ -104,8 +104,33 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-telugu-10-rohit-naidu-reported-finale-snub-lawyer-claim-3065398-2026-12-20",
+      "headline": "Bigg Boss Telugu 10: Rohit Naidu's reported finale snub sparks online chatter Reports suggest Rohit Naidu Patnam has declined an invitation to attend the grand finale. Now, fans are circulating claims about an alleged exchange with the show's team, while others are dismissing them as speculation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/shah-rukh-khans-king-crosses-rs-16-crore-in-advance-sales-trails-jawan-and-dunki-3065358-2026-12-20",
+      "headline": "Shah Rukh Khan's King crosses Rs 16 crore in advance sales, trails Jawan and Dunki Shah Rukh Khan's action thriller King has crossed Rs 16 crore in advance bookings ahead of its December 24 release. Directed by Siddharth Anand, the film has sold 4.35 lakh tickets, with NCR leading city-wise sales."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-tamil-telugu-finale-2026-live-updates-winner-runner-up-voting-results-ttf-vasan-jason-kaushi-thrigun-mukesh-3065386-2026-12-20",
+      "headline": "Bigg Boss Tamil, Telugu finale: Vijay Sethupathi, Nagarjuna to announce winners Bigg Boss Tamil and Telugu Grand Finale Live Updates: Vijay Sethupathi and Nagarjuna will announce the winner of Bigg Boss Tamil and Bigg Boss Telugu 10 on Vijay Television and Star Maa, respectively. Follow the live coverage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/who-owns-jalsa-ramola-alleges-fraudulent-transfer-of-big-bs-bungalow-to-jaya-3065317-2026-12-20",
+      "headline": "Who owns Jalsa? Ramola alleges 'fraudulent' transfer of Big B's bungalow to Jaya Amitabh Bachchan's former sister-in-law Ramola has alleged a fraudulent transfer of his Mumbai bungalow, Jalsa, to Jaya Bachchan. She has challenged the 1993 gift deed used to transfer the property."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/the-chainsmokers-drew-taggart-hit-by-drone-at-gurugram-gig-organisers-say-sorry-3065248-2026-12-20",
+      "headline": "The Chainsmokers' Drew Taggart hit by drone at Gurugram gig, organisers say sorry The Chainsmokers' Drew Taggart was hit by a drone during the duo's performance at the Indian Sneaker Festival in Gurugram. The festival organisers have apologised for the incident."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/diljit-dosanjh-dances-with-fans-father-at-kolkata-concert-video-goes-viral-3065232-2026-12-20",
-      "headline": "Diljit Dosanjh dances with fan's father at Kolkata concert, video goes viral Punjabi actor-singer Diljit Dosanjh invited a fan's father on stage and danced with him at his Kolkata concert. The viral moment fulfilled his wish amid heightened security at the venue."
+      "headline": "Fan's father manifests a dance with Diljit Dosanjh, gets his wish at Kolkata show Punjabi actor-singer Diljit Dosanjh invited a fan's father on stage and danced with him at his Kolkata concert. The viral moment fulfilled his wish amid heightened security at the venue."
     },
     {
       "sentiment": "negative",
@@ -171,113 +196,88 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/singer-guru-randhawa-says-firing-outside-his-village-home-cannot-shake-his-love-for-punjab-and-india-3064771-2026-12-19",
       "headline": "Guru Randhawa refuses to be shaken by gunfire outside his Punjab home Punjabi singer Guru Randhawa has reacted after unidentified men fired shots outside his home in Punjab's Gurdaspur district. He said the incident would not weaken his love for Punjab and India and urged people not to politicise his patriotism."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/she-was-like-a-daughter-nagarjuna-on-naga-chaitanya-samantha-ruth-prabhu-divorce-3064717-2026-12-19",
-      "headline": "She was like a daughter: Nagarjuna on Naga Chaitanya-Samantha Ruth Prabhu divorce Actor Nagarjuna Akkineni opened up about the emotional impact of his son Naga Chaitanya's divorce from actor Samantha Ruth Prabhu. He also criticised the media coverage of their separation during a conversation with actor Chiranjeevi on Megaverse."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ammy-virk-escapes-delhi-traffic-gives-metro-passengers-an-impromptu-concert-3064684-2026-12-19",
-      "headline": "Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert Singer Ammy Virk performed Punjabi songs for passengers aboard a crowded Delhi Metro coach. The traffic-beating journey turned into an impromptu concert for commuters."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-india-box-office-day-2-four-records-fall-gross-tops-rs-200-crore-3064664-2026-12-19",
-      "headline": "Avengers Doomsday India box office Day 2: 4 records fall, gross tops Rs 200 crore Avengers: Doomsday, starring Robert Downey Jr, continued its strong run at the Indian box office on Day 2. The Marvel film set four new records and surpassed several major Hollywood titles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/arshad-warsi-calls-golmaal-his-pension-plan-at-trailer-launch-it-doesnt-stop-3064641-2026-12-19",
-      "headline": "It doesn't stop: Arshad Warsi calls Golmaal his pension plan at trailer launch Actor Arshad Warsi called Golmaal his pension plan and praised co-star Ajay Devgn's comic timing in the fifth film. Golmaal 5 is slated to release in theatres on January 8."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/diljit-dosanjhs-kolkata-concert-gets-bomb-threats-security-tightened-3064638-2026-12-19",
-      "headline": "Bomb threat at Kolkata stadium, Bengal CM's home ahead of Diljit's concert today Actor-singer Diljit Dosanjh's Kolkata concert has prompted heightened security after bomb threat emails targeted the event and key locations in West Bengal. Police have increased deployment at Salt Lake Stadium and announced traffic restrictions ahead of the December 19 show."
     }
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/priyanka-gandhi-vadra-calls-1984-anti-sikh-riots-horrible-wrong-3065379-2026-12-20",
+      "headline": "1984 anti-Sikh riots horrible: Priyanka says they should never have happenedDescribing the 1984 anti-Sikh riots as \"absolutely wrong\", Priyanka Gandhi recalled her last interaction with Indira Gandhi and how Rahul broke the news of their grandmother's shooting to her."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/chinakuri-mine-blast-asansol-west-bengal-35-bodies-recovered-army-divers-tackle-flooding-42-dead-six-arrested-3065168-2026-12-20",
-      "headline": "Rescuers reach deepest point of Bengal mine blast site; 35 bodies recovered so farRescuers reached the bottommost point of the Chinakuri Number 3 mine and recovered another body. Flooding continues to impede the eighth-day search as six accused face negligence charges."
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20",
+      "headline": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophyIndia's U19 women's team continued the country's stance of refusing to collect trophies from Mohsin Naqvi after winning the Asia Cup. The move follows similar incidents involving India's men's and senior women's teams since 2025."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/uk-news/story/grooming-gangs-held-children-gunpoint-forced-them-dig-their-own-graves-uk-whistleblower-alleges-torture-horrifying-details-3065228-2026-12-20",
-      "headline": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probeJayne Senior told a national inquiry that grooming gangs tortured children while authorities repeatedly failed to act. Her evidence renewed scrutiny of institutional failures, safeguarding practices and official reluctance to confront ethnicity."
+      "headline": "Made to dig own graves: Horrifying details in UK grooming gang probeJayne Senior told a national inquiry that grooming gangs tortured children while authorities repeatedly failed to act. Her evidence renewed scrutiny of institutional failures, safeguarding practices and official reluctance to confront ethnicity."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/jd-vance-americafest-speech-arithmetic-remark-online-ridicule-3065220-2026-12-20",
-      "headline": "JD Vance's 'one step back, three steps forward' remark sparks online trollingUS Vice President JD Vance tried to turn Republican setbacks into a story of resilience. But one line from his speech has opened the floodgates to online mockery, with social media users turning his three-steps-forward formula into four steps back."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mamata-banerjee-brother-babun-opens-tea-stall-near-her-kolkata-home-kalighat-says-jhal-muri-next-abhishek-banerjee-family-feud-3065171-2026-12-20",
-      "headline": "Mamata Banerjee's brother Babun opens tea stall near her home, says jhalmuri nextBabun Banerjee opened Kaka Tea Stall near Mamata Banerjee's Kolkata residence and aimed barbs at nephew Abhishek Banerjee. The venture has returned the family's strained relations to public view while signalling Babun's small-business plans."
+      "url": "https://www.indiatoday.in/technology/this-week-in-ai/story/red-lights-flashing-lamps-going-out-and-5-predictions-for-ai-in-2027-3065321-2026-12-20",
+      "headline": "Red lights flashing, lamps going out. And 5 predictions for AI in 20272026 turned out to be a monumental year for AI. But I have a feeling that 25 years from now when people look back, they will find 2027 to be the year when it all began \u2014 the boom or the bust, the heaven or the hell, the effect of which will last decades."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sunday-special/story/indian-wedding-gorilla-trend-viral-pranks-costume-sales-performer-jobs-itspc-3064032-2026-12-20",
-      "headline": "The latest wedding flex? Getting a gorilla to embarrass the groomFrom wedding dance floors to viral Instagram Reels, men in gorilla suits are giving a whole new meaning to the term 'party animal'. What some dismiss as cringe has grown into a business of its own. And the trend is helping young Indians earn a living and spawning an entire industry around gorilla costumes."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/jaipur/story/jaipur-hotel-bathtub-man-pushed-woman-rajasthan-civic-leader-affair-row-fight-arrested-3065027-2026-12-19",
-      "headline": "Ex-MLA's son drowns after girlfriend pins him down in bathtub at Jaipur 5-starA municipal deputy chairman from Rajasthan was found dead in a Jaipur five-star hotel bathtub after an altercation with his girlfriend over his alleged affair with another woman. Police have arrested the victim's girlfriend."
+      "headline": "No, it's not Planet of the Apes. It's just an Indian weddingFrom wedding dance floors to viral Instagram Reels, men in gorilla suits are giving a whole new meaning to the term 'party animal'. What some dismiss as cringe has grown into a business of its own. And the trend is helping young Indians earn a living and spawning an entire industry around gorilla costumes."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
-      "headline": "BCCI, govt accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraudFraudsters siphoned off Rs 92.54 crore from multiple accounts at Bank of Maharashtra, including one belonging to the BCCI, in a cyberattack between December 14 and 17. Pune Cyber Police have registered an FIR and are investigating the case."
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/h1b-visa-uncertainty-us-tech-layoffs-14000-indian-tech-professionals-returned-home-from-us-in-2026-3065444-2026-12-20",
+      "headline": "Is Trump killing H-1B dream? Why 14,000 Indian tech talent returned home in 2026Indian technology professionals are returning from the US amid H-1B uncertainty and layoffs. India's expanding GCC sector is offering multinational roles closer to home."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/agra/story/agra-jeweller-fights-off-armed-robbers-video-surfaces-uttar-pradesh-3065198-2026-12-20",
-      "headline": "Caught on CCTV: Agra jeweller grabs gun pointed at him, fights off armed robbersAs soon as they entered the showroom, one of the robbers pointed a country-made pistol at the jeweller, Saurabh Verma, who was sitting at the counter. He, however, grabbed the gun and confronted the perpetrators."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-ending-explained-battleworld-tony-stark-post-credits-scenes-3063977-2026-12-20",
-      "headline": "Avengers Doomsday ending explained: Doom wins, Battleworld rises. What's next?Doctor Doom defeats the Avengers, X-Men and Fantastic Four, creating a new world where he rules as God Emperor. From Thor's shocking death and Steve Rogers' fate to the credits scenes, here's what the ending means for Avengers: Secret Wars."
+      "url": "https://www.indiatoday.in/elections/assembly/story/punjab-extortion-calls-amritpal-singh-outfit-ransom-promise-ajaypal-singh-assembly-polls-3065408-2026-12-20",
+      "headline": "Got ransom call? We'll pay: Waris Punjab De leader's unusual poll pitch to tradersWaris Punjab De leader Ajaypal Singh promised to shield traders from gangster extortion, saying the outfit will pay if they receive ransom calls. He later clarified that the remark meant the party would eliminate the gangster menace, not pay ransoms."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/asansol-chinakuri-coal-mine-blast-rescue-operation-live-updates-day-eight-west-bengal-undergound-explosion-death-toll-suvendu-adhikari-eastern-coalfields-limited-3065126-2026-12-20",
-      "headline": "Live: Army divers join Asansol mine rescue ops as hopes for survivors fadeAsansol Mine Blast Live Updates: The rescue operation at the blast-hit Chinakuri coal mine in West Bengal's Asansol entered its eighth day on Sunday, with Indian Army divers joining Mine Rescue Teams in search operations underground as flooding hampers operations. A total of 130 Mine Rescue Teams have worked underground since the incident. Four teams are currently deployed inside the mine, while four remain on standby at the surface. The installation of a pump inside the mine is also underway with the assistance of Army personnel. Meanwhile, Chief Minister Suvendu Adhikari visited injured workers at an Asansol hospital, reviewed their treatment and announced financial assistance of Rs 5 lakh for each affected family. ECL has also appointed two nodal officers per family to coordinate assistance, including accommodation, hospital visits, DNA sampling and last rites."
+      "url": "https://www.indiatoday.in/india/story/bihar-engineer-disproportionate-assets-svu-rs-4-71-crore-properties-3065341-2026-12-20",
+      "headline": "Noida flat, Nainital house: Bihar engineer's assets found 86% above known incomeThe Bihar Special Vigilance Unite searched locations linked to engineer Manoj Kumar after registering a disproportionate assets case. Investigators say the assets identified are 86.52 per cent above his legitimate income."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-angry-virat-kohli-fans-ahmedabad-century-viral-video-3065140-2026-12-20",
-      "headline": "Gautam Gambhir loses cool after fans chant Kohli's name near dressing roomGautam Gambhir appeared to react sharply to a spectator during Virat Kohli's Ahmedabad century. The viral clip renewed attention on their closely scrutinised equation."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/who-owns-jalsa-ramola-alleges-fraudulent-transfer-of-big-bs-bungalow-to-jaya-3065317-2026-12-20",
+      "headline": "Who owns Jalsa? Ramola alleges 'fraudulent' transfer of Big B's bungalow to JayaAmitabh Bachchan's former sister-in-law Ramola has alleged a fraudulent transfer of his Mumbai bungalow, Jalsa, to Jaya Bachchan. She has challenged the 1993 gift deed used to transfer the property."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-psl-offer-multan-sultans-biggest-franchise-deal-ipl-reports-3065128-2026-12-20",
-      "headline": "Rs 69 crore per year: PSL team makes Travis Head an outrageous offerThe Pakistan Super League's pursuit of IPL-linked players has taken another significant turn, with Multan Sultans reportedly offering Travis Head a record-breaking contract. The proposed deal would dwarf Mitchell Marsh's lucrative agreement with Hyderabad Kingsmen."
+      "url": "https://www.indiatoday.in/world/story/bangladesh-clashes-sheikh-hasina-alleges-massacre-disputes-death-toll-ptag-3065334-2026-12-20",
+      "headline": "Jallianwala Bagh-like massacre: Hasina slams Bangladesh govt after 8 dead in clashesOusted Bangladesh PM Sheikh Hasina compared the crackdown on Awami League supporters to the Jallianwala Bagh massacre after eight people were killed in clashes with security forces."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-summons-pakistani-diplomat-after-intruder-attacks-bsf-patrol-along-punjab-border-3065279-2026-12-20",
+      "headline": "India summons Pak diplomat after intruder attacks BSF patrol along Punjab borderIndia summoned a senior Pakistani diplomat after an armed intruder crossed 180 metres into Indian territory and opened fire on a BSF patrol. The MEA also flagged Pakistan Rangers' refusal to identify the deceased or accept his body."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/featurephilia/story/iim-calcutta-journey-prabhat-kumar-ayodhya-cat-scholarships-placement-finance-journey-my-iim-my-story-3064726-2026-12-20",
-      "headline": "He lost his father during MBA. How IIM Calcutta helped him move forwardHandcrafted ByOur Editors From Goldman Sachs and Bank of America interview shortlists to late-night hostel conversations and seeking Monty's blessings before placements, Prabhat Kumar experienced the many sides of life at IIM Calcutta. He reached Joka before turning 20, but his MBA journey brought both personal challenges and memories he will always cherish."
+      "headline": "No CAT coaching, 99.05 percentile: How he made it to IIM Calcutta at 19From Goldman Sachs and Bank of America interview shortlists to late-night hostel conversations and seeking Monty's blessings before placements, Prabhat Kumar experienced the many sides of life at IIM Calcutta. He reached Joka before turning 20, but his MBA journey brought both personal challenges and memories he will always cherish."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/brazil-reporter-robbed-live-on-air-thiefs-face-caught-on-camera-as-he-flees-3065186-2026-12-20",
-      "headline": "Brazil reporter robbed live on air, thief's face caught on camera as he fleesA reporter in Brazil was robbed of her phone during a live broadcast, but the camera kept rolling and captured the thief's face as he fled."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/keerthana-temple-row-bjp-accuses-tvk-cadre-of-press-intimidation-3065138-2026-12-20",
-      "headline": "Tamil Nadu Minister alleges harassment by journalist at temple, BJP targets TVKA temple visit by Tamil Nadu Minister Keerthana has erupted into a political storm, with the minister alleging intimidation by a journalist, reporters accusing her supporters of assault and threats, and the BJP charging TVK cadre with targeting the media."
+      "url": "https://www.indiatoday.in/lifestyle/food/story/south-indian-food-is-having-a-moment-in-delhi-and-its-more-than-just-dosa-3065314-2026-12-20",
+      "headline": "South Indian food is having a moment in Delhi, and it's more than just dosaSouth Indian restaurants in Delhi are moving beyond dosa and idli, bringing regional cuisines, traditional recipes, coastal seafood, meat dishes and contemporary dining experiences to the capital."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-gautam-gambhir-handshake-ahmedabad-odi-century-sri-lanka-3065064-2026-12-19",
-      "headline": "Virat Kohli, Gautam Gambhir end 2026 with a brief handshake, little eye contactIND vs SL, 3rd ODI: Virat Kohli's contrasting celebrations in Visakhapatnam and Ahmedabad reflected two different approaches, as he followed his fiery 136 with a composed unbeaten 107 in India's series-clinching win over Sri Lanka."
+      "url": "https://www.indiatoday.in/india/story/asansol-chinakuri-coal-mine-blast-rescue-operation-live-updates-day-eight-west-bengal-undergound-explosion-death-toll-suvendu-adhikari-eastern-coalfields-limited-3065126-2026-12-20",
+      "headline": "Live: Grief and anger mount over Asansol mine blast; nearly 15 still trappedAsansol Mine Blast Live Updates: The rescue operation at the blast-hit Chinakuri coal mine in West Bengal's Asansol entered its eighth day on Sunday, with Indian Army divers joining Mine Rescue Teams in search operations underground as flooding hampers operations. A total of 130 Mine Rescue Teams have worked underground since the incident. Four teams are currently deployed inside the mine, while four remain on standby at the surface. The installation of a pump inside the mine is also underway with the assistance of Army personnel. Meanwhile, Chief Minister Suvendu Adhikari visited injured workers at an Asansol hospital, reviewed their treatment and announced financial assistance of Rs 5 lakh for each affected family. ECL has also appointed two nodal officers per family to coordinate assistance, including accommodation, hospital visits, DNA sampling and last rites."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-sanjay-yaduvanshi-bjp-attack-gun-lyrics-3065360-2026-12-20",
+      "headline": "Katta hamara, supply hamari: BJP targets Akhilesh Yadav over singer's viral songThe BJP asked Akhilesh Yadav if he endorsed a song purportedly glorifying gun culture and political patronage by Sanjay Yaduvanshi, a singer he had earlier backed following police action."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-food-safety-inspections-four-mall-food-units-california-burrito-kfc-storage-suspended-3065240-2026-12-20",
+      "headline": "California Burrito, KFC outlets shut in Bengaluru malls as FDA finds lapsesA two-day food safety inspection drive across Bengaluru malls has led to the temporary suspension of four outlets, including California Burrito and KFC, after officials detected excessive cooking oil contamination and serious hygiene and food storage violations."
     },
     {
       "sentiment": "positive",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/how-the-samosa-conquered-the-world-3065005-2026-12-20",
-      "headline": "How the samosa conquered the worldFrom the caravan routes of Central Asia and the imperial kitchens of medieval India to the cafes of Lisbon and the supermarkets of North America, the humble snack has accomplished what few empires could."
+      "url": "https://www.indiatoday.in/india/story/chennai-white-tiger-cubs-born-vandalur-zoo-after-six-year-gap-ptag-3064954-2026-12-19",
+      "headline": "2 white tiger cubs born at Chennai zoo after 6-year gap, visitors to get live feedArignar Anna Zoological Park has welcomed two healthy white tiger cubs. Their birth strengthens the zoo's conservation programme and introduces technology-enabled viewing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uddhav-thackeray-sharad-pawar-ncp-sp-mva-maharashtra-split-delimitation-bill-3064944-2026-12-19",
-      "headline": "Day after Amit Shah meets Pawar, Uddhav hints at ending ties with NCP (SP)Uddhav Thackeray said there was strong resentment within the Shiv Sena (UBT) over Sharad Pawar's support for the delimitation legislation and urged the Congress to decide the NCP (SP)'s future in the Maha Vikas Aghadi."
+      "url": "https://www.indiatoday.in/sports/cricket/story/glenn-phillips-rejects-psl-deal-gujarat-titans-ipl-contract-3065437-2026-12-20",
+      "headline": "Honouring contracts: Glenn Phillips reveals he rejected PSL offer to stick with IPLGlenn Phillips revealed he turned down a Pakistan Super League (PSL) deal to honour his commitment to Gujarat Titans in the IPL, saying the franchise's assurance of retention made it only right to respect the contract."
     },
     {
       "sentiment": "positive",
@@ -306,8 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/science-of-sound/story/golconda-fort-clap-sound-mystery-acoustics-hyderabad-clapping-portico-bala-hisar-ncert-science-of-sound-3065108-2026-12-20",
-      "headline": "Golconda's ancient alarm: Can one clap really reach the top of the fort?Legend says a guard's single clap at Golconda Fort's gate could warn the sultan on the hilltop. Here is what physics says about Hyderabad's most famous echo"
+      "url": "https://www.indiatoday.in/trending-news/story/foreigner-says-11-passport-checks-made-her-cry-mumbai-airport-cites-security-rules-3065236-2026-12-20",
+      "headline": "Foreigner says 11 passport checks made her cry, Mumbai airport cites security rulesA foreign traveller broke down in tears while transferring from an international to a domestic flight at Mumbai airport, claiming she had to show her passport 11 times, walk long distances and recheck her luggage."
     },
     {
       "sentiment": "positive",
@@ -316,11 +316,56 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/with-amca-india-dreams-of-a-stealth-fighter-but-can-it-build-its-engine-iaf-drdo-kaveri-3065088-2026-12-20",
-      "headline": "With AMCA, India dreams of a stealth fighter. But can it build its engine?India is preparing to develop the AMCA while seeking an indigenous fighter-class engine. Success requires sustained investment in advanced materials, precision manufacturing, testing infrastructure and specialised talent."
+      "url": "https://www.indiatoday.in/india/story/mamata-banerjee-brother-babun-opens-tea-stall-near-her-kolkata-home-kalighat-says-jhal-muri-next-abhishek-banerjee-family-feud-3065171-2026-12-20",
+      "headline": "Mamata Banerjee's brother Babun opens tea stall near her home, says jhalmuri nextBabun Banerjee opened Kaka Tea Stall near Mamata Banerjee's Kolkata residence and aimed barbs at nephew Abhishek Banerjee. The venture has returned the family's strained relations to public view while signalling Babun's small-business plans."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/glenn-phillips-rejects-psl-deal-gujarat-titans-ipl-contract-3065437-2026-12-20",
+      "headline": "Honouring contracts: Glenn Phillips reveals he rejected PSL offer to stick with IPL Glenn Phillips revealed he turned down a Pakistan Super League (PSL) deal to honour his commitment to Gujarat Titans in the IPL, saying the franchise's assurance of retention made it only right to respect the contract."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20",
+      "headline": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy India's U19 women's team continued the country's stance of refusing to collect trophies from Mohsin Naqvi after winning the Asia Cup. The move follows similar incidents involving India's men's and senior women's teams since 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/james-anderson-joe-root-break-sachin-tendulkar-test-run-record-3065378-2026-12-20",
+      "headline": "Joe Root will 100 percent go past Sachin Tendulkar's record: James Anderson James Anderson believes Joe Root will surpass Sachin Tendulkar's record of 15,921 Test runs within the next 18 months. Root is currently second on the all-time list after scoring his 42nd Test century against South Africa."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/arsh-rana-khelo-india-youth-games-2026-25m-rapid-fire-pistol-gold-exclusive-3065370-2026-12-20",
+      "headline": "For the love of dhamaka: Arsh Rana shoots gold at Khelo India Youth Games Arsh Rana won gold in the men's youth 25m rapid fire pistol event at the Khelo India Youth Games 2026. The 17-year-old from Rohtak loves Bollywood action films and big explosions, but has an Olympic gold medal firmly in his sights."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/nikhat-zareen-54kg-gold-national-boxing-championships-world-championships-qualification-3065391-2026-12-20",
+      "headline": "Nikhat leads India's charge, national champions seal World Championships spots Nikhat Zareen marked her return to the Indian boxing team with 54kg gold at the National Championships, beating Preeti Pawar 3-2 to secure a World Championships berth. Minakshi Hooda, Jaismine Lamboria and Arundhati Choudhary also qualified."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-fitness-injury-update-punjab-kings-ipl-2027-3065351-2026-12-20",
+      "headline": "Hardik Pandya nears full fitness, wary of pushing himself to avoid injury spell Hardik Pandya is 80-85 per cent fit but is taking a cautious approach to rehabilitation to avoid another injury setback. Punjab Kings bowling coach Paras Mhambrey is confident the all-rounder will be ready for the IPL."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-new-zealand-2nd-test-351-run-target-mitchell-starc-injury-3065306-2026-12-20",
+      "headline": "Injury-hit Australia given stiff 351-run target as New Zealand eye rare win New Zealand set Australia a challenging 351-run target in the second Test at Adelaide Oval as they eye their first Test win over their neighbours since 2011. Injury concerns over Mitchell Starc and Alex Carey add to Australia's challenge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-kamlesh-jain-farewell-impact-player-award-india-physio-ind-vs-sl-3065291-2026-12-20",
+      "headline": "Departing India physio hands Kohli impact player award, gets emotional message Departing India physio Kamlesh Jain presented Virat Kohli with the Impact Player of the Series award after the Sri Lanka series and received a heartfelt thank-you from the star batter. Jain also revealed details of Kohli's meticulous fitness and recovery routine."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/bcci-says-bank-of-maha-reversed-rs-392-crore-after-cyber-fraudsters-gained-access-to-account-3065249-2026-12-20",
+      "headline": "BCCI says Bank of Maharashtra reversed Rs 3.92 crore after cyber fraud case The BCCI has confirmed it suffered no financial loss after a cyber fraud targeting Bank of Maharashtra. The bank has reversed Rs 3.92 crore debited from the board's account, while an investigation into the security breach is underway."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kusal-mendis-psl-noc-sri-lanka-cricket-stricter-rules-ipl-auction-3065233-2026-12-20",
@@ -329,47 +374,47 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/premier-league-manchester-united-vs-arsenal-matheus-cunha-3065222-2026-12-20",
-      "headline": "Arsenal clash a chance for Manchester United to turn around season: Cunha Matheus Cunha believes Manchester United's clash against Premier League leaders Arsenal offers a chance to change their season. The Brazilian has urged his teammates to stick together, take responsibility and focus on rediscovering their best form."
+      "headline": "Arsenal clash a chance for Manchester United to turn around season: CunhaMatheus Cunha believes Manchester United's clash against Premier League leaders Arsenal offers a chance to change their season. The Brazilian has urged his teammates to stick together, take responsibility and focus on rediscovering their best form."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/roger-federer-tweener-stan-wawrinka-farewell-exhibition-andy-murray-3065199-2026-12-20",
-      "headline": "Watch: Federer turns back clock with tweener shot during Wawrinka farewell Roger Federer rolled back the years with an iconic tweener during Stan Wawrinka's farewell exhibition in Switzerland. Federer reunited with Wawrinka, Andy Murray and Gael Monfils for a nostalgic night celebrating the Swiss star's illustrious career."
+      "headline": "Watch: Federer turns back clock with tweener shot during Wawrinka farewellRoger Federer rolled back the years with an iconic tweener during Stan Wawrinka's farewell exhibition in Switzerland. Federer reunited with Wawrinka, Andy Murray and Gael Monfils for a nostalgic night celebrating the Swiss star's illustrious career."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-build-up-bigger-than-main-event-trades-psl-signings-is-this-conversation-helpful-so-far-3065181-2026-12-20",
-      "headline": "IPL auction: When the build-up proved bigger than the main event The IPL mini-auction in Goa delivered record bids and a few eye-catching buys, but much of the real drama had unfolded before the bidding began. From high-profile trades and overseas withdrawals to the PSL factor, the build-up proved bigger than the main event."
+      "headline": "IPL auction: When the build-up proved bigger than the main eventThe IPL mini-auction in Goa delivered record bids and a few eye-catching buys, but much of the real drama had unfolded before the bidding began. From high-profile trades and overseas withdrawals to the PSL factor, the build-up proved bigger than the main event."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-india-below-average-fielding-india-vs-sri-lanka-odi-series-win-3065164-2026-12-20",
-      "headline": "Shubman Gill unhappy with India's 'very below-average' fielding Shubman Gill criticised India's fielding after the hosts sealed a 2-1 ODI series win over Sri Lanka. Repeated dropped catches and misfields remain a concern before the 2027 ODI World Cup."
+      "headline": "Shubman Gill unhappy with India's 'very below-average' fieldingShubman Gill criticised India's fielding after the hosts sealed a 2-1 ODI series win over Sri Lanka. Repeated dropped catches and misfields remain a concern before the 2027 ODI World Cup."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/kinjal-thakor-khelo-india-long-jump-record-farm-labourers-daughter-wins-gold-3065155-2026-12-20",
-      "headline": "Kinjal Thakor: Once ridiculed in village, farmhand's daughter leaps into history Kinjal Thakor overcame village ridicule and financial hardship to become a Khelo India Youth Games record-holder. The 16-year-old long jumper's journey is one of family sacrifice, grassroots support and remarkable determination."
+      "headline": "Kinjal Thakor: Once ridiculed in village, farmhand's daughter leaps into historyKinjal Thakor overcame village ridicule and financial hardship to become a Khelo India Youth Games record-holder. The 16-year-old long jumper's journey is one of family sacrifice, grassroots support and remarkable determination."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-angry-virat-kohli-fans-ahmedabad-century-viral-video-3065140-2026-12-20",
-      "headline": "Gautam Gambhir loses cool after fans chant Kohli's name near dressing room Gautam Gambhir appeared to react sharply to a spectator during Virat Kohli's Ahmedabad century. The viral clip renewed attention on their closely scrutinised equation."
+      "headline": "Gautam Gambhir loses cool after fans chant Kohli's name near dressing roomGautam Gambhir appeared to react sharply to a spectator during Virat Kohli's Ahmedabad century. The viral clip renewed attention on their closely scrutinised equation."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-psl-offer-multan-sultans-biggest-franchise-deal-ipl-reports-3065128-2026-12-20",
-      "headline": "Rs 69 crore per year: PSL team makes Travis Head an outrageous offer The Pakistan Super League's pursuit of IPL-linked players has taken another significant turn, with Multan Sultans reportedly offering Travis Head a record-breaking contract. The proposed deal would dwarf Mitchell Marsh's lucrative agreement with Hyderabad Kingsmen."
+      "headline": "Rs 69 crore per year: PSL team makes Travis Head an outrageous offerThe Pakistan Super League's pursuit of IPL-linked players has taken another significant turn, with Multan Sultans reportedly offering Travis Head a record-breaking contract. The proposed deal would dwarf Mitchell Marsh's lucrative agreement with Hyderabad Kingsmen."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-psl-vs-ipl-aca-challenges-lucknow-super-giants-ipl-contract-3065124-2026-12-20",
-      "headline": "Mitchell Marsh free to ditch IPL for PSL, insists Australian players' body chief Mitchell Marsh's decision to leave the IPL for a record-breaking PSL contract has sparked a growing dispute between the two leagues. However, ACA chief Paul Marsh has defended the Australian all-rounder's choice, insisting he was free to explore other opportunities."
+      "headline": "Mitchell Marsh free to ditch IPL for PSL, insists Australian players' body chiefMitchell Marsh's decision to leave the IPL for a record-breaking PSL contract has sparked a growing dispute between the two leagues. However, ACA chief Paul Marsh has defended the Australian all-rounder's choice, insisting he was free to explore other opportunities."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-captaincy-india-vs-sri-lanka-series-2027-odi-world-cup-3065123-2026-12-20",
-      "headline": "Captain Shubman Gill proves he is the right man for 2027 ODI World Cup IND vs SL: Shubman Gill strengthened his case to lead India at the 2027 ODI World Cup, guiding the team to a 2-1 series victory over Sri Lanka. His tactical decisions, smart use of bowlers and match-winning partnership with Virat Kohli offered encouraging signs of his growth as captain."
+      "headline": "Captain Shubman Gill proves he is the right man for 2027 ODI World CupIND vs SL: Shubman Gill strengthened his case to lead India at the 2027 ODI World Cup, guiding the team to a 2-1 series victory over Sri Lanka. His tactical decisions, smart use of bowlers and match-winning partnership with Virat Kohli offered encouraging signs of his growth as captain."
     },
     {
       "sentiment": "positive",
@@ -420,51 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-adelaide-century-australia-new-zealand-second-test-3064868-2026-12-19",
       "headline": "Travis Head's 151 keeps Australia fighting in Adelaide TestTravis Head struck a record fifth consecutive Test century at the Adelaide Oval, but Australia were bowled out for 363 in reply to New Zealand's 384. The visitors carried a 46-run overall lead into Day 4."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/jwala-gutta-telangana-roundtable-badmiton-3064962-2026-12-19",
-      "headline": "All Indian federations should learn from BCCI on how to market sport: Jwala GuttaSpeaking at India Today's Telangana Roundtable in Hyderabad on Saturday, world championship medallist Jwala Gutta said other sports federations in India could learn from the BCCI's approach to promoting sport."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-rohit-sharma-21000-international-runs-fourth-indian-3064952-2026-12-19",
-      "headline": "Rohit Sharma becomes 4th Indian batter to complete 21,000 international runsRohit Sharma became the fourth Indian batter to cross 21,000 international runs during the third ODI against Sri Lanka. However, the opener missed out on a third consecutive century after falling for 25 in India's chase of 312."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-retirement-ricky-ponting-punjab-kings-no-contact-3064906-2026-12-19",
-      "headline": "Haven't heard from Marco Jansen since his IPL retirement: PBKS coach Ricky PontingRicky Ponting has revealed he has not heard directly from Marco Jansen since his IPL withdrawal, saying the South African's late decision left Punjab Kings scrambling to reshape their bowling attack."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/mohammed-azharuddin-telangana-roundtable-gautam-gambhir-3064869-2026-12-19",
-      "headline": "Azharuddin at Telangana Roundtable: Gautam Gambhir must learn to take criticismSpeaking at India Today's Telangana Roundtable in Hyderabad on Saturday, former India captain Mohammad Azharuddin criticised Gautam Gambhir's veiled digs at former cricketers, saying he needs to learn to take criticism in his stride. Azharuddin also spoke about the lack of consistent opportunities for Vaibhav Sooryavanshi in the senior national team."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-2nd-womens-odi-live-score-cape-town-smriti-mandhana-3064844-2026-12-19",
-      "headline": "2nd WODI Highlights: India hammer Proteas by 130 runs in Cape Town, win series 2-0IND vs SA, 2nd Women's ODI Highlights: India took a 2-0 lead in the 3-match series against the Proteas after winning the second ODI on Friday at the Newlands in Cape Town by 130 runs."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-comeback-jay-shah-hails-hard-work-odi-revival-3064829-2026-12-19",
-      "headline": "Hard work means Rohit Sharma: Jay Shah hails India star's comeback as an exampleJay Shah praised Rohit Sharma's perseverance during his address at a university convocation in Ahmedabad. The ICC chairman presented the batter's resurgence as an example of overcoming setbacks through sustained effort."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-2027-odi-world-cup-mohammed-azharuddin-3064769-2026-12-19",
-      "headline": "Vaibhav Sooryavanshi should play 2027 ODI World Cup, says Mohammad AzharuddinMohammed Azharuddin urged India to give Vaibhav Sooryavanshi consistent opportunities across white-ball formats. He said sustained backing could put the teenager in contention for the 2027 ODI World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-mohammad-azharuddin-telangana-roundtable-3064768-2026-12-19",
-      "headline": "Many don't want Gautam Gambhir as India's head coach: Mohammad AzharuddinSpeaking at India Today's Telangana Roundtable on Saturday, Mohammad Azharuddin questioned Gautam Gambhir's handling of criticism, calling his remarks about Sunil Gavaskar uncalled for."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-bcci-fan-experience-upgrade-13-venues-3064745-2026-12-19",
-      "headline": "BCCI promises major fan experience upgrade across all 13 IPL 2027 venuesThe BCCI will upgrade spectator facilities across all 13 venues hosting IPL 2027. The initiative prioritises general-stand fans while supporting the league's twentieth-anniversary celebrations."
     }
   ],
   "education": [
@@ -494,12 +494,12 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/elections/lok-sabha/story/arvind-kejriwal-interview-on-succession-war-bjp-pm-modi-amit-shah-2543356-2024-05-24",
       "headline": "Exclusive: Arvind Kejriwal claims 'BJP succession war, PM backing Amit Shah'Speaking exclusively to India Today TV, Delhi Chief Minister Arvind Kejriwal claimed that there is a \"succession war\" within the BJP. He also claimed that the ruling party is \"not fighting the Lok Sabha elections as a team\"."
     },
@@ -539,7 +539,7 @@
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     },
