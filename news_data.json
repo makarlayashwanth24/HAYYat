@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/nvidia-board-under-fire-investors-demand-power-to-sack-directors-amid-scandal-3066101-2026-12-21",
+      "headline": "Nvidia board under fire as investors demand power to sack directors amid scandalNvidia board reinstated Huang as CEO after considering national security concerns, potential alternative candidates and the possible consequences for Nvidia's business relationships with suppliers and partners. It concluded that Huang was best positioned to lead the company."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/adani-denies-reported-talks-with-indigo-co-founder-rakesh-gangwal-for-new-airline-3065959-2026-12-21",
       "headline": "Adani denies reported talks with IndiGo co-founder Rakesh Gangwal for new airlineAdani Enterprises has dismissed reports of a possible airline partnership with IndiGo co-founder Rakesh Gangwal."
     },
@@ -89,19 +94,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/adani-airline-plans-bse-clarification-rakesh-gangwal-partnership-3064036-2026-12-18",
       "headline": "BSE seeks Adani Enterprises' reply on talks with IndiGo co-founder Rakesh GangwalBSE has sought Adani Enterprises' clarification on a reported airline partnership with Rakesh Gangwal. The proposal has renewed scrutiny of cross-ownership risks between airport operators and airlines."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/who-is-rakesh-gangwal-indigo-co-founder-the-man-adani-group-wants-for-its-airline-venture-3064019-2026-12-18",
-      "headline": "Who is Rakesh Gangwal, the man Adani Group wants for its airline venture?With more than three decades of experience in the aviation industry, Rakesh Gangwal has held senior positions at several major international airlines, including United Airlines, Air France and US Airways."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/air-india-delhi-london-flight-indian-oil-saf-commercial-first-sustainable-aviation-fuel-3063983-2026-12-18",
-      "headline": "India's green aviation leap: Air India flies Delhi-London using sustainable fuelAir India operated India's first international commercial flight using indigenous Sustainable Aviation Fuel (SAF), with its Delhi-London service marking a major step towards greener aviation."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/koffee-with-karan-season-9-farah-khan-samay-raina-tanmay-bhat-unfiltered-banter-3066171-2026-12-21",
+      "headline": "KJo asks for prayers as Farah, Samay and Tanmay go unfiltered on KWK 9 Karan Johar hosts Farah Khan, Samay Raina and Tanmay Bhat in a banter-filled KWK 9 episode. The promo teases barbs about India's Got Latent, dancing and Malaika Arora's special appearance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/qazi-touqeer-first-post-bigg-boss-20-finale-i-am-the-trophy-myself-3066150-2026-12-21",
+      "headline": "I am the trophy myself: Qazi Touqeer's first post after Bigg Boss 20 finale Singer Qazi Touqeer thanked his supporters in his first Instagram post after the Bigg Boss 20 finale. The runner-up said their love was his biggest win and his real trophy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/rupali-ganguly-criticises-mumbai-airport-t2-pickup-arrangements-3066108-2026-12-21",
+      "headline": "Rupali Ganguly calls Mumbai airport's T2 pickup arrangements a nightmare Actor Rupali Ganguly criticised Mumbai airport's Terminal 2 pickup system, prompting an official apology. The dispute highlighted congestion concerns and divided passengers over the revised taxi arrangements."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/asim-riaz-accuses-bigg-boss-makers-of-using-jk-youth-for-trp-after-qazis-defeat-3066052-2026-12-21",
+      "headline": "Asim Riaz accuses Bigg Boss makers of using J&K youth for TRP after Qazi's defeat Asim Riaz, runner-up of Bigg Boss 13, has accused the makers of using Jammu and Kashmir's youth for TRP and then abandoning them. His note came after Qazi Touqeer lost the Bigg Boss 20 title to Yung DSA."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/qazi-backs-salman-khans-will-get-you-songs-remark-calls-him-pure-hearted-3066066-2026-12-21",
+      "headline": "Qazi backs Salman Khan's 'will get you songs' remark, calls him pure-hearted Qazi Touqeer defended Salman Khan after criticism over the host's 'will get you songs' remark during the Bigg Boss 20 finale. The runner-up said Salman had always treated him with love and respect."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/raja-bherwani-dies-at-55-mumbai-heroes-mourns-tujhe-meri-kasam-actor-3066074-2026-12-21",
+      "headline": "Tujhe Meri Kasam actor Raja Bherwani dies at 55, Mumbai Heroes mourns CCL teammate Actor Raja Bherwani has died at 55, with Mumbai Heroes mourning its Celebrity Cricket League teammate. Tributes remembered him as a loyal teammate whose warmth and energy touched those around him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/the-only-winner-pak-actor-mawra-hocane-backs-qazi-touqeer-after-bigg-boss-20-defeat-3065936-2026-12-21",
+      "headline": "The only winner: Pak actor Mawra Hocane backs Qazi Touqeer after Bigg Boss 20 defeat Mawra Hocane called Qazi Touqeer the 'only winner' after Yung DSA lifted the Bigg Boss 20 trophy. Her reaction joined a wave of celebrity support for the first runner-up."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/ott-releases-this-week-top-9-christmas-movies-series-3065963-2026-12-21",
@@ -161,44 +191,99 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/scout-op-reacts-to-mother-blocking-his-romantic-act-with-love-gill-on-bigg-boss-20-3065684-2026-12-21",
       "headline": "Scout OP reacts to mother blocking his romantic act with Love Gill on Bigg Boss 20 Gamer Scout OP revealed the reason why he wanted his romantic act with actor Love Gill to air during the Big Boss 20 grand finale. He described the act as closure of everything."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ahaan-panday-aneet-padda-reunite-mohit-suri-christmas-2027-romantic-drama-3065783-2026-12-21",
-      "headline": "Ahaan Panday-Aneet Padda's romantic next with Mohit Suri gets Christmas 2027 release Ahaan Panday and Aneet Padda will reunite with Mohit Suri for YRF's next romantic drama. The Saiyaara team's untitled film will reach cinemas worldwide during Christmas 2027."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/shankar-mahadevans-son-siddharth-gets-engaged-shares-romantic-proposal-pictures-3065750-2026-12-21",
-      "headline": "Shankar Mahadevan's son Siddharth gets engaged, shares romantic proposal pictures Singer Siddharth Mahadevan, son of Shankar Mahadevan, is engaged to longtime partner Aahana Khanna. From a romantic proposal and loved-up pictures to emotional family wishes and his brother's cheeky message, here's how the Mahadevan family celebrated the happy news."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-hand-cricket-banter-with-chitrangda-delights-fans-say-nice-jodi-3065692-2026-12-21",
-      "headline": "Salman Khan's hand cricket banter with Chitrangda delights fans, say nice jodi Actors Salman Khan and Chitrangda Singh exchanged playful barbs during a friendly hand cricket match. Their light-hearted equation drew warm reactions from viewers on Instagram."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/ttf-vasan-fans-appear-to-taunt-jason-kaushi-after-bigg-boss-tamil-10-win-3065754-2026-12-21",
-      "headline": "Did Bigg Boss Tamil 10 winner TTF Vasan's fans taunt Jason Kaushi after finale? A crowd appeared to taunt Jason Kaushi as he left the Bigg Boss Tamil 10 finale. The video has renewed attention on his rivalry with winner TTF Vasan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/ai-regulation-chuck-schumer-backs-timothee-chalamet-guardrails-call-3065747-2026-12-21",
-      "headline": "Actor Timothee Chalamet urges AI curbs, top Democrat leader backs his call Timoth\u00e9e Chalamet urged US leaders to introduce AI guardrails during Saturday Night Live. His appeal prompted Democratic lawmakers across Congress to renew demands for urgent regulation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/seema-pahwa-apologises-to-women-for-reducing-feminism-to-smoking-short-clothes-3065707-2026-12-21",
-      "headline": "Seema Pahwa apologises to women for reducing feminism to smoking, short clothes Seema Pahwa apologised publicly after her remarks on modern feminism drew online criticism. Her apology note framed the backlash as a learning experience and acknowledged her mistake."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/omar-abdullah-mehbooba-mufti-praise-qazi-touqeer-after-bigg-boss-20-loss-3065724-2026-12-21",
-      "headline": "Standout star of show: Omar Abdullah, Mehbooba Mufti back Qazi after Bigg Boss loss Jammu and Kashmir Chief Minister Omar Abdullah and former CM Mehbooba Mufti praised Bigg Boss 20 finalist Qazi Touqeer after his loss. Both leaders lauded the singer's dignity and conduct throughout the reality show."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/starship-super-heavy-launched-elon-musk-eyes-dual-rocket-and-ship-catch-3066320-2026-12-22",
+      "headline": "SpaceX launches Starship Super Heavy, catches mega rocket falling from spaceThe flight is designed to test the next phase of Starship's recovery architecture, with the company attempting to bring both stages back to the launch site rather than recovering them in the ocean."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/h1b-visa-news-indian-us-workers-cost-american-companies-50000-dollars-donald-trump-administration-itspc-3065748-2026-12-22",
+      "headline": "Hiring H-1B workers could cost US firms up to $55,000. What it means for IndiansHiring an H-1B worker could cost US companies as much as $55,000 when government fees, legal expenses, visa extensions and green-card sponsorship are factored in. The rising costs will impact Indian professionals and mainly technology companies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/stop-externalising-your-security-failures-india-fires-back-at-pakistan-over-remarks-on-reko-diq-attack-3066290-2026-12-21",
+      "headline": "Stop externalising your failures: India fires back at Pak over Reko Diq attackIn a statement, the Ministry of External Affairs dismissed Pakistan's accusations as an attempt to recycle an old narrative and urged its neighbour to confront the security challenges and governance failures that have allowed armed attacks to take place on its own soil."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/foreigners-oci-cardholders-barred-from-protests-strikes-as-govt-amends-immigration-rules-3066251-2026-12-21",
+      "headline": "Foreigners, OCI cardholders barred from protests as govt amends immigration rulesNew immigration restrictions put foreign nationals and OCI cardholders under tighter scrutiny, while employers and landlords face fresh compliance requirements. The Centre has also introduced financial penalties for violations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-dtc-electric-bus-crash-cctv-sangam-vihar-seven-dead-36-injured-3066083-2026-12-21",
+      "headline": "Video: DTC bus rams vehicles waiting at signal, crashes into Metro boundary wallA DTC electric bus struck pedestrians and vehicles at Delhi's Sangam Vihar, killing eight and injuring 36. Police are examining suspected speeding, while the government has cited possible brake failure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-fda-crackdown-bikaner-sweet-four-outlets-licences-suspended-tukaram-mundhe-3066319-2026-12-22",
+      "headline": "Licences of Bikaner Sweet, 3 other outlets suspended in Maharashtra FDA crackdownThe Maharashtra FDA has suspended the licences of four establishments, including a Bikaner Sweet and Namkeen outlet in Mumbai, over food safety violations. In a three-day statewide crackdown, officials seized banned food products worth Rs 52.82 lakh and arrested eight people."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-apologises-to-staff-promises-stronger-nvidia-oversight-amid-china-chip-scrutiny-3066317-2026-12-22",
+      "headline": "I let you down: Jensen Huang apologises to Nvidia staff, promises stronger oversightIn an end-of-the-year memo to employees, Jensen Huang apologised for his personal failings and the turmoil surrounding the company, admitting that he had let the workforce down and promising to rebuild trust after weeks of controversy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-fumes-at-democrats-for-giving-iran-hope-certificate-by-blocking-defence-bill-amid-middle-east-conflict-3066309-2026-12-22",
+      "headline": "Trump fumes at Democrats for giving Iran 'hope certificate' by blocking defence billDonald Trump criticised Democratic lawmakers for opposing the legislation. The bill, known as the National Defence Authorisation Act (NDAA), sets military policy, authorises spending on weapons and equipment, and provides for pay increases for US service members."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/koffee-with-karan-season-9-farah-khan-samay-raina-tanmay-bhat-unfiltered-banter-3066171-2026-12-21",
+      "headline": "KJo asks for prayers as Farah, Samay and Tanmay go unfiltered on KWK 9Karan Johar hosts Farah Khan, Samay Raina and Tanmay Bhat in a banter-filled KWK 9 episode. The promo teases barbs about India's Got Latent, dancing and Malaika Arora's special appearance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/raghav-chadha-demands-changes-to-ott-subscriptions-says-auto-debit-should-not-be-mandatory-3065822-2026-12-21",
+      "headline": "Raghav Chadha seeks user consent for OTT subscription renewalsRaghav Chadha has demanded changes to OTT and other digital subscriptions, saying companies should not make auto-debit mandatory. He wants users to approve renewals every month and be able to cancel memberships with a single click."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/sonamarg-avalanche-cctv-heavy-snowfall-no-damage-3066313-2026-12-22",
+      "headline": "Avalanche hits J&K's Sonamarg amid heavy snowfall, no loss of life or property reportedAn avalanche struck Jammu and Kashmir's Sonamarg on Monday amid heavy snowfall, with CCTV footage capturing the snow slide near a hotel. People were seen running for safety. Police said no loss of life or property had been reported."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/fox-news-wsj-nyp-turning-on-jd-vance-allies-claim-bid-to-derail-his-2028-us-presidential-run-3066064-2026-12-21",
+      "headline": "Are Fox News, WSJ, NYP turning on Vance? Allies claim bid to derail his 2028 runJD Vance and Marco Rubio are the two Republicans most likely to run to succeed President Donald Trump in the 2028 presidential election. However, the US VP's camp believe the critical coverage is part of an effort to undermine Vance and promote potential rivals, including Rubio, Axios reported, citing sources."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/qazi-touqeer-first-post-bigg-boss-20-finale-i-am-the-trophy-myself-3066150-2026-12-21",
+      "headline": "I am the trophy myself: Qazi Touqeer's first post after Bigg Boss 20 finaleSinger Qazi Touqeer thanked his supporters in his first Instagram post after the Bigg Boss 20 finale. The runner-up said their love was his biggest win and his real trophy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/gujarat/story/ajay-brahmbhatt-appointed-gujarat-bjp-president-ahead-of-2027-assembly-polls-3066298-2026-12-21",
+      "headline": "Ajay Brahmbhatt named Gujarat BJP chief ahead of 2027 assembly pollsThe BJP appointed Ajay Brahmbhatt as its Gujarat president, replacing Jagdish Vishwakarma. His elevation comes as the party prepares for the Assembly elections due in late 2027."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-fire-safety-100-housing-societies-deficient-after-gurugram-blaze-3066222-2026-12-21",
+      "headline": "Gurugram fire puts Noida high-rises under scrutiny, 100 societies found with lapsesNearly 100 of Noida's 440 housing societies have been found with fire safety deficiencies, raising concerns about high-rise preparedness after a fatal blaze at a Gurugram housing society. While the Noida Fire Department has ordered a 70-metre hydraulic fire tender, residents of Gurugram's ILD Grand have alleged serious safety lapses."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/dtc-bus-runs-over-several-pedestrians-in-delhis-sangam-vihar-5-critical-driver-detained-3065859-2026-12-21",
+      "headline": "8 dead, 36 hurt as DTC bus runs over pedestrians in Delhi; driver in custodyA DTC electric bus on Route 440 ran out of control near Hamdard Red Light in Delhi, killing eight people and injuring more than 30 others. The bus rammed multiple vehicles before crashing into a wall near an under-construction metro site."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/wellness/story/indian-food-diabetes-japanese-photographer-food-observtions-3065897-2026-12-21",
+      "headline": "This Japanese man loves Indian food but can't unsee its diabetes, obesity problemA Japanese photographer's observations on Indian food struck a chord with many Indians who recognised the problem but weren't quite sure what to do about it."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education-today/news/story/upsc-ese-2026-isro-scientist-annu-niraj-fourth-rank-electronics-engineering-3065988-2026-12-21",
+      "headline": "IISc graduate and ISRO scientist from Bihar secures 4th rank in UPSC ESEISRO scientist Annu Niraj secured fourth rank in the UPSC Engineering Services Examination 2026. The result marks another milestone in her journey from Munger and IISc to space research."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/sp-congress-seat-sharing-80-seat-understanding-2027-uttar-pradesh-elections-rahul-gandhi-priyanka-akhilesh-yadav-3065774-2026-12-21",
@@ -206,48 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/dtc-bus-runs-over-several-pedestrians-in-delhis-sangam-vihar-5-critical-driver-detained-3065859-2026-12-21",
-      "headline": "7 dead, 36 hurt as DTC bus runs over pedestrians in Delhi; driver in custodyA DTC electric bus on Route 440 ran out of control near Hamdard Red Light in Delhi, killing seven people and injuring more than 30 others. The bus rammed multiple vehicles before crashing into a wall near an under-construction metro site."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/6-people-who-got-rs-10-crore-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-detained-3065899-2026-12-21",
-      "headline": "6 detained after receiving over Rs 10 crore in Rs 92-crore Bank of Maharashtra fraudPune Police have detained six persons who received over Rs 10 crore in their bank accounts in the Rs 92.54-crore Bank of Maharashtra cyber fraud, while Rs 14-15 crore has been frozen so far."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/maldives-chagos-islands-claim-old-letter-india-kochi-sultan-hassan-uk-mauritius-muizzu-itspc-3065735-2026-12-21",
-      "headline": "With 'infidel' sultan's old letter from India, Maldives claims Chagos from UKThe Maldives have invoked a letter written by an exiled Maldivian king from Kochi in 1560 to stake claim to the UK-controlled Chagos Islands. The Islamic Republic of the Maldives is using a letter written by a sultan who renounced Islam and adopted Christianity as it battles Mauritius's claim, which is backed by India and the African Union."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/gurugram-society-residents-climb-pipes-use-sarees-to-rescue-boy-from-fire-3065960-2026-12-21",
-      "headline": "Videos capture residents' nail-biting rescue of boys in Gurugram high-rise fireResidents in Gurugram's ILD Grand Society risked their lives, climbing drainage pipes and narrow ledges to rescue a 12-year-old boy trapped amid flames during a high-rise fire that killed his mother and left his father critically injured."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/sridhar-vembu-divorce-case-us-court-upholds-1-billion-bond-wife-pramila-srinivasan-itspc-3066002-2026-12-21",
-      "headline": "Setback for Sridhar Vembu in divorce case, US court upholds $1.7-billion bondZoho co-founder Sridhar Vembu has suffered a setback in his ongoing divorce battle, with a California appellate court upholding a $1.7-billion (Rs 15,000 crore) bond requirement and the appointment of a receiver over certain assets. The ruling follows allegations by his estranged wife, Pramila Srinivasan, that business restructuring exercises were aimed at moving assets beyond her reach."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-odi-snub-homework-ind-vs-sl-t20is-press-conference-3066012-2026-12-21",
-      "headline": "I haven't been dropped from ODIs: Shreyas Iyer tells reporter to do homeworkIndia vs Sri Lanka: T20I captain Shreyas Iyer hit back at a reporter after being asked whether the upcoming series was crucial for him, telling the media not to compare his performances in ODIs and T20Is. Iyer was dropped from India's ODI XI earlier this month but continues to lead the side in T20Is."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/3000-year-old-human-skeletons-unearthed-in-tamil-nadu-why-its-a-big-deal-3065980-2026-12-21",
-      "headline": "3,000-year-old human skeletons unearthed in Tamil Nadu: Why it's a big dealTwo ancient human skeletons have been unearthed at Malayadipatti in Tamil Nadu's Tenkasi district. The find could illuminate prehistoric health, lifestyles, burial customs and social practices."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/wellness/story/indian-food-diabetes-japanese-photographer-food-observtions-3065897-2026-12-21",
-      "headline": "Too much rice, too many sweets? A Japanese photographer's take on Indian foodA Japanese photographer's observations on Indian food struck a chord with many Indians who recognised the problem but weren't quite sure what to do about it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/west-bengal-school-syllabus-change-singur-movement-removed-from-class-8-history-book-3065702-2026-12-21",
-      "headline": "Bengal removes Singur movement from Class 8 history book, adds Daribhita protestWest Bengal has revised its Class 8 history textbook for the 2027-28 academic session, removing the chapter on the Singur land movement and adding the 2018 Daribhita student protest and the story of activist Barun Biswas. The book has also been renamed Modern India."
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-bombay-early-induction-65-nit-students-mtech-phd-admission-without-gate-eligibilty-selection-process-3064956-2026-12-19",
+      "headline": "IIT Bombay offers 65 NIT students a shortcut to PG studies without GATEIIT Bombay has selected 65 students from five NITs to complete their final BTech year. The programme allows selected candidates to pursue postgraduate studies directly, bypassing the conventional GATE-based admission process."
     },
     {
       "sentiment": "positive",
@@ -255,76 +300,66 @@
       "headline": "One machine, five jobs: 17-year-old Bengaluru boy develops Rs 4 lakh farming solutionSeventeen-year-old Advaith Datta Reddy Palam turned his uncle's struggle with manual farm work into Raitu Agritech, which is developing a five-in-one electric machine for smallholdings. Backing from Haryana and encouragement in Bangladesh have moved the Class 12 project towards wider field trials and production."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-lsg-new-captain-nicholas-pooran-3066051-2026-12-21",
-      "headline": "IPL 2027: LSG appoint Nicholas Pooran as captain after Mitchell Marsh's PSL moveLucknow Super Giants have turned to Nicholas Pooran's experience, appointing the former West Indies batter as their captain for the 2027 IPL season. The move comes after Mitchell Marsh, one of the franchise's most experienced batters, withdrew from the IPL to join the Pakistan Super League."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/maldives-chagos-islands-claim-old-letter-india-kochi-sultan-hassan-uk-mauritius-muizzu-itspc-3065735-2026-12-21",
+      "headline": "With 'infidel' sultan's old letter from India, Maldives claims Chagos from UKThe Maldives have invoked a letter written by an exiled Maldivian king from Kochi in 1560 to stake claim to the UK-controlled Chagos Islands. The Islamic Republic of the Maldives is using a letter written by a sultan who renounced Islam and adopted Christianity as it battles Mauritius's claim, which is backed by India and the African Union."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-heist-how-rs-92-crore-was-stolen-what-all-happened-what-we-know-so-far-bcci-3065772-2026-12-21",
-      "headline": "Rs 92 crore, OTP flaw: Inside the Bank of Maharashtra cyber fraudHow did cybercriminals siphon off Rs 92 crore from Bank of Maharashtra, and where did the money go? With accounts linked to the Maharashtra government and BCCI among those hit, here's how the fraud unfolded and what investigators have found so far."
+      "url": "https://www.indiatoday.in/india/story/kota-hostel-death-suresh-meda-note-says-no-one-responsible-3066113-2026-12-21",
+      "headline": "Student, 19, found dead in Kota hostel, tells roommate to stay happy in noteA 19-year-old biology student was found dead in his Kota hostel room, where police recovered a note. The note said no one was responsible, while investigators continued examining the circumstances."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sebastian-dsouza-photojournalist-iconic-ajmal-kasab-26-11-mumbai-attack-image-dies-3065771-2026-12-21",
-      "headline": "Sebastian D'Souza, who risked life to photograph Kasab, IDed him in court, dies at 67The veteran photojournalist's photographs became crucial evidence in the 26/11 Mumbai terror attacks trial. He later identified Ajmal Kasab, one of the Pakistani gunmen who carried out the attacks, in court and recounted how he risked his life to capture the attackers at CST."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/kerala-mla-mathew-kuzhalnadan-offers-to-surrender-jnu-phd-if-plagiarism-proved-in-thesis-3065723-2026-12-21",
-      "headline": "Keralam MLA offers to surrender JNU PhD, return 5-year stipend if plagiarism provedCongress MLA Mathew Kuzhalnadan has offered to surrender his JNU PhD and return five years of stipend if plagiarism is established in his doctoral thesis. The announcement comes amid a political dispute in Keralam over alleged errors in academic dissertations and theses submitted by several political figures."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-withdrawal-temba-bavuma-england-first-test-3065826-2026-12-21",
-      "headline": "Marco Jansen gets a firm message after IPL row and flop show in first Test vs EnglandSouth Africa vs England: Temba Bavuma has backed Marco Jansen amid the IPL-PSL controversy but wants the all-rounder to assess whether off-field noise is affecting his performances after South Africa's heavy defeat to England."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/driver-bizarrely-calm-reaction-as-suv-catches-fire-on-busy-highway-goes-viral-3065968-2026-12-21",
-      "headline": "Driver's bizarrely calm reaction as SUV catches fire on busy highway goes viralAs flames shot out from underneath the SUV, the driver pulled over to the side of the highway and stepped out of the vehicle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-admission-without-gate-how-nit-students-can-get-mtech-phd-seats-3065670-2026-12-21",
-      "headline": "IITs open MTech, PhD doors to NIT students without GATE: How new routes workIIT Bombay has selected 65 students from five NITs for its Early Induction Programme, while IIT Delhi and IIT Gandhinagar are offering comparable early-entry routes. The initiatives widen access to postgraduate study and research, but retain strict academic, institutional and selection requirements."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indias-middle-class-debt-continues-to-balloon-says-marcellus-investments-founder-saurabh-mukherjea-3065665-2026-12-21",
-      "headline": "Is India's middle class heading towards a debt crisis? Marcellus founder warnsSpeaking in a podcast, Mukherjea said household debt was rising at 15-20% annually, making India's middle class one of the most indebted in the world."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/bur-dubai-malayali-couple-deaths-kerala-vineeth-arya-uae-death-repatriation-3065608-2026-12-21",
-      "headline": "Keralam couple found dead at Dubai home, murder-suicide suspectedA Malayali couple was found dead at their Bur Dubai residence, with reports alleging that the husband killed his wife before dying by suicide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/gaganyaan-mission/story/watch-isro-tests-system-to-keep-gaganyaan-upright-after-ocean-landing-3065931-2026-12-21",
-      "headline": "Watch: Isro tests system to keep Gaganyaan upright after ocean landingIsro has successfully tested a system that keeps the Gaganyaan Crew Module upright after splashdown. The validation advances astronaut safety and recovery preparations for the upcoming G1 mission."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/pravit-arora-apologises-interrupting-bengaluru-bharatanatyam-performance-3065620-2026-12-21",
-      "headline": "Delhi comic barges into Bharatanatyam act over delay, apologises after backlashComedian Pravit Arora interrupted a Bharatanatyam recital in Bengaluru before apologising for his conduct. The episode triggered debate over punctuality, professional commitments and respect for performing artists."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/nvidia-vp-goes-to-buy-graphics-card-for-son-asked-to-wait-and-fill-kyc-at-us-store-3065424-2026-12-20",
-      "headline": "Nvidia VP goes to buy graphics card for son, asked to wait and fill KYC at US storeAn Nvidia VP's attempt to buy a graphics card for his son turned into an unexpected paperwork exercise at a US electronics store. Micro Center reportedly asked him to fill out an export-control declaration and wait for approval."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-engineer-disproportionate-assets-svu-rs-4-71-crore-properties-3065341-2026-12-20",
-      "headline": "Noida flat, Nainital house: Bihar engineer's assets found 86% above known incomeThe Bihar Special Vigilance Unite searched locations linked to engineer Manoj Kumar after registering a disproportionate assets case. Investigators say the assets identified are 86.52 per cent above his legitimate income."
+      "url": "https://www.indiatoday.in/world/us-news/story/sridhar-vembu-divorce-case-us-court-upholds-1-billion-bond-wife-pramila-srinivasan-itspc-3066002-2026-12-21",
+      "headline": "Setback for Sridhar Vembu in divorce case, US court upholds $1.7-billion bondZoho co-founder Sridhar Vembu has suffered a setback in his ongoing divorce battle, with a California appellate court upholding a $1.7-billion (Rs 15,000 crore) bond requirement and the appointment of a receiver over certain assets. The ruling follows allegations by his estranged wife, Pramila Srinivasan, that business restructuring exercises were aimed at moving assets beyond her reach."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/nicholas-pooran-on-ipl-emerging-talent-and-global-franchise-cricket-ytvd-3066300-2026-12-21",
+      "headline": "Nicholas Pooran praises IPL as the best league and highlights emerging talent Vaibhav Suryavanshi Nicholas Pooran shared insights on the IPL's status as the top league and praised young talent Vaibhav Suryavanshi in franchise cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-clt20-indian-owners-exit-foreign-t20-leagues-one-team-rule-3066274-2026-12-21",
+      "headline": "CLT20 ahead of its time, Indian owners must exit foreign leagues: Lalit Modi Lalit Modi has urged Indian franchise owners to exit overseas T20 leagues, calling for the BCCI and ICC to introduce a one-team-per-owner rule. Revisiting CLT20, he said independent ownership could help cricket leagues around the world flourish."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/irfan-pathan-fake-ai-video-ipl-criticism-psl-praise-3066214-2026-12-21",
+      "headline": "Irfan Pathan calls out AI video falsely showing him praising PSL, slamming IPL Irfan Pathan has denied making remarks criticising the IPL and praising the PSL after an AI-generated video featuring his face went viral. The incident comes amid growing debate over players choosing the Pakistan league over the IPL."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/national-boxing-championships-preeti-pawar-sakshi-chaudhary-question-judging-3066196-2026-12-21",
+      "headline": "Biased and flawed system: Preeti, Sakshi question judging at boxing Nationals Preeti Pawar and Sakshi Chaudhary questioned the judging after losing their National Boxing Championship finals. The disputed verdicts cost both Army boxers places at April's World Championships."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-shreyas-iyer-backs-sanju-samson-t20i-snub-bcci-selectors-3066158-2026-12-21",
+      "headline": "Shreyas Iyer backs brilliant Sanju Samson, puts T20I snub on BCCI selectors India T20I captain Shreyas Iyer has backed Sanju Samson, calling him brilliant throughout the year, but said the selectors must answer questions over his place in the team. Iyer also reflected on his own ODI omission and the need to focus on what he can control."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-vaibhav-sooryavanshi-hype-india-sri-lanka-rajkot-t20i-3066123-2026-12-21",
+      "headline": "Shreyas Iyer gets prickly over Sooryavanshi hype: Not just him, there are 11 players IND vs SL: Shreyas Iyer was in no mood to reveal whether Vaibhav Sooryavanshi would make his home debut against Sri Lanka in Rajkot on Tuesday. The India batter reminded reporters that the focus should be on all 11 players, not just one."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-kolkata-knight-riders-captain-ipl-2027-3066139-2026-12-21",
+      "headline": "Ben Stokes to captain Kolkata Knight Riders in IPL 2027, replaces Ajinkya Rahane Kolkata Knight Riders have named Ben Stokes captain for IPL 2027 after signing the former England all-rounder for Rs 14 crore at the auction. Stokes, who last played in the IPL in 2023, will lead KKR's bid for a fourth title."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/ravi-shastri-viswanathan-anand-chess-banter-tennis-challenge-3066087-2026-12-21",
+      "headline": "Ravi Shastri plans to foray into chess, Viswanathan Anand gives him a quick lesson Ravi Shastri's plan to try his hand at chess sparked a playful exchange with five-time world champion Viswanathan Anand on X, with the banter moving from wooden horses and knights to a tennis challenge."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-lsg-new-captain-nicholas-pooran-3066051-2026-12-21",
-      "headline": "Nicholas Pooran replaces Rishabh Pant as Lucknow Super Giants captain for IPL 2027 Lucknow Super Giants have turned to Nicholas Pooran's experience, appointing the former West Indies batter as their captain for the 2027 IPL season. The move comes after Mitchell Marsh, one of the franchise's most experienced batters, withdrew from the IPL to join the Pakistan Super League."
+      "headline": "IPL 2027: LSG appoint Nicholas Pooran as captain after Mitchell Marsh's PSL move Lucknow Super Giants have turned to Nicholas Pooran's experience, appointing the former West Indies batter as their captain for the 2027 IPL season. The move comes after Mitchell Marsh, one of the franchise's most experienced batters, withdrew from the IPL to join the Pakistan Super League."
     },
     {
       "sentiment": "positive",
@@ -339,42 +374,42 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-odi-snub-homework-ind-vs-sl-t20is-press-conference-3066012-2026-12-21",
-      "headline": "I haven't been dropped from ODIs: Shreyas Iyer tells reporter to do homework India vs Sri Lanka: T20I captain Shreyas Iyer hit back at a reporter after being asked whether the upcoming series was crucial for him, telling the media not to compare his performances in ODIs and T20Is. Iyer was dropped from India's ODI XI earlier this month but continues to lead the side in T20Is."
+      "headline": "Shreyas Iyer hits back at reporter: Haven't been dropped from ODIs, do your homeworkIndia vs Sri Lanka: T20I captain Shreyas Iyer hit back at a reporter after being asked whether the upcoming series was crucial for him, telling the media not to compare his performances in ODIs and T20Is. Iyer was dropped from India's ODI XI earlier this month but continues to lead the side in T20Is."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sunil-gavaskar-sandpapergate-indian-media-pressure-australia-border-gavaskar-trophy-3065977-2026-12-21",
-      "headline": "Remind them of Sandpapergate: Gavaskar's plan to keep Australia under pressure Sunil Gavaskar believes India's media can put Australia under pressure by repeatedly raising the Sandpapergate scandal during the Border-Gavaskar Trophy. His remarks come amid fresh revelations that have reopened debate over the 2018 ball-tampering episode."
+      "headline": "Remind them of Sandpapergate: Gavaskar's plan to keep Australia under pressureSunil Gavaskar believes India's media can put Australia under pressure by repeatedly raising the Sandpapergate scandal during the Border-Gavaskar Trophy. His remarks come amid fresh revelations that have reopened debate over the 2018 ball-tampering episode."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/wfi-selection-rules-olympic-weight-class-switches-national-championships-2027-3065955-2026-12-21",
-      "headline": "WFI plans to stop wrestlers switching between Olympic, non-Olympic weight class WFI plans to restrict wrestlers from switching between Olympic and non-Olympic categories from 2027. The federation is also ending trial exemptions and currently reviewing contracts of three foreign coaching officials."
+      "headline": "WFI plans to stop wrestlers switching between Olympic, non-Olympic weight classWFI plans to restrict wrestlers from switching between Olympic and non-Olympic categories from 2027. The federation is also ending trial exemptions and currently reviewing contracts of three foreign coaching officials."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wtc-final-race-new-zealand-adelaide-test-win-india-qualification-chances-3065866-2026-12-21",
-      "headline": "WTC final race: How New Zealand's Adelaide Test win impacts India's chances New Zealand's Adelaide triumph has pushed Australia to third and strengthened their WTC final prospects. India, meanwhile, need a 5-0 series sweep against Australia and favourable results elsewhere to keep their hopes alive."
+      "headline": "WTC final race: How New Zealand's Adelaide Test win impacts India's chancesNew Zealand's Adelaide triumph has pushed Australia to third and strengthened their WTC final prospects. India, meanwhile, need a 5-0 series sweep against Australia and favourable results elsewhere to keep their hopes alive."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-vs-australia-historic-adelaide-test-win-ends-15-year-wait-3065851-2026-12-21",
-      "headline": "New Zealand end 15-year wait with historic Adelaide Test win over Australia New Zealand ended a 15-year wait for a Test victory in Australia with a stunning 77-run win at Adelaide Oval. Glenn Phillips' sensational run-out helped trigger an Australian collapse as the visitors celebrated a historic first at the venue."
+      "headline": "New Zealand end 15-year wait with historic Adelaide Test win over AustraliaNew Zealand ended a 15-year wait for a Test victory in Australia with a stunning 77-run win at Adelaide Oval. Glenn Phillips' sensational run-out helped trigger an Australian collapse as the visitors celebrated a historic first at the venue."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-withdrawal-temba-bavuma-england-first-test-3065826-2026-12-21",
-      "headline": "Marco Jansen gets a firm message after IPL row and flop show in first Test vs England South Africa vs England: Temba Bavuma has backed Marco Jansen amid the IPL-PSL controversy but wants the all-rounder to assess whether off-field noise is affecting his performances after South Africa's heavy defeat to England."
+      "headline": "Marco Jansen gets a firm message after IPL row and flop show in first Test vs EnglandSouth Africa vs England: Temba Bavuma has backed Marco Jansen amid the IPL-PSL controversy but wants the all-rounder to assess whether off-field noise is affecting his performances after South Africa's heavy defeat to England."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/khalid-jamil-future-praful-patel-aiff-india-football-coach-future-3065778-2026-12-21",
-      "headline": "Will Khalid Jamil continue as India coach? New AIFF chief Praful Patel breaks silence Khalid Jamil's record as India head coach has come under scrutiny after a difficult run of results, including heavy defeats against Brazil and Uruguay. Newly elected AIFF president Praful Patel says he will consult players and technical staff before deciding his future."
+      "headline": "Will Khalid Jamil continue as India coach? New AIFF chief Praful Patel breaks silenceKhalid Jamil's record as India head coach has come under scrutiny after a difficult run of results, including heavy defeats against Brazil and Uruguay. Newly elected AIFF president Praful Patel says he will consult players and technical staff before deciding his future."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ravi-shastri-ipl-player-withdrawals-mitchell-marsh-psl-marco-jansen-3065770-2026-12-21",
-      "headline": "Don't come back to IPL when party's over: Shastri wants strict pullout rules Ravi Shastri has called for stricter IPL regulations after overseas players pulled out of the tournament for PSL deals. Shastri questioned Mitchell Marsh's reported salary and warned players against returning to the IPL after their commitments elsewhere."
+      "headline": "Don't come back to IPL when party's over: Shastri wants strict pullout rulesRavi Shastri has called for stricter IPL regulations after overseas players pulled out of the tournament for PSL deals. Shastri questioned Mitchell Marsh's reported salary and warned players against returning to the IPL after their commitments elsewhere."
     },
     {
       "sentiment": "positive",
@@ -430,46 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/praful-patel-sports-passport-oci-pio-overseas-indian-athletes-india-3065520-2026-12-20",
       "headline": "Praful Patel bats for sports passports to bring overseas talent into Indian footballAIFF president Praful Patel backs the government's proposal to introduce sports passports for OCIs and PIOs, potentially allowing overseas Indian talent to represent India. However, the dual citizenship law remains a major hurdle to its implementation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/stephen-fleming-england-coach-debut-south-africa-218-run-test-win-wanderers-3065518-2026-12-20",
-      "headline": "Fleming's England fire first, batter South Africa to win Wanderer's Test by 218 runsStephen Fleming began his England coaching reign with a statement victory as the visitors thrashed reigning world champions South Africa by 218 runs at the Wanderers. Joe Root's unbeaten 148 and Gus Atkinson's four-wicket haul sealed a 1-0 series lead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/praful-patel-aiff-president-financial-crisis-fifa-afc-government-help-3065476-2026-12-20",
-      "headline": "Praful Patel plans talks with FIFA, government to tackle AIFF's financial crisisPraful Patel has returned as AIFF president to find the federation battling a severe cash crunch. With no money to pay outstanding dues upfront, Patel is looking to FIFA, AFC and the government for assistance to manage its financial liabilities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/glenn-phillips-rejects-psl-deal-gujarat-titans-ipl-contract-3065437-2026-12-20",
-      "headline": "Honouring contracts: Glenn Phillips reveals he rejected PSL offer to stick with IPLGlenn Phillips revealed he turned down a Pakistan Super League (PSL) deal to honour his commitment to Gujarat Titans in the IPL, saying the franchise's assurance of retention made it only right to respect the contract."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20",
-      "headline": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophyIndia's U19 women's team continued the country's stance of refusing to collect trophies from Mohsin Naqvi after winning the Asia Cup. The move follows similar incidents involving India's men's and senior women's teams since 2025."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/james-anderson-joe-root-break-sachin-tendulkar-test-run-record-3065378-2026-12-20",
-      "headline": "Joe Root will 100 percent go past Sachin Tendulkar's record: James AndersonJames Anderson believes Joe Root will surpass Sachin Tendulkar's record of 15,921 Test runs within the next 18 months. Root is currently second on the all-time list after scoring his 42nd Test century against South Africa."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/arsh-rana-khelo-india-youth-games-2026-25m-rapid-fire-pistol-gold-exclusive-3065370-2026-12-20",
-      "headline": "For the love of dhamaka: Arsh Rana shoots gold at Khelo India Youth GamesArsh Rana won gold in the men's youth 25m rapid fire pistol event at the Khelo India Youth Games 2026. The 17-year-old from Rohtak loves Bollywood action films and big explosions, but has an Olympic gold medal firmly in his sights."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/nikhat-zareen-54kg-gold-national-boxing-championships-world-championships-qualification-3065391-2026-12-20",
-      "headline": "Nikhat leads India's charge, national champions seal World Championships spotsNikhat Zareen marked her return to the Indian boxing team with 54kg gold at the National Championships, beating Preeti Pawar 3-2 to secure a World Championships berth. Minakshi Hooda, Jaismine Lamboria and Arundhati Choudhary also qualified."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-fitness-injury-update-punjab-kings-ipl-2027-3065351-2026-12-20",
-      "headline": "Hardik Pandya nears full fitness, wary of pushing himself to avoid injury spellHardik Pandya is 80-85 per cent fit but is taking a cautious approach to rehabilitation to avoid another injury setback. Punjab Kings bowling coach Paras Mhambrey is confident the all-rounder will be ready for the IPL."
     }
   ],
   "education": [
@@ -504,7 +499,7 @@
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/lok-sabha/story/arvind-kejriwal-interview-on-succession-war-bjp-pm-modi-amit-shah-2543356-2024-05-24",
       "headline": "Exclusive: Arvind Kejriwal claims 'BJP succession war, PM backing Amit Shah'Speaking exclusively to India Today TV, Delhi Chief Minister Arvind Kejriwal claimed that there is a \"succession war\" within the BJP. He also claimed that the ruling party is \"not fighting the Lok Sabha elections as a team\"."
     },
@@ -544,7 +539,7 @@
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     },
@@ -564,12 +559,12 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850430-bihar-cm-bindeshwari-dubey-says-no-teachers-appointments-would-be-allowed-on-ad-hoc-basis-769995-2013-12-06",
       "headline": "Bihar University: Lessons of the pastPoliticians in Bihar have long been notorious for meddling with higher education. Rules have been changed and appointments made under their pressure - all under the ruse of \"creating a better academic climate\"."
     }
